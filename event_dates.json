@@ -1,7 +1,7 @@
 {
  "_commentaire": "Genere par maj_dates_editions.py : date de l'edition de l'annee par ligne 'Evenement|DISTANCE'. Ne pas editer a la main ; corriger un rapprochement dans event_aliases.json.",
  "annee": 2026,
- "maj_le": "2026-11-27",
+ "maj_le": "2026-12-04",
  "dates": {
   "10K Night Race Prague|10KM": {
    "date": "2026-09-05",
@@ -1378,7 +1378,7 @@
   "Maraton Murcia Costa Calida|MARATHON": {
    "date": "2026-02-01",
    "source": "WA",
-   "nom_ext": "TotalEnergies Maratón Murcia Costa Cálida",
+   "nom_ext": "TotalEnergies Media Maratón Murcia Costa Cálida",
    "score": 1.0
   },
   "Maraton Murcia Costa Calida|SEMI": {
@@ -1425,7 +1425,9 @@
   },
   "Maratona Di Ravenna|SEMI": {
    "date": "2026-11-08",
-   "source": "evenement"
+   "source": "WA",
+   "nom_ext": "Mezza Maratona Di Ravenna Cittá D'Arte",
+   "score": 0.778
   },
   "Maratona Do Rio|10KM": {
    "date": "2026-06-07",
@@ -2800,6 +2802,13 @@
    "motif": "mois 05 incompatible avec la Periode (3)"
   },
   {
+   "ligne": "Rimi Riga Marathon|MARATHON",
+   "nom_ext": "Rimi Riga Marathon",
+   "date": "2026-05-17",
+   "source": "WA",
+   "motif": "mois 05 incompatible avec la Periode (9)"
+  },
+  {
    "ligne": "Rimi Riga Marathon|SEMI",
    "nom_ext": "Rimi Riga Half Marathon",
    "date": "2026-05-17",
@@ -2819,13 +2828,6 @@
    "date": "2026-05-17",
    "source": "WA",
    "motif": "mois 05 incompatible avec la Periode (8)"
-  },
-  {
-   "ligne": "Rimi Riga Marathon|MARATHON",
-   "nom_ext": "Rimi Riga Marathon",
-   "date": "2026-05-17",
-   "source": "WA",
-   "motif": "mois 05 incompatible avec la Periode (9)"
   },
   {
    "ligne": "Tokyo Marathon|MARATHON",
@@ -2863,18 +2865,18 @@
    "motif": "mois 03 incompatible avec la Periode (10)"
   },
   {
-   "ligne": "Taipei Marathon|MARATHON",
-   "nom_ext": "New Taipei City Wan Jin Shi Marathon",
-   "date": "2026-03-15",
-   "source": "WA",
-   "motif": "mois 03 incompatible avec la Periode (12)"
-  },
-  {
    "ligne": "Generali Maraton Malaga|SEMI",
    "nom_ext": "TotalEnergies Medio Maratón de Málaga",
    "date": "2026-03-15",
    "source": "WA",
    "motif": "mois 03 incompatible avec la Periode (11)"
+  },
+  {
+   "ligne": "Taipei Marathon|MARATHON",
+   "nom_ext": "New Taipei City Wan Jin Shi Marathon",
+   "date": "2026-03-15",
+   "source": "WA",
+   "motif": "mois 03 incompatible avec la Periode (12)"
   },
   {
    "ligne": "Fukuoka Marathon|MARATHON",
@@ -2891,15 +2893,15 @@
    "motif": "mois 03 incompatible avec la Periode (11)"
   },
   {
-   "ligne": "Zurich Marathon|SEMI",
-   "nom_ext": "Neujahrsmarathon Zürich - Half Marathon",
+   "ligne": "Zurich Marathon|MARATHON",
+   "nom_ext": "Neujahrsmarathon Zürich",
    "date": "2026-01-01",
    "source": "WA",
    "motif": "mois 01 incompatible avec la Periode (4)"
   },
   {
-   "ligne": "Zurich Marathon|MARATHON",
-   "nom_ext": "Neujahrsmarathon Zürich",
+   "ligne": "Zurich Marathon|SEMI",
+   "nom_ext": "Neujahrsmarathon Zürich - Half Marathon",
    "date": "2026-01-01",
    "source": "WA",
    "motif": "mois 01 incompatible avec la Periode (4)"
