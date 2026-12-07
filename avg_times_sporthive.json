@@ -2689,9 +2689,9 @@
     "race": "Marathon de Bordeaux AG2R LA MONDIALE",
     "dist_m": 42195,
     "year": 2026,
-    "count": 6959,
-    "avg_time": "03:58:38",
-    "avg_speed_kmh": 10.61,
+    "count": 7017,
+    "avg_time": "03:58:49",
+    "avg_speed_kmh": 10.601,
     "source": "timeto"
   },
   {
@@ -2699,9 +2699,9 @@
     "race": "Marathon de Bordeaux AG2R LA MONDIALE",
     "dist_m": 21097,
     "year": 2026,
-    "count": 13471,
-    "avg_time": "01:58:43",
-    "avg_speed_kmh": 10.66,
+    "count": 13476,
+    "avg_time": "01:58:42",
+    "avg_speed_kmh": 10.663,
     "source": "timeto"
   },
   {
@@ -2710,8 +2710,8 @@
     "dist_m": 10000,
     "year": 2026,
     "count": 8157,
-    "avg_time": "00:56:53",
-    "avg_speed_kmh": 10.55,
+    "avg_time": "00:56:52",
+    "avg_speed_kmh": 10.548,
     "source": "timeto"
   },
   {

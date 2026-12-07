@@ -1,6 +1,6 @@
 # DataPace Dashboard — Stats à jour
 
-**Généré le** : 2026-12-07 10:23
+**Généré le** : 2026-12-07 15:18
 **Source historique** : finishers (mémoire)
 
 > **Note pour Claude** : c'est la source de vérité pour tous les chiffres DataPace.
@@ -17,8 +17,8 @@
 | Points de données 2023-2026 | 1,004 |
 | Points de données totaux (2000 - 2026) | 2,535 |
 | Finishers cumulés 2000-2022 | 22,375,206 |
-| Finishers cumulés 2023-2026 | 13,282,411 |
-| Finishers cumulés totaux (2000 - 2026) | 35,657,617 |
+| Finishers cumulés 2023-2026 | 13,282,474 |
+| Finishers cumulés totaux (2000 - 2026) | 35,657,680 |
 | Temps moyens marathon | 91 |
 | Temps moyens semi-marathon | 52 |
 | Chronos vainqueurs Homme | 80 |
@@ -59,6 +59,6 @@
 - **868** épreuves de course à pied trackées dans le monde
 - **1943** couples événement × distance en base
 - Plus de **2,535** points de données historiques depuis 2000
-- **35,657,617** finishers cumulés sur la période 2000 - 2026
+- **35,657,680** finishers cumulés sur la période 2000 - 2026
 - Historique depuis **2000** (27 années de données)
 - **522** sponsors trackés sur **288** événements
