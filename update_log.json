@@ -1,6 +1,42 @@
 {
   "updates": [
     {
+      "event": "Adani Ahmedabad Marathon",
+      "date": "2026-11-29",
+      "data": {
+        "winner_men": "2:21:40",
+        "winner_women": "2:59:01"
+      },
+      "timestamp": "2026-12-07T10:23:18Z"
+    },
+    {
+      "event": "Estra Firenze Marathon",
+      "date": "2026-11-29",
+      "data": {
+        "winner_men": "2:09:21",
+        "winner_women": "2:25:51"
+      },
+      "timestamp": "2026-12-07T10:23:17Z"
+    },
+    {
+      "event": "Marathon de La Rochelle Serge Vigot",
+      "date": "2026-11-29",
+      "data": {
+        "winner_men": "2:08:59",
+        "winner_women": "2:31:44"
+      },
+      "timestamp": "2026-12-07T10:23:17Z"
+    },
+    {
+      "event": "Toyota Amazing Thailand Bangkok Marathon",
+      "date": "2026-11-29",
+      "data": {
+        "winner_men": "2:17:28",
+        "winner_women": "2:43:12"
+      },
+      "timestamp": "2026-12-07T10:23:17Z"
+    },
+    {
       "event": "St. Jude Memphis Marathon",
       "date": "2026-12-05",
       "data": {
@@ -1686,38 +1722,6 @@
         "finishers": 39473
       },
       "timestamp": "2026-09-21T10:04:07Z"
-    },
-    {
-      "event": "Royal Run",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 15274
-      },
-      "timestamp": "2026-09-21T07:55:57Z"
-    },
-    {
-      "event": "Transurban Bridge to Brisbane",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 27921
-      },
-      "timestamp": "2026-09-21T07:51:03Z"
-    },
-    {
-      "event": "Bangsaen10",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 8491
-      },
-      "timestamp": "2026-09-21T07:51:03Z"
-    },
-    {
-      "event": "Ukrop's Monument Avenue 10K",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 20316
-      },
-      "timestamp": "2026-09-21T07:51:03Z"
     }
   ]
 }

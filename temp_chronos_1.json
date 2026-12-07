@@ -1123,5 +1123,68 @@
   "nom_homme": null,
   "temps_femme": "03:07:22",
   "nom_femme": null
+ },
+ {
+  "course": "Toyota Amazing Thailand Bangkok Marathon",
+  "distance": "MARATHON",
+  "annee": 2026,
+  "temps_homme": "02:17:28",
+  "nom_homme": "Takele Ebisa",
+  "temps_femme": "02:43:12",
+  "nom_femme": "Seble Tadese"
+ },
+ {
+  "course": "Toyota Amazing Thailand Bangkok Marathon",
+  "distance": "SEMI",
+  "annee": 2026,
+  "temps_homme": "01:03:25",
+  "nom_homme": "Collins Kipkosgei",
+  "temps_femme": "01:13:11",
+  "nom_femme": "Margret Gati Chacha"
+ },
+ {
+  "course": "Toyota Amazing Thailand Bangkok Marathon",
+  "distance": "10KM",
+  "annee": 2026,
+  "temps_homme": "00:29:16",
+  "nom_homme": "Gosa Eyob Habtesilasse",
+  "temps_femme": "00:35:39",
+  "nom_femme": "Evangeline Makena Kathenya"
+ },
+ {
+  "course": "Marathon de La Rochelle Serge Vigot",
+  "distance": "MARATHON",
+  "annee": 2026,
+  "temps_homme": "02:08:59",
+  "nom_homme": "John Mburu Muiruri",
+  "temps_femme": "02:31:44",
+  "nom_femme": "Ashumar Zebenay"
+ },
+ {
+  "course": "Estra Firenze Marathon",
+  "distance": "MARATHON",
+  "annee": 2026,
+  "temps_homme": "02:09:21",
+  "nom_homme": "Suyume Diriba",
+  "temps_femme": "02:25:51",
+  "nom_femme": "Lucy Chepoghon Chelele"
+ },
+ {
+  "course": "Estra Firenze Marathon",
+  "distance": "10KM",
+  "annee": 2026,
+  "temps_homme": "00:30:35",
+  "nom_homme": "Nikolas Loss",
+  "temps_femme": "00:34:34",
+  "nom_femme": "Charline Heu"
+ },
+ {
+  "course": "Adani Ahmedabad Marathon",
+  "distance": "MARATHON",
+  "annee": 2026,
+  "temps_homme": "02:21:40",
+  "nom_homme": "Tirtha Pun",
+  "temps_femme": "02:59:01",
+  "nom_femme": "Bharti"
  }
 ]
