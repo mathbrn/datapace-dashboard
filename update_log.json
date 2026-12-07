@@ -1,6 +1,45 @@
 {
   "updates": [
     {
+      "event": "St. Jude Memphis Marathon",
+      "date": "2026-12-05",
+      "data": {
+        "finishers": 1950,
+        "winner_men": "2:32:02",
+        "winner_women": "3:07:22"
+      },
+      "timestamp": "2026-12-07T09:24:50Z"
+    },
+    {
+      "event": "Ho Chi Minh city marathon — semi et 10 km",
+      "date": "2026-12-06",
+      "data": {
+        "finishers": 13181
+      },
+      "timestamp": "2026-12-07T09:24:50Z"
+    },
+    {
+      "event": "Ho Chi Minh city marathon",
+      "date": "2026-12-06",
+      "data": {
+        "finishers": 3156,
+        "winner_men": "2:28:04",
+        "winner_women": "2:42:47"
+      },
+      "timestamp": "2026-12-07T09:24:50Z"
+    },
+    {
+      "event": "Hofu Yomiuri Marathon",
+      "date": "2026-12-06",
+      "data": {
+        "finishers": 2602,
+        "avg_time": "3:21:40",
+        "winner_men": "2:08:11",
+        "winner_women": "2:25:29"
+      },
+      "timestamp": "2026-12-07T09:24:50Z"
+    },
+    {
       "event": "Course de l'escalade",
       "date": "2026-12-06",
       "data": {
@@ -34,15 +73,6 @@
       "data": {
         "winner_men": "2:15:35",
         "winner_women": "2:32:20"
-      },
-      "timestamp": "2026-12-07T09:17:37Z"
-    },
-    {
-      "event": "Hofu Yomiuri Marathon",
-      "date": "2026-12-06",
-      "data": {
-        "winner_men": "2:08:11",
-        "winner_women": "2:25:29"
       },
       "timestamp": "2026-12-07T09:17:37Z"
     },
@@ -1686,22 +1716,6 @@
       "date": "2026-01-01",
       "data": {
         "finishers": 20316
-      },
-      "timestamp": "2026-09-21T07:51:03Z"
-    },
-    {
-      "event": "AJ Bell Great North Run",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 48719
-      },
-      "timestamp": "2026-09-21T07:51:03Z"
-    },
-    {
-      "event": "Media Maraton de Bogota",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 20665
       },
       "timestamp": "2026-09-21T07:51:03Z"
     }

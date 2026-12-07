@@ -771,6 +771,23 @@ confirmer la course servie. Les suffixes `H` (`42KH`, `10KH`) sont les
 - **WebFetch** fonctionne
 - **Couverture** : 500+ series de marathons mondiaux
 
+### 8a. Sportstats (sportstats.one) — Ho Chi Minh, St. Jude Memphis
+- **Page** : `https://sportstats.one/event/{slug}/leaderboard/{raceId}`
+  (une page par distance). robots.txt : `/api/` et `/_next/` interdits, le
+  reste autorise.
+- **Donnees** : le HTML embarque un bloc `raceStats.genders[]` avec
+  `finished` / `starters` par sexe (`m`, `f`, `u`) et le temps du premier
+  (`leader.rt`, en millisecondes, temps puce). **Finishers = somme des
+  `finished`**, jamais `starters`. Lu dans la page, pas via l'API.
+- **Temps moyen** : non disponible sans l'API (interdite).
+
+### 8c. PDF officiels japonais (Hofu Yomiuri)
+- `kry.co.jp/tv/marathon_{yyyy}/pdf/{n}_hofu_42_man.pdf` et `_woman.pdf`
+  (« 【Result】 »). Compter les lignes classees (rang + dossard), verifier la
+  continuite des rangs ; un meneur d'allure classe (« Pace6 ») compte. Le PDF
+  femmes 2026 portait par erreur l'en-tete « Dec. 7, 2025 » : trancher par le
+  numero d'edition et le chrono vainqueur.
+
 ### 8b. MultiSport Australia / SportSplits (City2Surf, Sydney Marathon...)
 - **URL** : `https://www.multisportaustralia.com.au/races/{slug}-{year}/events/{n}/results/individuals/{bib}`
 - **Astuce de comptage** : la page d'un athlete affiche son rang sous la forme
@@ -1255,7 +1272,7 @@ Scripts en place, relancables :
 | Mararun (Pekin) | 20 | 0 | resultats derriere un **captcha** et une recherche par dossard ; `/v1/match/lists` ne porte aucun compteur (`realCnt: "0"`) |
 | Splittime (Istanbul) | 11 | 0 | maraton.istanbul derriere un challenge Cloudflare (403) |
 
-### Six sources fermees par leur robots.txt — ne pas les crawler
+### Sources fermees par leur robots.txt — ne pas les crawler
 - **marathonview.net** : `Disallow: /` pour `ClaudeBot`, `Claude-Web` et
   `anthropic-ai`. C'etait la piste la plus large (500+ series avec historique
   annuel complet, le tableau se lit par Playwright). Elle est explicitement
@@ -1283,6 +1300,10 @@ Scripts en place, relancables :
   et toutes les epreuves chronometrees par Breizh Chrono : **saisie manuelle
   par l'utilisateur**. Le robots.txt affiche par `head -20` s'arretait avant
   cette ligne : lire le fichier **en entier**.
+- **myrace.ai** (California International Marathon) : `Disallow: /` pour
+  `ClaudeBot` et `anthropic-ai`, `/api/` interdit a tous. Saisie manuelle.
+- **api.rtrt.me** : `User-agent: *` / `Disallow: /` (constate le 7 decembre
+  2026). C'est l'API du fetcher RTRT (Great Run) : son usage est a revoir.
 
 **Verifier robots.txt AVANT d'ecrire un scraper** : trois des pistes les plus
 prometteuses se sont revelees interdites apres coup. Et lire le fichier

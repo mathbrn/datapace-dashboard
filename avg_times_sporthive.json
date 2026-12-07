@@ -2970,5 +2970,15 @@
     "avg_time": "01:51:57",
     "avg_speed_kmh": 11.31,
     "source": "endu"
+  },
+  {
+    "label": "Hofu Yomiuri Marathon 42K 2026",
+    "race": "Hofu Yomiuri Marathon",
+    "dist_m": 42195,
+    "year": 2026,
+    "count": 2602,
+    "avg_time": "03:21:40",
+    "avg_speed_kmh": 12.55,
+    "source": "kry.co.jp PDF officiels"
   }
 ]

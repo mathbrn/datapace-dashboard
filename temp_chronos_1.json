@@ -1087,5 +1087,41 @@
   "nom_homme": "Joshua Cheptegei",
   "temps_femme": "02:22:09",
   "nom_femme": "Joyce Chepkemoi Tele"
+ },
+ {
+  "course": "Ho Chi Minh city marathon",
+  "distance": "MARATHON",
+  "annee": 2026,
+  "temps_homme": "02:28:04",
+  "nom_homme": null,
+  "temps_femme": "02:42:47",
+  "nom_femme": null
+ },
+ {
+  "course": "Ho Chi Minh city marathon",
+  "distance": "SEMI",
+  "annee": 2026,
+  "temps_homme": "01:11:45",
+  "nom_homme": null,
+  "temps_femme": "01:19:14",
+  "nom_femme": null
+ },
+ {
+  "course": "Ho Chi Minh city marathon",
+  "distance": "10KM",
+  "annee": 2026,
+  "temps_homme": "00:34:40",
+  "nom_homme": null,
+  "temps_femme": "00:38:02",
+  "nom_femme": null
+ },
+ {
+  "course": "St. Jude Memphis Marathon",
+  "distance": "MARATHON",
+  "annee": 2026,
+  "temps_homme": "02:32:02",
+  "nom_homme": null,
+  "temps_femme": "03:07:22",
+  "nom_femme": null
  }
 ]
