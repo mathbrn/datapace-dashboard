@@ -87,7 +87,7 @@ new_partnerships = [
     # Valencia 2026
     {"event": "Valencia Marathon Trinidad Alfonso Zurich", "brand": "MSC", "type": "official", "years": [2025, 2026]},
     # Singapore 2026 - major change
-    {"event": "Standard Chartered Singapore Marathon", "brand": "Adidas", "type": "official", "years": [2026]},
+    {"event": "BYD Singapore International Marathon", "brand": "Adidas", "type": "official", "years": [2026]},
     # Cape Town 2026
     {"event": "Sanlam Cape Town Marathon", "brand": "Adidas", "type": "official", "years": [2026]},
     # Sydney 2026

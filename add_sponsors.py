@@ -105,10 +105,10 @@ new_partnerships = [
     # Manchester
     {"event": "Adidas Manchester Marathon", "brand": "Applied Nutrition", "type": "partner", "years": [2025]},
     # Singapore
-    {"event": "Standard Chartered Singapore Marathon", "brand": "BYD", "type": "title", "years": [2026]},
-    {"event": "Standard Chartered Singapore Marathon", "brand": "100PLUS", "type": "official", "years": [2025]},
-    {"event": "Standard Chartered Singapore Marathon", "brand": "OATSIDE", "type": "partner", "years": [2025]},
-    {"event": "Standard Chartered Singapore Marathon", "brand": "Ethiopian Airlines", "type": "partner", "years": [2025]},
+    {"event": "BYD Singapore International Marathon", "brand": "BYD", "type": "title", "years": [2026]},
+    {"event": "BYD Singapore International Marathon", "brand": "100PLUS", "type": "official", "years": [2025]},
+    {"event": "BYD Singapore International Marathon", "brand": "OATSIDE", "type": "partner", "years": [2025]},
+    {"event": "BYD Singapore International Marathon", "brand": "Ethiopian Airlines", "type": "partner", "years": [2025]},
     # Great North Run
     {"event": "AJ Bell Great North Run", "brand": "Solgar", "type": "partner", "years": [2025]},
     {"event": "AJ Bell Great North Run", "brand": "Aqua Pura", "type": "partner", "years": [2025]},

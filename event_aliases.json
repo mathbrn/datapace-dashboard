@@ -179,8 +179,11 @@
       "evenement": null
     },
     "byd singapore international marathon presented by adidas": {
-      "evenement": "Standard Chartered Singapore Marathon",
+      "evenement": "BYD Singapore International Marathon",
       "distance": "MARATHON"
+    },
+    "standard chartered singapore marathon": {
+      "evenement": "BYD Singapore International Marathon"
     }
   }
 }

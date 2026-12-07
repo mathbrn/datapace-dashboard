@@ -164,7 +164,7 @@ add("Standard Chartered Hong Kong Half Marathon", "https://www.hkmarathon.com/",
 add("Standard Chartered KL Marathon", "https://www.kl-marathon.com/", "https://www.kl-marathon.com/sponsorspromotions/sponsors/")
 add("Standard Chartered KL Half Marathon", "https://www.kl-marathon.com/", "https://www.kl-marathon.com/sponsorspromotions/sponsors/")
 add("Standard Chartered KL 10K", "https://www.kl-marathon.com/", "https://www.kl-marathon.com/sponsorspromotions/sponsors/")
-add("Standard Chartered Singapore Marathon", "https://www.singaporemarathon.com/", "https://www.singaporemarathon.com/community/sponsors/")
+add("BYD Singapore International Marathon", "https://www.singaporemarathon.com/", "https://www.singaporemarathon.com/community/sponsors/")
 add("Standard Chartered Singapore Half Marathon", "https://www.singaporemarathon.com/", "https://www.singaporemarathon.com/community/sponsors/")
 add("Statesman Capitol 10K", "https://www.cap10k.com/", "https://www.cap10k.com/sponsorships/")
 add("Stockholm Marathon", "https://www.stockholmmarathon.se/eng/", "https://www.stockholmmarathon.se/start/samarbetspartners/")

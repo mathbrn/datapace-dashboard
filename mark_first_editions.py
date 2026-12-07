@@ -57,7 +57,7 @@ FIRST_EDITIONS = {
     ("Oklahoma City Memorial Marathon", "MARATHON"): 2001,
     ("San Antonio Marathon", "MARATHON"): 2002,
     ("Denver Colfax Marathon", "MARATHON"): 2006,
-    ("Standard Chartered Singapore Marathon", "MARATHON"): 2002,
+    ("BYD Singapore International Marathon", "MARATHON"): 2002,
     ("Taipei Marathon", "MARATHON"): 1986,
     ("Tata Mumbai Marathon", "MARATHON"): 2004,
     ("Rock 'n' Roll Arizona Marathon", "MARATHON"): 2004,

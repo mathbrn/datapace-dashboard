@@ -260,9 +260,9 @@ marathon_data = [
     ("TCS New York City Marathon", "42K", 2023, "2:04:58", "2:27:23"),
     ("TCS New York City Marathon", "42K", 2024, "2:07:39", "2:24:35"),
     ("TCS New York City Marathon", "42K", 2025, "2:08:09", "2:19:51"),
-    # Standard Chartered Singapore Marathon
-    ("Standard Chartered Singapore Marathon", "42K", 2024, "2:16:06", "2:39:04"),
-    ("Standard Chartered Singapore Marathon", "42K", 2025, "2:15:40", "2:41:24"),
+    # BYD Singapore International Marathon
+    ("BYD Singapore International Marathon", "42K", 2024, "2:16:06", "2:39:04"),
+    ("BYD Singapore International Marathon", "42K", 2025, "2:15:40", "2:41:24"),
     # Taipei Marathon
     ("Taipei Marathon", "42K", 2023, "2:11:05", "2:27:14"),
     ("Taipei Marathon", "42K", 2024, "2:11:41", "2:32:47"),
