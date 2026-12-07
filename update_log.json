@@ -1,6 +1,15 @@
 {
   "updates": [
     {
+      "event": "Valencia Marathon Trinidad Alfonso Zurich",
+      "date": "2026-12-06",
+      "data": {
+        "winner_men": "2:03:11",
+        "winner_women": "2:15:31"
+      },
+      "timestamp": "2026-12-07T08:51:32Z"
+    },
+    {
       "event": "Powerade Milano Half Marathon",
       "date": "2026-11-22",
       "data": {
@@ -1692,14 +1701,6 @@
       "date": "2026-01-01",
       "data": {
         "finishers": 28949
-      },
-      "timestamp": "2026-09-21T07:51:03Z"
-    },
-    {
-      "event": "Sanlam Cape Town Marathon",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 18526
       },
       "timestamp": "2026-09-21T07:51:03Z"
     }

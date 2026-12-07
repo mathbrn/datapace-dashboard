@@ -236,7 +236,7 @@
     "platform": null,
     "country": "ESP",
     "distance": "MARATHON",
-    "notes": "Custom valenciaciudaddelrunning.com",
+    "notes": "resultados.valenciaciudaddelrunning.com : robots.txt Disallow / (ClaudeBot bloque explicitement, 7 dec. 2026). Finishers a saisir a la main ; chronos vainqueurs via World Athletics.",
     "name": "Valencia Marathon Trinidad Alfonso Zurich"
   },
   "zurich maratón de sevilla": {
@@ -630,7 +630,8 @@
     "platform": null,
     "country": "ESP",
     "distance": "SEMI",
-    "name": "Valencia Half Marathon Trinidad Alfonso Zurich"
+    "name": "Valencia Half Marathon Trinidad Alfonso Zurich",
+    "notes": "resultados.valenciaciudaddelrunning.com : robots.txt Disallow / (ClaudeBot bloque explicitement, 7 dec. 2026). Finishers a saisir a la main ; chronos vainqueurs via World Athletics."
   },
   "warsaw half marathon": {
     "platform": "sts-timing",

@@ -1255,7 +1255,7 @@ Scripts en place, relancables :
 | Mararun (Pekin) | 20 | 0 | resultats derriere un **captcha** et une recherche par dossard ; `/v1/match/lists` ne porte aucun compteur (`realCnt: "0"`) |
 | Splittime (Istanbul) | 11 | 0 | maraton.istanbul derriere un challenge Cloudflare (403) |
 
-### Quatre sources fermees par leur robots.txt — ne pas les crawler
+### Cinq sources fermees par leur robots.txt — ne pas les crawler
 - **marathonview.net** : `Disallow: /` pour `ClaudeBot`, `Claude-Web` et
   `anthropic-ai`. C'etait la piste la plus large (500+ series avec historique
   annuel complet, le tableau se lit par Playwright). Elle est explicitement
@@ -1270,6 +1270,13 @@ Scripts en place, relancables :
   **Maratona do Porto** : runporto.com ne publie aucun resultat, la presse ne
   donne que des inscrits (chiffres ronds). Ces deux epreuves sont donc hors
   d'atteinte et leurs cellules restent vides.
+- **resultados.valenciaciudaddelrunning.com** (7 decembre 2026) : `Disallow: /`
+  pour tout agent, et blocage explicite de `ClaudeBot` / `Claude-Web`. C'est
+  le seul hebergeur des classements du marathon et du semi de Valencia (la
+  page du site principal n'est qu'un iframe vers lui). Finishers et temps
+  moyen : **saisie manuelle par l'utilisateur**. Les chronos vainqueurs
+  restent accessibles par World Athletics
+  (`getCalendarCompetitionResults`, competitionId du calendrier).
 
 **Verifier robots.txt AVANT d'ecrire un scraper** : trois des pistes les plus
 prometteuses se sont revelees interdites apres coup. Et lire le fichier
