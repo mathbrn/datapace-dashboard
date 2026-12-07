@@ -1255,7 +1255,7 @@ Scripts en place, relancables :
 | Mararun (Pekin) | 20 | 0 | resultats derriere un **captcha** et une recherche par dossard ; `/v1/match/lists` ne porte aucun compteur (`realCnt: "0"`) |
 | Splittime (Istanbul) | 11 | 0 | maraton.istanbul derriere un challenge Cloudflare (403) |
 
-### Cinq sources fermees par leur robots.txt — ne pas les crawler
+### Six sources fermees par leur robots.txt — ne pas les crawler
 - **marathonview.net** : `Disallow: /` pour `ClaudeBot`, `Claude-Web` et
   `anthropic-ai`. C'etait la piste la plus large (500+ series avec historique
   annuel complet, le tableau se lit par Playwright). Elle est explicitement
@@ -1277,6 +1277,12 @@ Scripts en place, relancables :
   moyen : **saisie manuelle par l'utilisateur**. Les chronos vainqueurs
   restent accessibles par World Athletics
   (`getCalendarCompetitionResults`, competitionId du calendrier).
+- **live.breizhchrono.com** (7 decembre 2026) : `Disallow: /external/*` pour
+  tout agent — c'est justement le chemin des pages de live/classement
+  (`/external/live5/index.jsp?reference=...`). Saucony 10km de la Tour Eiffel
+  et toutes les epreuves chronometrees par Breizh Chrono : **saisie manuelle
+  par l'utilisateur**. Le robots.txt affiche par `head -20` s'arretait avant
+  cette ligne : lire le fichier **en entier**.
 
 **Verifier robots.txt AVANT d'ecrire un scraper** : trois des pistes les plus
 prometteuses se sont revelees interdites apres coup. Et lire le fichier
