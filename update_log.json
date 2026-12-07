@@ -4,10 +4,11 @@
       "event": "Saucony 10km de la Tour Eiffel",
       "date": "2026-12-06",
       "data": {
+        "finishers": 18232,
         "winner_men": "0:28:50",
         "winner_women": "0:32:39"
       },
-      "timestamp": "2026-12-07T09:13:29Z"
+      "timestamp": "2026-12-07T09:14:07Z"
     },
     {
       "event": "Valencia Marathon Trinidad Alfonso Zurich",
@@ -1695,14 +1696,6 @@
       "date": "2026-01-01",
       "data": {
         "finishers": 45578
-      },
-      "timestamp": "2026-09-21T07:51:03Z"
-    },
-    {
-      "event": "21K de Montréal",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 3790
       },
       "timestamp": "2026-09-21T07:51:03Z"
     }
