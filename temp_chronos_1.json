@@ -1042,5 +1042,50 @@
   "nom_homme": null,
   "temps_femme": "00:32:39",
   "nom_femme": null
+ },
+ {
+  "course": "Hofu Yomiuri Marathon",
+  "distance": "MARATHON",
+  "annee": 2026,
+  "temps_homme": "02:08:11",
+  "nom_homme": "Derese Workneh",
+  "temps_femme": "02:25:29",
+  "nom_femme": "Yuka Ando"
+ },
+ {
+  "course": "Course de l'escalade",
+  "distance": "AUTRE",
+  "annee": 2026,
+  "temps_homme": "00:20:35",
+  "nom_homme": "Jimmy Gressier",
+  "temps_femme": "00:23:40",
+  "nom_femme": "Winnie Jeptarus"
+ },
+ {
+  "course": "Shenzhen Marathon",
+  "distance": "MARATHON",
+  "annee": 2026,
+  "temps_homme": "02:15:35",
+  "nom_homme": "Sammy Kitwara",
+  "temps_femme": "02:32:20",
+  "nom_femme": "Anchialem Haymanot"
+ },
+ {
+  "course": "Standard Chartered Singapore Marathon",
+  "distance": "MARATHON",
+  "annee": 2026,
+  "temps_homme": "02:17:09",
+  "nom_homme": "Dechasa Alemu",
+  "temps_femme": "02:33:03",
+  "nom_femme": "Volha Mazuronak"
+ },
+ {
+  "course": "Shanghai Marathon",
+  "distance": "MARATHON",
+  "annee": 2026,
+  "temps_homme": "02:07:00",
+  "nom_homme": "Joshua Cheptegei",
+  "temps_femme": "02:22:09",
+  "nom_femme": "Joyce Chepkemoi Tele"
  }
 ]

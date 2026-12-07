@@ -1,6 +1,52 @@
 {
   "updates": [
     {
+      "event": "Course de l'escalade",
+      "date": "2026-12-06",
+      "data": {
+        "finishers": 52936,
+        "winner_men": "0:20:35",
+        "winner_women": "0:23:40"
+      },
+      "timestamp": "2026-12-07T09:17:37Z"
+    },
+    {
+      "event": "Shanghai Marathon",
+      "date": "2026-12-06",
+      "data": {
+        "winner_men": "2:07:00",
+        "winner_women": "2:22:09"
+      },
+      "timestamp": "2026-12-07T09:17:37Z"
+    },
+    {
+      "event": "Standard Chartered Singapore Marathon",
+      "date": "2026-12-06",
+      "data": {
+        "winner_men": "2:17:09",
+        "winner_women": "2:33:03"
+      },
+      "timestamp": "2026-12-07T09:17:37Z"
+    },
+    {
+      "event": "Shenzhen Marathon",
+      "date": "2026-12-06",
+      "data": {
+        "winner_men": "2:15:35",
+        "winner_women": "2:32:20"
+      },
+      "timestamp": "2026-12-07T09:17:37Z"
+    },
+    {
+      "event": "Hofu Yomiuri Marathon",
+      "date": "2026-12-06",
+      "data": {
+        "winner_men": "2:08:11",
+        "winner_women": "2:25:29"
+      },
+      "timestamp": "2026-12-07T09:17:37Z"
+    },
+    {
       "event": "Saucony 10km de la Tour Eiffel",
       "date": "2026-12-06",
       "data": {
@@ -1656,46 +1702,6 @@
       "date": "2026-01-01",
       "data": {
         "finishers": 20665
-      },
-      "timestamp": "2026-09-21T07:51:03Z"
-    },
-    {
-      "event": "Asics Run Melbourne",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 11462
-      },
-      "timestamp": "2026-09-21T07:51:03Z"
-    },
-    {
-      "event": "Rock 'n' Roll Running Series San Diego",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 17515
-      },
-      "timestamp": "2026-09-21T07:51:03Z"
-    },
-    {
-      "event": "IU Health 500 Festival Mini-Marathon",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 22323
-      },
-      "timestamp": "2026-09-21T07:51:03Z"
-    },
-    {
-      "event": "Hoka Runaway Sydney Half Marathon",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 24377
-      },
-      "timestamp": "2026-09-21T07:51:03Z"
-    },
-    {
-      "event": "Göteborgsvarvet",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 45578
       },
       "timestamp": "2026-09-21T07:51:03Z"
     }

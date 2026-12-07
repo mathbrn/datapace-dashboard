@@ -177,6 +177,10 @@
     },
     "jtbc seoul marathon": {
       "evenement": null
+    },
+    "byd singapore international marathon presented by adidas": {
+      "evenement": "Standard Chartered Singapore Marathon",
+      "distance": "MARATHON"
     }
   }
 }
