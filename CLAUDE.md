@@ -1304,6 +1304,26 @@ Scripts en place, relancables :
   `ClaudeBot` et `anthropic-ai`, `/api/` interdit a tous. Saisie manuelle.
 - **api.rtrt.me** : `User-agent: *` / `Disallow: /` (constate le 7 decembre
   2026). C'est l'API du fetcher RTRT (Great Run) : son usage est a revoir.
+- **my.raceresult.com** (Bangkok, Gulf Bank 642 via suffix.events) : pages
+  autorisees mais vides ; les donnees passent par `/RRPublish` et
+  `/*/*/list`, interdits a tous.
+- **runizen.com** (Pink City Half) : `/results/` et `/embed/` interdits
+  nommement a `ClaudeBot`.
+- **sportstimingsolutions.in** (Ahmedabad, courses indiennes) :
+  `/frontend/api/` interdit a tous — c'est le chemin decrit en section 10.
+- **ENDU** : `www.endu.net/api/` et `api.endu.net` interdits a tous. Seule la
+  page rendue (classement public par defilement) reste lisible (Milano21).
+
+**ARBITRAGE EN ATTENTE (7 decembre 2026) — robots.txt geres par Cloudflare.**
+`sportinnovation.fr`, `results.sportinnovation.fr` et `results.timeto.com`
+(TimeTo, chronometreur des epreuves ASO) servent le robots.txt type
+Cloudflare : `User-agent: *` -> `Allow: /`, `Content-Signal: ai-train=no`,
+puis `Disallow: /` pour une liste de robots d'**entrainement** d'IA, dont
+`ClaudeBot`, `Claude-Web` et `anthropic-ai`. `Claude-User` (recuperation a la
+demande d'un utilisateur) n'y figure pas. Question posee a l'utilisateur :
+traiter ces blocages « entrainement » comme une interdiction de la collecte
+du dashboard (alors TimeTo, le fetcher du cron compris, est a arreter), ou
+non. En attendant, ne pas lancer de nouvelle collecte TimeTo.
 
 **Verifier robots.txt AVANT d'ecrire un scraper** : trois des pistes les plus
 prometteuses se sont revelees interdites apres coup. Et lire le fichier
