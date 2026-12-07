@@ -4,10 +4,11 @@
       "event": "Valencia Marathon Trinidad Alfonso Zurich",
       "date": "2026-12-06",
       "data": {
+        "finishers": 31240,
         "winner_men": "2:03:11",
         "winner_women": "2:15:31"
       },
-      "timestamp": "2026-12-07T08:51:32Z"
+      "timestamp": "2026-12-07T09:08:24Z"
     },
     {
       "event": "Powerade Milano Half Marathon",
@@ -1693,14 +1694,6 @@
       "date": "2026-01-01",
       "data": {
         "finishers": 3790
-      },
-      "timestamp": "2026-09-21T07:51:03Z"
-    },
-    {
-      "event": "Maratón de la Ciudad de México Telcel",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 28949
       },
       "timestamp": "2026-09-21T07:51:03Z"
     }
