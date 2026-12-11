@@ -1,7 +1,7 @@
 {
  "_commentaire": "Genere par maj_labels_wa.py : niveau de label World Athletics (Platinum, Gold, Elite, Label) par ligne 'Evenement|DISTANCE'. Ne pas editer a la main ; corriger un rapprochement dans event_aliases.json.",
  "annee": 2026,
- "maj_le": "2026-12-04",
+ "maj_le": "2026-12-11",
  "labels": {
   "10K Night Race Prague|10KM": {
    "label": "Label",
@@ -85,6 +85,13 @@
    "annee": 2026,
    "nom_wa": "BOLDERBoulder",
    "wa_id": 7238420,
+   "score": 1.0
+  },
+  "BYD Singapore International Marathon|MARATHON": {
+   "label": "Gold",
+   "annee": 2026,
+   "nom_wa": "BYD Singapore International Marathon presented by Adidas",
+   "wa_id": 7235595,
    "score": 1.0
   },
   "Bajaj Pune Marathon|MARATHON": {
@@ -360,13 +367,6 @@
    "wa_id": 7242300,
    "score": 1.0
   },
-  "Fukuoka Marathon|MARATHON": {
-   "label": "Elite",
-   "annee": 2026,
-   "nom_wa": "Fukuoka International Marathon",
-   "wa_id": 7236406,
-   "score": 1.0
-  },
   "Fuzhou Marathon|MARATHON": {
    "label": "Elite",
    "annee": 2026,
@@ -519,13 +519,6 @@
    "annee": 2026,
    "nom_wa": "Harmonie Mutuelle 20km de Paris",
    "wa_id": 7245952,
-   "score": 1.0
-  },
-  "Ho Chi Minh city marathon|MARATHON": {
-   "label": "Label",
-   "annee": 2026,
-   "nom_wa": "Techcombank Ho Chi Minh International Marathon",
-   "wa_id": 7248494,
    "score": 1.0
   },
   "Hofu Yomiuri Marathon|MARATHON": {
@@ -699,8 +692,8 @@
   "Maraton Murcia Costa Calida|MARATHON": {
    "label": "Label",
    "annee": 2026,
-   "nom_wa": "TotalEnergies Media Maratón Murcia Costa Cálida",
-   "wa_id": 7237038,
+   "nom_wa": "TotalEnergies Maratón Murcia Costa Cálida",
+   "wa_id": 7235994,
    "score": 1.0
   },
   "Maraton de Cali|MARATHON": {
@@ -1060,13 +1053,6 @@
    "wa_id": 7239890,
    "score": 0.571
   },
-  "BYD Singapore International Marathon|MARATHON": {
-   "label": "Gold",
-   "annee": 2026,
-   "nom_wa": "BYD Singapore International Marathon presented by Adidas",
-   "wa_id": 7235595,
-   "score": 1.0
-  },
   "Stockholm Marathon|MARATHON": {
    "label": "Label",
    "annee": 2026,
@@ -1341,14 +1327,14 @@
    "lieu": "Bolzano (ITA)"
   },
   {
-   "nom": "BOclassic Alto Adige - 10km",
-   "label": "Label",
-   "lieu": "Bolzano (ITA)"
-  },
-  {
    "nom": "101ª Corrida Internacional de São Silvestre",
    "label": "Label",
    "lieu": "São Paulo (BRA)"
+  },
+  {
+   "nom": "BOclassic Alto Adige - 10km",
+   "label": "Label",
+   "lieu": "Bolzano (ITA)"
   },
   {
    "nom": "Shanghai Elite 10K Race",
@@ -1356,7 +1342,7 @@
    "lieu": "Shanghai (CHN)"
   },
   {
-   "nom": "3rd Lok Sahaita 10K Women's Run",
+   "nom": "3rd Lok Sahaita Marathon",
    "label": "Label",
    "lieu": "Sukkur (PAK)"
   },
@@ -1366,7 +1352,7 @@
    "lieu": "Shenzhen (CHN)"
   },
   {
-   "nom": "3rd Lok Sahaita Marathon",
+   "nom": "3rd Lok Sahaita 10K Women's Run",
    "label": "Label",
    "lieu": "Sukkur (PAK)"
   },
@@ -1391,29 +1377,9 @@
    "lieu": "Rawhide Events Center, Chandler, AZ (USA)"
   },
   {
-   "nom": "Galaxy Entertainment Macao International Marathon",
-   "label": "Label",
-   "lieu": "Macao (MAC)"
-  },
-  {
-   "nom": "Pampulha Round- 27ª Volta Internacional da Pampulha",
-   "label": "Label",
-   "lieu": "Belo Horizonte (BRA)"
-  },
-  {
    "nom": "Semi Marathon International Tamansourt",
    "label": "Label",
    "lieu": "Tamansourt (MAR)"
-  },
-  {
-   "nom": "Brunei International Half Marathon",
-   "label": "Label",
-   "lieu": "B.S.Begawan (BRU)"
-  },
-  {
-   "nom": "Xiamen Haicang Half Marathon",
-   "label": "Label",
-   "lieu": "Xiamen (CHN)"
   },
   {
    "nom": "Pertamina ECO Runfest",
@@ -1426,14 +1392,34 @@
    "lieu": "Macao (MAC)"
   },
   {
+   "nom": "Pampulha Round- 27ª Volta Internacional da Pampulha",
+   "label": "Label",
+   "lieu": "Belo Horizonte (BRA)"
+  },
+  {
+   "nom": "Galaxy Entertainment Macao International Marathon",
+   "label": "Label",
+   "lieu": "Macao (MAC)"
+  },
+  {
+   "nom": "Brunei International Half Marathon",
+   "label": "Label",
+   "lieu": "B.S.Begawan (BRU)"
+  },
+  {
+   "nom": "Xiamen Haicang Half Marathon",
+   "label": "Label",
+   "lieu": "Xiamen (CHN)"
+  },
+  {
+   "nom": "Techcombank Ho Chi Minh International Marathon - 5km",
+   "label": "Label",
+   "lieu": "Ho Chi-Minh (VIE)"
+  },
+  {
    "nom": "Red Sea Half Marathon",
    "label": "Label",
    "lieu": "Aqaba (JOR)"
-  },
-  {
-   "nom": "Beirut Marathon",
-   "label": "Label",
-   "lieu": "Beirut (LBN)"
   },
   {
    "nom": "Venus Womens Half Marathon",
@@ -1444,6 +1430,11 @@
    "nom": "Guang'an Marathon",
    "label": "Label",
    "lieu": "Guang'an (CHN)"
+  },
+  {
+   "nom": "Beirut Marathon",
+   "label": "Label",
+   "lieu": "Beirut (LBN)"
   },
   {
    "nom": "Manchester Road Race",
@@ -1461,19 +1452,14 @@
    "lieu": "Yiwu (CHN)"
   },
   {
-   "nom": "TIAA Philadelphia Marathon",
-   "label": "Label",
-   "lieu": "Philadelphia, PA (USA)"
-  },
-  {
    "nom": "Huangshi Half Marathon",
    "label": "Elite",
    "lieu": "Huangshi (CHN)"
   },
   {
-   "nom": "Bank of China Hong Kong-Zhuhai-Macao Bridge Half Marathon",
-   "label": "Platinum",
-   "lieu": "Hong Kong (HKG)"
+   "nom": "TIAA Philadelphia Marathon",
+   "label": "Label",
+   "lieu": "Philadelphia, PA (USA)"
   },
   {
    "nom": "Maratona de Curitiba",
@@ -1481,9 +1467,9 @@
    "lieu": "Curitiba (BRA)"
   },
   {
-   "nom": "November Run, 5 km - 10 km",
+   "nom": "Guilin Marathon",
    "label": "Label",
-   "lieu": "Gevgelija (MKD)"
+   "lieu": "Guilin (CHN)"
   },
   {
    "nom": "Nanchang Marathon",
@@ -1491,9 +1477,14 @@
    "lieu": "Nanchang (CHN)"
   },
   {
-   "nom": "Guilin Marathon",
+   "nom": "Bank of China Hong Kong-Zhuhai-Macao Bridge Half Marathon",
+   "label": "Platinum",
+   "lieu": "Hong Kong (HKG)"
+  },
+  {
+   "nom": "November Run, 5 km - 10 km",
    "label": "Label",
-   "lieu": "Guilin (CHN)"
+   "lieu": "Gevgelija (MKD)"
   },
   {
    "nom": "Abuja Premium Trust Half Marathon",
@@ -1506,9 +1497,9 @@
    "lieu": "South Tangerang (INA)"
   },
   {
-   "nom": "Korat Marathon",
+   "nom": "Hangzhou Qiantang Women's Half Marathon",
    "label": "Label",
-   "lieu": "Nakhon Ratchasima (THA)"
+   "lieu": "Hangzhou (CHN)"
   },
   {
    "nom": "Boston Half",
@@ -1516,14 +1507,14 @@
    "lieu": "Boston, MA (USA)"
   },
   {
-   "nom": "Hangzhou Qiantang Women's Half Marathon",
-   "label": "Label",
-   "lieu": "Hangzhou (CHN)"
-  },
-  {
    "nom": "Gaochun Marathon",
    "label": "Label",
    "lieu": "Gaochun (CHN)"
+  },
+  {
+   "nom": "Korat Marathon",
+   "label": "Label",
+   "lieu": "Nakhon Ratchasima (THA)"
   },
   {
    "nom": "Xichang Lake Qionghai Wetlands Marathon",
@@ -1531,9 +1522,9 @@
    "lieu": "Xichang (CHN)"
   },
   {
-   "nom": "Yichang Marathon",
-   "label": "Label",
-   "lieu": "Yichang (CHN)"
+   "nom": "ChangZhou West Taihu Lake Half Marathon",
+   "label": "Elite",
+   "lieu": "Changzhou (CHN)"
   },
   {
    "nom": "Round Lihu Lake Half Marathon",
@@ -1541,19 +1532,14 @@
    "lieu": "Wuxi (CHN)"
   },
   {
-   "nom": "ChangZhou West Taihu Lake Half Marathon",
-   "label": "Elite",
-   "lieu": "Changzhou (CHN)"
+   "nom": "Yichang Marathon",
+   "label": "Label",
+   "lieu": "Yichang (CHN)"
   },
   {
    "nom": "Abbott Dash to the Finish Line 5K",
    "label": "Label",
    "lieu": "New York, NY (USA)"
-  },
-  {
-   "nom": "Mae Moh Half Marathon",
-   "label": "Label",
-   "lieu": "Lampang (THA)"
   },
   {
    "nom": "Venicemarathon",
@@ -1564,6 +1550,11 @@
    "nom": "Media Maratón del Callao",
    "label": "Label",
    "lieu": "Callao (PER)"
+  },
+  {
+   "nom": "Mae Moh Half Marathon",
+   "label": "Label",
+   "lieu": "Lampang (THA)"
   },
   {
    "nom": "Xi'an Marathon",
@@ -1586,14 +1577,14 @@
    "lieu": "Montréal (CAN)"
   },
   {
-   "nom": "Košice Peace Marathon",
-   "label": "Label",
-   "lieu": "Košice (SVK)"
-  },
-  {
    "nom": "tRUNsylvania International 10K Brasov",
    "label": "Elite",
    "lieu": "Brasov (ROU)"
+  },
+  {
+   "nom": "Košice Peace Marathon",
+   "label": "Label",
+   "lieu": "Košice (SVK)"
   },
   {
    "nom": "TC 10K",
@@ -1606,14 +1597,14 @@
    "lieu": "Amman (JOR)"
   },
   {
-   "nom": "Maratona Salvador",
-   "label": "Label",
-   "lieu": "Salvador (BRA)"
-  },
-  {
    "nom": "Heart to Heart 5k Presented by BCH",
    "label": "Label",
    "lieu": "Boulder, CO (USA)"
+  },
+  {
+   "nom": "Maratona Salvador",
+   "label": "Label",
+   "lieu": "Salvador (BRA)"
   },
   {
    "nom": "Garoto 10 Miles - 35ª Dez Milhas Garoto",
@@ -1626,19 +1617,19 @@
    "lieu": "Lusaka (ZAM)"
   },
   {
-   "nom": "Meia Maratona do Sol Sicredi",
-   "label": "Label",
-   "lieu": "Natal (BRA)"
-  },
-  {
    "nom": "Maratón Ciudad de Buenos Aires",
    "label": "Label",
    "lieu": "Buenos Aires (ARG)"
   },
   {
-   "nom": "Scenic Half Marathon Krabi",
+   "nom": "Meia Maratona do Sol Sicredi",
    "label": "Label",
-   "lieu": "Krabi (THA)"
+   "lieu": "Natal (BRA)"
+  },
+  {
+   "nom": "New Balance 5th Avenue Mile",
+   "label": "Label",
+   "lieu": "New York, NY (USA)"
   },
   {
    "nom": "Izmir Half Marathon",
@@ -1646,9 +1637,9 @@
    "lieu": "Izmir (TUR)"
   },
   {
-   "nom": "New Balance 5th Avenue Mile",
+   "nom": "Scenic Half Marathon Krabi",
    "label": "Label",
-   "lieu": "New York, NY (USA)"
+   "lieu": "Krabi (THA)"
   },
   {
    "nom": "Brose Night Run Prievidza",
@@ -1661,14 +1652,14 @@
    "lieu": "Düsseldorf (GER)"
   },
   {
-   "nom": "Telekom Night Run Bratislava",
-   "label": "Label",
-   "lieu": "Bratislava (SVK)"
-  },
-  {
    "nom": "11. Wizz Air Warsaw Praski Night Half Marathon",
    "label": "Label",
    "lieu": "Warszawa (POL)"
+  },
+  {
+   "nom": "Telekom Night Run Bratislava",
+   "label": "Label",
+   "lieu": "Bratislava (SVK)"
   },
   {
    "nom": "Maratona Internacional de Floripa Fibra",
@@ -1681,14 +1672,9 @@
    "lieu": "Stockholm (SWE)"
   },
   {
-   "nom": "XXII 10 km Internacional Guadalajara Bomberos",
+   "nom": "Songkhla Marathon",
    "label": "Label",
-   "lieu": "Guadalajara (MEX)"
-  },
-  {
-   "nom": "Antrim Coast 5k",
-   "label": "Label",
-   "lieu": "Larne (GBR)"
+   "lieu": "Songkhla (THA)"
   },
   {
    "nom": "Media Maratón Ciudad de Buenos Aires",
@@ -1701,9 +1687,14 @@
    "lieu": "Larne (GBR)"
   },
   {
-   "nom": "Songkhla Marathon",
+   "nom": "XXII 10 km Internacional Guadalajara Bomberos",
    "label": "Label",
-   "lieu": "Songkhla (THA)"
+   "lieu": "Guadalajara (MEX)"
+  },
+  {
+   "nom": "Antrim Coast 5k",
+   "label": "Label",
+   "lieu": "Larne (GBR)"
   },
   {
    "nom": "Tusker Lite Mount Rwenzori Marathon",
@@ -1721,9 +1712,9 @@
    "lieu": "Cali (COL)"
   },
   {
-   "nom": "Sunshine Coast Marathon Festival",
+   "nom": "Scenic Half Marathon Rayong",
    "label": "Label",
-   "lieu": "Sunshine Coast (AUS)"
+   "lieu": "Rayong (THA)"
   },
   {
    "nom": "Sunshine Coast Marathon Festival",
@@ -1731,9 +1722,9 @@
    "lieu": "Alexandra Headland, Sunshine Coast (AUS)"
   },
   {
-   "nom": "Scenic Half Marathon Rayong",
+   "nom": "Sunshine Coast Marathon Festival",
    "label": "Label",
-   "lieu": "Rayong (THA)"
+   "lieu": "Sunshine Coast (AUS)"
   },
   {
    "nom": "TD Beach to Beacon 10K Road Race",
@@ -1741,9 +1732,9 @@
    "lieu": "1000 Shore Road, Cape Elizabeth, ME (USA)"
   },
   {
-   "nom": "SP City Marathon",
-   "label": "Label",
-   "lieu": "São Paulo (BRA)"
+   "nom": "Media Maraton de Bogota",
+   "label": "Elite",
+   "lieu": "Bogotá (COL)"
   },
   {
    "nom": "Yala Marathon",
@@ -1751,9 +1742,9 @@
    "lieu": "Yala (THA)"
   },
   {
-   "nom": "Media Maraton de Bogota",
-   "label": "Elite",
-   "lieu": "Bogotá (COL)"
+   "nom": "SP City Marathon",
+   "label": "Label",
+   "lieu": "São Paulo (BRA)"
   },
   {
    "nom": "Giro Podistico Internazionale di Castelbuono",
@@ -1781,14 +1772,14 @@
    "lieu": "Gold Coast (AUS)"
   },
   {
-   "nom": "10KM Port Gentil",
-   "label": "Gold",
-   "lieu": "Port Gentil (GAB)"
-  },
-  {
    "nom": "tRUNsylvania International 10K Cluj",
    "label": "Label",
    "lieu": "Cluj-Napoca (ROU)"
+  },
+  {
+   "nom": "10KM Port Gentil",
+   "label": "Gold",
+   "lieu": "Port Gentil (GAB)"
   },
   {
    "nom": "Guizhou Zhenning Huangguoshu Half Marathon",
@@ -1821,9 +1812,9 @@
    "lieu": "New York, NY (USA)"
   },
   {
-   "nom": "41º Maratona Internacional de Porto Alegre",
+   "nom": "10K SP challenge",
    "label": "Label",
-   "lieu": "Porto Alegre (BRA)"
+   "lieu": "São Paulo (BRA)"
   },
   {
    "nom": "McGrath Launceston Running Festival - Peppers Silo Half Marathon",
@@ -1831,9 +1822,9 @@
    "lieu": "Riverbend Park, Launceston (AUS)"
   },
   {
-   "nom": "10K SP challenge",
+   "nom": "41º Maratona Internacional de Porto Alegre",
    "label": "Label",
-   "lieu": "São Paulo (BRA)"
+   "lieu": "Porto Alegre (BRA)"
   },
   {
    "nom": "Okpekpe 10KM Road Race",
@@ -1871,11 +1862,6 @@
    "lieu": "Songkhla (THA)"
   },
   {
-   "nom": "Meia Maratona Internacional de Florianópolis Oakberry",
-   "label": "Label",
-   "lieu": "Florianópolis (BRA)"
-  },
-  {
    "nom": "Phoenix Energy Belfast City Marathon",
    "label": "Label",
    "lieu": "Belfast (GBR)"
@@ -1884,6 +1870,11 @@
    "nom": "UPMC Health Plan Pittsburgh Half Marathon",
    "label": "Label",
    "lieu": "Pittsburgh, PA (USA)"
+  },
+  {
+   "nom": "Meia Maratona Internacional de Florianópolis Oakberry",
+   "label": "Label",
+   "lieu": "Florianópolis (BRA)"
   },
   {
    "nom": "Durban International Marathon",
@@ -1911,9 +1902,9 @@
    "lieu": "Beijing (CHN)"
   },
   {
-   "nom": "Boston 5K",
+   "nom": "10 km en Ruta Villa de Laredo",
    "label": "Label",
-   "lieu": "Boston, MA (USA)"
+   "lieu": "Laredo (ESP)"
   },
   {
    "nom": "B.A.A. Invitational Mile",
@@ -1921,14 +1912,9 @@
    "lieu": "Boston, MA (USA)"
   },
   {
-   "nom": "10 km en Ruta Villa de Laredo",
+   "nom": "Boston 5K",
    "label": "Label",
-   "lieu": "Laredo (ESP)"
-  },
-  {
-   "nom": "DOZ Maraton Łódź",
-   "label": "Label",
-   "lieu": "Łódź (POL)"
+   "lieu": "Boston, MA (USA)"
   },
   {
    "nom": "Nanjing Xianlin Half Marathon",
@@ -1936,9 +1922,9 @@
    "lieu": "Nanjing (CHN)"
   },
   {
-   "nom": "Yangling Marathon",
+   "nom": "Hannover Marathon",
    "label": "Label",
-   "lieu": "Yangling (CHN)"
+   "lieu": "Friedrichswall, Hannover (GER)"
   },
   {
    "nom": "Huai'an Marathon",
@@ -1946,9 +1932,14 @@
    "lieu": "Huai'an (CHN)"
   },
   {
-   "nom": "Hannover Marathon",
+   "nom": "DOZ Maraton Łódź",
    "label": "Label",
-   "lieu": "Friedrichswall, Hannover (GER)"
+   "lieu": "Łódź (POL)"
+  },
+  {
+   "nom": "Yangling Marathon",
+   "label": "Label",
+   "lieu": "Yangling (CHN)"
   },
   {
    "nom": "Tashkent Marathon",
@@ -1984,11 +1975,6 @@
    "nom": "Sands China Macao International 10K",
    "label": "Label",
    "lieu": "Macao (MAC)"
-  },
-  {
-   "nom": "Recordowa Dziesiatka",
-   "label": "Label",
-   "lieu": "Tor regatowy Malta, Poznan (POL)"
   },
   {
    "nom": "XVIII Medio Maraton a Coruña 21",

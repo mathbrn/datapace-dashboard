@@ -1,7 +1,7 @@
 {
  "_commentaire": "Genere par maj_dates_editions.py : date de l'edition de l'annee par ligne 'Evenement|DISTANCE'. Ne pas editer a la main ; corriger un rapprochement dans event_aliases.json.",
  "annee": 2026,
- "maj_le": "2026-12-04",
+ "maj_le": "2026-12-11",
  "dates": {
   "10K Night Race Prague|10KM": {
    "date": "2026-09-05",
@@ -190,6 +190,16 @@
    "source": "WA",
    "nom_ext": "BOLDERBoulder",
    "score": 1.0
+  },
+  "BYD Singapore International Marathon|MARATHON": {
+   "date": "2026-12-06",
+   "source": "WA",
+   "nom_ext": "BYD Singapore International Marathon presented by Adidas",
+   "score": 1.0
+  },
+  "BYD Singapore International Marathon|SEMI": {
+   "date": "2026-12-06",
+   "source": "evenement"
   },
   "Bajaj Pune Marathon|10KM": {
    "date": "2026-12-13",
@@ -647,22 +657,10 @@
    "nom_ext": "ASICS Falmouth Road Race",
    "score": 1.0
   },
-  "Federal Bank Pune Marathon|MARATHON": {
-   "date": "2026-12-06",
-   "source": "AIMS",
-   "nom_ext": "Pune International Marathon",
-   "score": 1.0
-  },
   "Frankfurter Mainova Half Marathon|SEMI": {
    "date": "2026-03-22",
    "source": "WA",
    "nom_ext": "Frankfurter Mainova Half Marathon",
-   "score": 1.0
-  },
-  "Fukuoka Marathon|MARATHON": {
-   "date": "2026-12-06",
-   "source": "WA",
-   "nom_ext": "Fukuoka International Marathon",
    "score": 1.0
   },
   "Fuzhou Marathon|MARATHON": {
@@ -807,24 +805,6 @@
    "date": "2026-06-14",
    "source": "evenement"
   },
-  "Gulf Bank 642 Marathon|10KM": {
-   "date": "2026-11-28",
-   "source": "evenement"
-  },
-  "Gulf Bank 642 Marathon|5KM": {
-   "date": "2026-11-28",
-   "source": "evenement"
-  },
-  "Gulf Bank 642 Marathon|MARATHON": {
-   "date": "2026-11-28",
-   "source": "AIMS",
-   "nom_ext": "Gulf Bank 642 Marathon",
-   "score": 1.0
-  },
-  "Gulf Bank 642 Marathon|SEMI": {
-   "date": "2026-11-28",
-   "source": "evenement"
-  },
   "Gutenberg Halbmarathon Mainz|10KM": {
    "date": "2026-05-10",
    "source": "evenement"
@@ -945,11 +925,19 @@
    "date": "2026-05-16",
    "source": "evenement"
   },
+  "Ho Chi Minh city marathon|10KM": {
+   "date": "2026-12-05",
+   "source": "evenement"
+  },
   "Ho Chi Minh city marathon|MARATHON": {
    "date": "2026-12-05",
    "source": "WA",
    "nom_ext": "Techcombank Ho Chi Minh International Marathon",
    "score": 1.0
+  },
+  "Ho Chi Minh city marathon|SEMI": {
+   "date": "2026-12-05",
+   "source": "evenement"
   },
   "Hofu Yomiuri Marathon|MARATHON": {
    "date": "2026-12-06",
@@ -1219,6 +1207,12 @@
    "nom_ext": "Marathon COMAR de Tunis-Carthage",
    "score": 1.0
   },
+  "Marathon Comar Tunis-Carthage|SEMI": {
+   "date": "2026-12-06",
+   "source": "WA",
+   "nom_ext": "Half Marathon COMAR de Tunis-Carthage",
+   "score": 1.0
+  },
   "Marathon Golfe de Saint-Tropez|5KM": {
    "date": "2026-03-29",
    "source": "evenement"
@@ -1378,7 +1372,7 @@
   "Maraton Murcia Costa Calida|MARATHON": {
    "date": "2026-02-01",
    "source": "WA",
-   "nom_ext": "TotalEnergies Media Maratón Murcia Costa Cálida",
+   "nom_ext": "TotalEnergies Maratón Murcia Costa Cálida",
    "score": 1.0
   },
   "Maraton Murcia Costa Calida|SEMI": {
@@ -1495,6 +1489,18 @@
    "nom_ext": "Meia Maratona Monumental de Brasília",
    "score": 1.0
   },
+  "Maratona di Pisa|MARATHON": {
+   "date": "2026-12-20",
+   "source": "WA",
+   "nom_ext": "Pisa Marathon",
+   "score": 1.0
+  },
+  "Maratona di Pisa|SEMI": {
+   "date": "2026-12-20",
+   "source": "WA",
+   "nom_ext": "Pisa Half Marathon",
+   "score": 1.0
+  },
   "Maratona do Porto|10KM": {
    "date": "2026-11-08",
    "source": "evenement"
@@ -1590,7 +1596,7 @@
   "Meia Maratona internacional Do Rio de Janeiro|SEMI": {
    "date": "2026-08-16",
    "source": "WA",
-   "nom_ext": "28ª Meia Maratona Internacional do Rio de Janeiro",
+   "nom_ext": "Meia Maratona Internacional do Rio de Janeiro - 10km",
    "score": 1.0
   },
   "Meishan Renshou Half Marathon|SEMI": {
@@ -1999,6 +2005,12 @@
    "nom_ext": "Samarkand Marathon",
    "score": 1.0
   },
+  "San Antonio Marathon|MARATHON": {
+   "date": "2026-12-04",
+   "source": "WA",
+   "nom_ext": "San Antonio Marathon",
+   "score": 0.7
+  },
   "Sanlam Cape Town Marathon|MARATHON": {
    "date": "2026-05-24",
    "source": "WA",
@@ -2116,16 +2128,6 @@
    "source": "WA",
    "nom_ext": "Kuala Lumpur Standard Chartered Marathon - Half Marathon & 10K",
    "score": 0.571
-  },
-  "BYD Singapore International Marathon|MARATHON": {
-   "date": "2026-12-06",
-   "source": "WA",
-   "nom_ext": "BYD Singapore International Marathon presented by Adidas",
-   "score": 1.0
-  },
-  "BYD Singapore International Marathon|SEMI": {
-   "date": "2026-12-06",
-   "source": "evenement"
   },
   "Stockholm Marathon|MARATHON": {
    "date": "2026-05-30",
@@ -2397,20 +2399,6 @@
    "nom_ext": "Vedanta Delhi Half Marathon",
    "score": 1.0
   },
-  "Vedanta Pink City Half|10KM": {
-   "date": "2026-11-29",
-   "source": "evenement"
-  },
-  "Vedanta Pink City Half|5KM": {
-   "date": "2026-11-29",
-   "source": "evenement"
-  },
-  "Vedanta Pink City Half|SEMI": {
-   "date": "2026-11-29",
-   "source": "AIMS",
-   "nom_ext": "Vedanta Pink City Half Marathon â Jaipur",
-   "score": 0.9
-  },
   "Vienna City Marathon|MARATHON": {
    "date": "2026-04-19",
    "source": "WA",
@@ -2634,6 +2622,13 @@
  },
  "rejets": [
   {
+   "ligne": "20KM de Bruxelles|AUTRE",
+   "nom_ext": "Brussels Corrida",
+   "date": "2026-12-19",
+   "source": "WA",
+   "motif": "mois 12 incompatible avec la Periode (5)"
+  },
+  {
    "ligne": "Kolkata Full Marathon|MARATHON",
    "nom_ext": "JBG Kolkata Marathon",
    "date": "2026-11-29",
@@ -2648,15 +2643,15 @@
    "motif": "mois 11 incompatible avec la Periode (4)"
   },
   {
-   "ligne": "Hamburg Halbmarathon|SEMI",
-   "nom_ext": "32. hella Hamburg Half Marathon",
+   "ligne": "Nairobi City Marathon|MARATHON",
+   "nom_ext": "Standard Chartered Nairobi Marathon",
    "date": "2026-10-25",
    "source": "WA",
    "motif": "mois 10 incompatible avec la Periode (6)"
   },
   {
-   "ligne": "Nairobi City Marathon|MARATHON",
-   "nom_ext": "Standard Chartered Nairobi Marathon",
+   "ligne": "Hamburg Halbmarathon|SEMI",
+   "nom_ext": "32. hella Hamburg Half Marathon",
    "date": "2026-10-25",
    "source": "WA",
    "motif": "mois 10 incompatible avec la Periode (6)"
@@ -2697,15 +2692,15 @@
    "motif": "mois 09 incompatible avec la Periode (6)"
   },
   {
-   "ligne": "Bangsaen10|10KM",
-   "nom_ext": "Bangsaen10",
+   "ligne": "Hoka Runaway Sydney Half Marathon|SEMI",
+   "nom_ext": "Sydney Half",
    "date": "2026-09-13",
    "source": "WA",
    "motif": "mois 09 incompatible avec la Periode (5)"
   },
   {
-   "ligne": "Hoka Runaway Sydney Half Marathon|SEMI",
-   "nom_ext": "Sydney Half",
+   "ligne": "Bangsaen10|10KM",
+   "nom_ext": "Bangsaen10",
    "date": "2026-09-13",
    "source": "WA",
    "motif": "mois 09 incompatible avec la Periode (5)"
@@ -2802,15 +2797,15 @@
    "motif": "mois 05 incompatible avec la Periode (3)"
   },
   {
-   "ligne": "Rimi Riga Marathon|MARATHON",
-   "nom_ext": "Rimi Riga Marathon",
+   "ligne": "TCS Sydney Marathon presented by ASICS|MARATHON",
+   "nom_ext": "Sydney 10",
    "date": "2026-05-17",
    "source": "WA",
-   "motif": "mois 05 incompatible avec la Periode (9)"
+   "motif": "mois 05 incompatible avec la Periode (8)"
   },
   {
-   "ligne": "Rimi Riga Marathon|SEMI",
-   "nom_ext": "Rimi Riga Half Marathon",
+   "ligne": "Rimi Riga Marathon|MARATHON",
+   "nom_ext": "Rimi Riga Marathon",
    "date": "2026-05-17",
    "source": "WA",
    "motif": "mois 05 incompatible avec la Periode (9)"
@@ -2823,11 +2818,11 @@
    "motif": "mois 05 incompatible avec la Periode (9)"
   },
   {
-   "ligne": "TCS Sydney Marathon presented by ASICS|MARATHON",
-   "nom_ext": "Sydney 10",
+   "ligne": "Rimi Riga Marathon|SEMI",
+   "nom_ext": "Rimi Riga Half Marathon",
    "date": "2026-05-17",
    "source": "WA",
-   "motif": "mois 05 incompatible avec la Periode (8)"
+   "motif": "mois 05 incompatible avec la Periode (9)"
   },
   {
    "ligne": "Tokyo Marathon|MARATHON",
@@ -2907,20 +2902,6 @@
    "motif": "mois 01 incompatible avec la Periode (4)"
   },
   {
-   "ligne": "Kolkata Full Marathon|MARATHON",
-   "nom_ext": "JBG Kolkata Marathon",
-   "date": "2026-11-29",
-   "source": "AIMS",
-   "motif": "mois 11 incompatible avec la Periode (2)"
-  },
-  {
-   "ligne": "Midnight sun Marathon|MARATHON",
-   "nom_ext": "Bharat Midnight Marathon",
-   "date": "2026-12-05",
-   "source": "AIMS",
-   "motif": "mois 12 incompatible avec la Periode (6)"
-  },
-  {
    "ligne": "Midnight sun Marathon|MARATHON",
    "nom_ext": "Bangkok Midnight Marathon",
    "date": "2026-12-20",
@@ -2933,6 +2914,13 @@
    "date": "2026-12-26",
    "source": "AIMS",
    "motif": "mois 12 incompatible avec la Periode (3)"
+  },
+  {
+   "ligne": "Saquib Rizvi Memorial Cancer Awareness Half|SEMI",
+   "nom_ext": "Saquib Rizvi Memorial Cancer Awareness Half Marathon",
+   "date": "2026-12-27",
+   "source": "AIMS",
+   "motif": "mois 12 incompatible avec la Periode (10)"
   }
  ]
 }
