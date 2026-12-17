@@ -220,6 +220,17 @@ retire tous les diacritiques. L'ancienne version ne remplacait que `é è ê à 
 si bien que « Énergie/Pétrole », « Hygiène/Santé » ou « Médias » n'etaient pas
 reconnus et finissaient en Services.
 
+**Rangs** : Title partner = `title` ; Main / Hoofd / Haupt partner = `major`
+(Copenhague, Bruggenloop) ; Official = `official` ; le reste = `partner`. Un
+nom d'epreuve qui contient la marque vaut `title`. Le champ facultatif `source`
+porte l'URL qui prouve le partenariat.
+
+**Annees : ne jamais recopier une page « partenaires » sans la dater.** Apres
+une edition, le site passe a l'edition suivante. Verifier que le logo etait en
+ligne avant la course (date dans l'URL ou `Last-Modified`) ou trouver une
+annonce ; sinon ne pas ecrire. Releve du 17 decembre 2026 : 87 partenaires
+restent ecartes faute de preuve.
+
 **Doublons de casse** : une marque ecrite differemment dans `partnerships` et
 dans `brands` (« HOKA » vs « Hoka ») apparait deux fois, et la variante absente
 de `brands` n'a pas de secteur, donc atterrit en Services. `generate_dashboard.py`

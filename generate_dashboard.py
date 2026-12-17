@@ -973,7 +973,10 @@ var _spCols={
 'Energie & Environnement':'#FCDB00','Retail & Distribution':'#FB923C','Tourisme & Hotellerie':'#5CDFA0',
 'Immobilier & Construction':'#94A3B8','Medias & Communication':'#818CF8','Collectivites':'#A78BFA','Industrie':'#9CA3AF','Services':'#6B7280'
 };
-function _spNormSec(s){if(!s)return 'Services';var n=s.normalize('NFD').replace(/[\u0300-\u036f]/g,'');return _spSectorMap[s]||_spSectorMap[n]||'Services';}
+// Annees en plages, trous compris : une epreuve sans edition 2026 se lit
+// « 2021-2025, 2027-2031 » et non « 2021-2031 ».
+function _spAns(y){var o=[],i=0;while(i<y.length){var j=i;while(j+1<y.length&&y[j+1]===y[j]+1)j++;o.push(i===j?y[i]:y[i]+'-'+y[j]);i=j+1;}return o.join(', ');}
+function _spNormSec(s){if(!s)return 'Services';var n=s.normalize('NFD').replace(/[\u0300-\u036f]/g,'');return _spSectorMap[s]||_spSectorMap[n]||(_spCols[n]?n:'Services');}
 function buildOvSponsoring(rn,eventColor,dist){return _premier(rn,dist,function(n){return _buildOvSponsoring(n,eventColor);},function(v){return !v;});}
 function _buildOvSponsoring(eventName,eventColor){
   if(typeof SP_PARTNERSHIPS==='undefined')return '';
@@ -1008,7 +1011,7 @@ function _buildOvSponsoring(eventName,eventColor){
   ['title','presenting','principal','premium','major','official','partner','media'].forEach(function(t){
     var items=byType[t];if(!items.length)return;
     var tc=tConf[t];
-    var names=items.map(function(p){return'<span style="font-size:12px;color:var(--text);" title="'+p.brand+' ('+p.years[0]+'-'+p.years[p.years.length-1]+')">'+p.brand+'</span>';}).join('<span style="color:var(--text3);margin:0 2px;">,</span> ');
+    var names=items.map(function(p){return'<span style="font-size:12px;color:var(--text);" title="'+p.brand+' ('+_spAns(p.years)+')">'+p.brand+'</span>';}).join('<span style="color:var(--text3);margin:0 2px;">,</span> ');
     h+='<div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap;">'
       +'<span style="font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:3px 10px;border-radius:100px;border:1px solid '+tc.border+';color:'+tc.text+';background:'+tc.bg+';flex-shrink:0;">'+tc.label+'</span>'
       +names+'</div>';
@@ -2476,7 +2479,7 @@ function spSelect(brandId){
       +'<div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:3px">';
     items.sort(function(a,b){return b.exposure-a.exposure;}).forEach(function(pp){
       var shortName=pp.event.replace(/Marathon/g,'M.').replace(/Half Marathon/g,'HM').replace(/presented by.*/i,'').trim();
-      var yrRange=pp.years.length?pp.years[0]+(pp.years.length>1?'-'+pp.years[pp.years.length-1]:''):'';
+      var yrRange=_spAns(pp.years);
       evHtml+='<span class="sp-evtag" title="'+pp.event+' ('+yrRange+') : '+spFmt(pp.exposure)+' finishers">'+shortName+(pp.exposure>0?' <span style="color:var(--text3);font-size:9px">'+spFmt(pp.exposure)+'</span>':'')+'</span>';
     });
     evHtml+='</div></div>';
