@@ -1,6 +1,6 @@
 # DataPace Dashboard — Stats à jour
 
-**Généré le** : 2026-12-17 17:24
+**Généré le** : 2026-12-17 17:34
 **Source historique** : finishers (mémoire)
 
 > **Note pour Claude** : c'est la source de vérité pour tous les chiffres DataPace.
@@ -30,17 +30,17 @@
 |---|---|
 | Événements avec données sponsoring | 300 |
 | Sponsors uniques trackés | 1008 |
-| Relations sponsor-événement totales | 1965 |
+| Relations sponsor-événement totales | 1966 |
 | Sources | sponsoring_data.json, scraped_partners.json |
 
 **Répartition par type :**
 
-  - partner: 873
-  - official: 602
-  - title: 266
-  - major: 117
-  - sponsor: 36
-  - premium: 31
+  - partner: 865
+  - official: 609
+  - title: 265
+  - major: 129
+  - sponsor: 30
+  - premium: 28
   - presenting: 12
   - media: 9
   - gold: 6

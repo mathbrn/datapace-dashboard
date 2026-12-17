@@ -5083,6 +5083,11 @@
       "full_name": "Allwyn",
       "sector": "Loterie",
       "country": ""
+    },
+    "SJ": {
+      "full_name": "SJ",
+      "sector": "Mobilite & Transport",
+      "country": "SE"
     }
   },
   "partnerships": [
@@ -6517,7 +6522,7 @@
     {
       "event": "Zurich Marató de Barcelona",
       "brand": "Hyundai",
-      "type": "partner",
+      "type": "official",
       "years": [
         2025,
         2026
@@ -6833,8 +6838,7 @@
         2022,
         2023,
         2024,
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -6860,8 +6864,7 @@
       "brand": "Vodafone",
       "type": "official",
       "years": [
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -7370,7 +7373,7 @@
     {
       "event": "Zurich Marató de Barcelona",
       "brand": "Hoka",
-      "type": "official",
+      "type": "major",
       "years": [
         2026
       ]
@@ -7378,7 +7381,7 @@
     {
       "event": "Zurich Marató de Barcelona",
       "brand": "BUFF",
-      "type": "partner",
+      "type": "official",
       "years": [
         2026
       ]
@@ -7395,7 +7398,7 @@
     {
       "event": "NN Marathon Rotterdam",
       "brand": "Shokz",
-      "type": "official",
+      "type": "partner",
       "years": [
         2026
       ]
@@ -7403,7 +7406,7 @@
     {
       "event": "NN Marathon Rotterdam",
       "brand": "Zalando",
-      "type": "partner",
+      "type": "major",
       "years": [
         2025,
         2026
@@ -7412,7 +7415,7 @@
     {
       "event": "NN Marathon Rotterdam",
       "brand": "AA Drink",
-      "type": "partner",
+      "type": "major",
       "years": [
         2015,
         2016,
@@ -7971,22 +7974,25 @@
     {
       "event": "Göteborgsvarvet",
       "brand": "Boozt",
-      "type": "title",
+      "type": "major",
       "years": [
+        2022,
         2023,
         2024,
-        2025,
-        2026
-      ]
+        2025
+      ],
+      "source": "https://www.goteborgsvarvet.se/nyheter/boozt-com-fortsatt-huvudpartner-till-goteborgsvarvet"
     },
     {
       "event": "Göteborgsvarvet",
       "brand": "Maurten",
       "type": "official",
       "years": [
+        2024,
         2025,
         2026
-      ]
+      ],
+      "source": "https://www.goteborgsvarvet.se/nyheter/maurten-forlanger-samarbetet-med-goteborgsvarvet"
     },
     {
       "event": "Stockholm Marathon",
@@ -8269,8 +8275,7 @@
       "brand": "Hoka",
       "type": "official",
       "years": [
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -10507,7 +10512,7 @@
     {
       "event": "Adidas 10K Paris",
       "brand": "Campus",
-      "type": "partner",
+      "type": "official",
       "years": [
         2025,
         2026
@@ -10954,14 +10959,13 @@
         2022,
         2023,
         2024,
-        2025,
-        2026
+        2025
       ]
     },
     {
       "event": "Göteborgsvarvet",
       "brand": "Stadium",
-      "type": "premium",
+      "type": "major",
       "years": [
         2025,
         2026
@@ -10970,7 +10974,7 @@
     {
       "event": "Göteborgsvarvet",
       "brand": "ASICS",
-      "type": "premium",
+      "type": "major",
       "years": [
         2024,
         2025,
@@ -11148,7 +11152,7 @@
     {
       "event": "Haspa Marathon Hamburg",
       "brand": "REWE",
-      "type": "official",
+      "type": "major",
       "years": [
         2022,
         2023,
@@ -11715,7 +11719,7 @@
     {
       "event": "NN CPC Loop Den Haag",
       "brand": "Brooks",
-      "type": "official",
+      "type": "major",
       "years": [
         2026
       ]
@@ -11723,7 +11727,7 @@
     {
       "event": "NN CPC Loop Den Haag",
       "brand": "AA Drink",
-      "type": "official",
+      "type": "major",
       "years": [
         2015,
         2016,
@@ -12558,7 +12562,7 @@
     {
       "event": "Valencia Half Marathon Trinidad Alfonso Zurich",
       "brand": "CaixaBank",
-      "type": "premium",
+      "type": "official",
       "years": [
         2011,
         2012,
@@ -12675,8 +12679,7 @@
         2022,
         2023,
         2024,
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -12891,7 +12894,7 @@
     {
       "event": "Zurich Marató de Barcelona",
       "brand": "i-Run",
-      "type": "partner",
+      "type": "official",
       "years": [
         2026
       ]
@@ -12917,7 +12920,7 @@
     {
       "event": "Run in Lyon",
       "brand": "Joyfuel",
-      "type": "partner",
+      "type": "official",
       "years": [
         2026
       ]
@@ -14586,7 +14589,7 @@
     {
       "event": "10K Montmartre",
       "brand": "Ekosport",
-      "type": "partner",
+      "type": "official",
       "years": [
         2026
       ]
@@ -14594,7 +14597,7 @@
     {
       "event": "10K Montmartre",
       "brand": "TA Energy",
-      "type": "partner",
+      "type": "official",
       "years": [
         2026
       ]
@@ -14700,8 +14703,7 @@
       "years": [
         2023,
         2024,
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -14834,7 +14836,7 @@
     {
       "event": "Generali Köln Marathon",
       "brand": "REWE Group",
-      "type": "official",
+      "type": "partner",
       "years": [
         2025,
         2026
@@ -15365,7 +15367,7 @@
     {
       "event": "Zandvoort circuit run",
       "brand": "AA Drink",
-      "type": "sponsor",
+      "type": "official",
       "years": [
         2026
       ]
@@ -15373,7 +15375,7 @@
     {
       "event": "Zandvoort circuit run",
       "brand": "Björn Borg",
-      "type": "sponsor",
+      "type": "official",
       "years": [
         2026
       ]
@@ -15567,7 +15569,7 @@
     {
       "event": "Stuttgart-Lauf",
       "brand": "Lotto Baden-Württemberg",
-      "type": "partner",
+      "type": "major",
       "years": [
         2025,
         2026
@@ -15582,14 +15584,6 @@
         2025,
         2026,
         2027
-      ]
-    },
-    {
-      "event": "Utrecht Marathon",
-      "brand": "Apollo Reizen",
-      "type": "sponsor",
-      "years": [
-        2026
       ]
     },
     {
@@ -15856,8 +15850,7 @@
       "brand": "Heineken",
       "type": "sponsor",
       "years": [
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -15865,8 +15858,7 @@
       "brand": "Generali",
       "type": "sponsor",
       "years": [
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -15978,7 +15970,7 @@
     {
       "event": "SOLA-Stafette Zürich",
       "brand": "Craft",
-      "type": "sponsor",
+      "type": "official",
       "years": [
         2025,
         2026
@@ -15987,7 +15979,7 @@
     {
       "event": "SOLA-Stafette Zürich",
       "brand": "Zürcher Kantonalbank",
-      "type": "sponsor",
+      "type": "official",
       "years": [
         2025,
         2026
@@ -16087,8 +16079,7 @@
       "brand": "Salomon",
       "type": "official",
       "years": [
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -16741,7 +16732,7 @@
     {
       "event": "Zurich Rock 'n' Roll Running Series Madrid",
       "brand": "Xiaomi",
-      "type": "sponsor",
+      "type": "major",
       "years": [
         2026
       ]
@@ -20648,9 +20639,13 @@
       "brand": "Enervit",
       "type": "official",
       "years": [
-        2026
+        2027,
+        2028,
+        2029,
+        2030,
+        2031
       ],
-      "source": "https://www.goteborgsvarvet.se/partners"
+      "source": "https://www.goteborgsvarvet.se/nyheter/enervit-blir-ny-partner-till-goteborgsvarvet"
     },
     {
       "event": "Göteborgsvarvet",
@@ -25794,6 +25789,25 @@
         2026
       ],
       "source": "https://maratonaclubedeportugal.com/parceiros-edp-meia-maratona-de-lisboa/"
+    },
+    {
+      "event": "Göteborgsvarvet",
+      "brand": "Celsius",
+      "type": "major",
+      "years": [
+        2026,
+        2027
+      ],
+      "source": "https://www.goteborgsvarvet.se/nyheter/celsius-kliver-in-som-huvudpartner-till-goteborgsvarvet-tar-en-tydlig-position-inom-lopning"
+    },
+    {
+      "event": "Göteborgsvarvet",
+      "brand": "SJ",
+      "type": "official",
+      "years": [
+        2027
+      ],
+      "source": "https://www.goteborgsvarvet.se/en"
     }
   ]
 }
