@@ -5078,6 +5078,11 @@
       "full_name": "Foto Goto",
       "sector": "Services",
       "country": ""
+    },
+    "Allwyn": {
+      "full_name": "Allwyn",
+      "sector": "Loterie",
+      "country": ""
     }
   },
   "partnerships": [
@@ -12637,7 +12642,7 @@
     {
       "event": "Valencia Marathon Trinidad Alfonso Zurich",
       "brand": "CaixaBank",
-      "type": "premium",
+      "type": "official",
       "years": [
         2011,
         2012,
@@ -13666,8 +13671,7 @@
       "brand": "Hyundai",
       "type": "title",
       "years": [
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -25701,6 +25705,95 @@
         2026
       ],
       "source": "https://2026brightonmarathonweekend.enthuse.com/profile"
+    },
+    {
+      "event": "Allwyn Athens Marathon",
+      "brand": "Allwyn",
+      "type": "title",
+      "years": [
+        2026
+      ]
+    },
+    {
+      "event": "Allianz Jean Bouin",
+      "brand": "Allianz",
+      "type": "title",
+      "years": [
+        2026
+      ]
+    },
+    {
+      "event": "Marathon de Bordeaux AG2R LA MONDIALE",
+      "brand": "AG2R",
+      "type": "title",
+      "years": [
+        2026
+      ]
+    },
+    {
+      "event": "Marathon du Beaujolais AG2R LA MONDIALE",
+      "brand": "AG2R",
+      "type": "title",
+      "years": [
+        2026
+      ]
+    },
+    {
+      "event": "Powerade Milano Half Marathon",
+      "brand": "Powerade",
+      "type": "title",
+      "years": [
+        2026
+      ]
+    },
+    {
+      "event": "VHI Women's Mini Marathon",
+      "brand": "Vhi",
+      "type": "title",
+      "years": [
+        2026
+      ]
+    },
+    {
+      "event": "10km Hoka Paris centre",
+      "brand": "Hoka",
+      "type": "title",
+      "years": [
+        2026
+      ]
+    },
+    {
+      "event": "AJ Bell Great Birmingham Run",
+      "brand": "AJ Bell",
+      "type": "title",
+      "years": [
+        2026
+      ]
+    },
+    {
+      "event": "AJ Bell Great Bristol Run",
+      "brand": "AJ Bell",
+      "type": "title",
+      "years": [
+        2026
+      ]
+    },
+    {
+      "event": "NN CPC Loop Den Haag",
+      "brand": "NN",
+      "type": "title",
+      "years": [
+        2026
+      ]
+    },
+    {
+      "event": "EDP Lisboa Meia Maratona",
+      "brand": "Hyundai",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "https://maratonaclubedeportugal.com/parceiros-edp-meia-maratona-de-lisboa/"
     }
   ]
 }
