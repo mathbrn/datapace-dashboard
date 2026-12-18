@@ -5130,14 +5130,24 @@
       "country": "FR"
     },
     "HBF SA": {
-      "full_name": "HBF SA",
-      "sector": "Services",
+      "full_name": "HBF SA (construction métallique, serrurerie, ferroviaire)",
+      "sector": "BTP/Construction",
       "country": "CH"
     },
     "Helvétique Textile": {
       "full_name": "Helvétique Textile",
       "sector": "Textile",
       "country": "CH"
+    },
+    "Varta": {
+      "full_name": "Varta",
+      "sector": "Industrie/Batteries",
+      "country": "DE"
+    },
+    "Nutrisport": {
+      "full_name": "Nutrisport",
+      "sector": "Nutrition sport",
+      "country": "ES"
     }
   },
   "partnerships": [
@@ -6527,8 +6537,7 @@
       "brand": "Runna",
       "type": "partner",
       "years": [
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -6965,8 +6974,7 @@
       "brand": "Applied Nutrition",
       "type": "partner",
       "years": [
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -10482,8 +10490,7 @@
       "brand": "TA Energy",
       "type": "official",
       "years": [
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -13165,32 +13172,8 @@
     },
     {
       "event": "Adidas Manchester Marathon",
-      "brand": "Haribo",
-      "type": "official",
-      "years": [
-        2026
-      ]
-    },
-    {
-      "event": "Adidas Manchester Marathon",
       "brand": "Jet2",
       "type": "official",
-      "years": [
-        2026
-      ]
-    },
-    {
-      "event": "Adidas Manchester Marathon",
-      "brand": "HIGH5",
-      "type": "partner",
-      "years": [
-        2026
-      ]
-    },
-    {
-      "event": "Adidas Manchester Marathon",
-      "brand": "Vita Coco",
-      "type": "partner",
       "years": [
         2026
       ]
@@ -26009,6 +25992,123 @@
     {
       "event": "Run in Lyon",
       "brand": "Panzani",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Adidas Manchester Marathon",
+      "brand": "Runna",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Adidas Manchester Marathon",
+      "brand": "HIGH5",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Adidas Manchester Marathon",
+      "brand": "Vita Coco",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Adidas Manchester Marathon",
+      "brand": "Sportograf",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Harmonie Mutuelle Marathon de Tours",
+      "brand": "Finishers",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Harmonie Mutuelle Marathon de Tours",
+      "brand": "Running Conseil",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Harmonie Mutuelle Marathon de Tours",
+      "brand": "Indigo",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Allianz Jean Bouin",
+      "brand": "Mizuno",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Allianz Jean Bouin",
+      "brand": "CaixaBank",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Allianz Jean Bouin",
+      "brand": "Yamaha Motor",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Allianz Jean Bouin",
+      "brand": "Volvo",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Allianz Jean Bouin",
+      "brand": "Varta",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Allianz Jean Bouin",
+      "brand": "Nutrisport",
       "type": "official",
       "years": [
         2026

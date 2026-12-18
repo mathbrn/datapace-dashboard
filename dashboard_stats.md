@@ -1,6 +1,6 @@
 # DataPace Dashboard — Stats à jour
 
-**Généré le** : 2026-12-18 12:00
+**Généré le** : 2026-12-18 12:12
 **Source historique** : finishers (mémoire)
 
 > **Note pour Claude** : c'est la source de vérité pour tous les chiffres DataPace.
@@ -29,14 +29,14 @@
 | Métrique | Valeur |
 |---|---|
 | Événements avec données sponsoring | 300 |
-| Sponsors uniques trackés | 1017 |
-| Relations sponsor-événement totales | 1979 |
+| Sponsors uniques trackés | 1019 |
+| Relations sponsor-événement totales | 1988 |
 | Sources | sponsoring_data.json, scraped_partners.json |
 
 **Répartition par type :**
 
-  - partner: 864
-  - official: 616
+  - partner: 862
+  - official: 627
   - title: 265
   - major: 130
   - sponsor: 30
@@ -61,4 +61,4 @@
 - Plus de **2,535** points de données historiques depuis 2000
 - **35,657,680** finishers cumulés sur la période 2000 - 2026
 - Historique depuis **2000** (27 années de données)
-- **1017** sponsors trackés sur **300** événements
+- **1019** sponsors trackés sur **300** événements
