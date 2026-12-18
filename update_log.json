@@ -1,6 +1,14 @@
 {
   "updates": [
     {
+      "event": "Marathon Vert",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 4386
+      },
+      "timestamp": "2026-12-18T15:41:44Z"
+    },
+    {
       "event": "NN CPC Loop Den Haag",
       "date": "2026-01-01",
       "data": {
@@ -1688,14 +1696,6 @@
         "finishers": 8219
       },
       "timestamp": "2026-10-19T12:19:48Z"
-    },
-    {
-      "event": "EDP Maratona de Lisboa",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 8297
-      },
-      "timestamp": "2026-10-19T12:19:47Z"
     }
   ]
 }
