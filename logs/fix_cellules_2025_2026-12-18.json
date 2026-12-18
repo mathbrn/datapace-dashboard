@@ -70,6 +70,30 @@
       "avant": 2200,
       "apres": null,
       "source": "valeur arrondie sans source, videe"
+    },
+    {
+      "epreuve": "Wizz Air Venice Marathon",
+      "distance": "MARATHON",
+      "annee": 2025,
+      "avant": 2951,
+      "apres": null,
+      "source": "incoherent avec 2026 (marathon 7 852, 10 km 804), efface sur decision utilisateur"
+    },
+    {
+      "epreuve": "Wizz Air Venice Marathon",
+      "distance": "SEMI",
+      "annee": 2025,
+      "avant": 4055,
+      "apres": null,
+      "source": "incoherent avec 2026 (marathon 7 852, 10 km 804), efface sur decision utilisateur"
+    },
+    {
+      "epreuve": "Wizz Air Venice Marathon",
+      "distance": "10KM",
+      "annee": 2025,
+      "avant": 6593,
+      "apres": null,
+      "source": "incoherent avec 2026 (marathon 7 852, 10 km 804), efface sur decision utilisateur"
     }
   ]
 }

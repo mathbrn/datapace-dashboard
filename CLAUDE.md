@@ -1416,6 +1416,8 @@ reference pour ses voisines (c'est ce qui a debloque Gasparilla 2004).
    (export Breizh Chrono) ; Lille 2025 MARATHON 2 900, SEMI 8 900, 5KM 2 200
    vides (arrondis sans source) ; Manchester Road Race = Connecticut,
    `event_countries.json` passe en Etats-Unis (sort de l'Europe).
+   Venise 2025 (MARATHON 2 951, SEMI 4 055, 10KM 6 593) vide : incoherent
+   avec 2026 saisi par l'utilisateur. Lille 2026 : pas de 5 km au programme.
 
 
 Trois points mis au jour par l'audit du rapprochement des noms d'epreuve
