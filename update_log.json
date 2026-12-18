@@ -1,6 +1,142 @@
 {
   "updates": [
     {
+      "event": "Paderborner Osterlauf",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 6415
+      },
+      "timestamp": "2026-12-18T13:54:29Z"
+    },
+    {
+      "event": "10km Hoka Paris centre",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 16487
+      },
+      "timestamp": "2026-12-18T13:54:27Z"
+    },
+    {
+      "event": "ING Night Marathon Luxembourg",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 657
+      },
+      "timestamp": "2026-12-18T13:54:27Z"
+    },
+    {
+      "event": "Semi-Marathon de Boulogne-Billancourt",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 11527
+      },
+      "timestamp": "2026-12-18T13:54:25Z"
+    },
+    {
+      "event": "Stuttgart-Lauf",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 1245
+      },
+      "timestamp": "2026-12-18T13:54:25Z"
+    },
+    {
+      "event": "Wizz Air Budapest Half marathon",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 2342
+      },
+      "timestamp": "2026-12-18T13:54:23Z"
+    },
+    {
+      "event": "Hamburg Halbmarathon",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 15404
+      },
+      "timestamp": "2026-12-18T13:54:22Z"
+    },
+    {
+      "event": "Zurich Marathon",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 5600
+      },
+      "timestamp": "2026-12-18T13:54:21Z"
+    },
+    {
+      "event": "Ljubljana Marathon",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 6298
+      },
+      "timestamp": "2026-12-18T13:54:20Z"
+    },
+    {
+      "event": "Wizz Air Rome Half Marathon by Brooks",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 30775
+      },
+      "timestamp": "2026-12-18T13:54:18Z"
+    },
+    {
+      "event": "Marseille-Cassis AG2R La Mondiale",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 19649
+      },
+      "timestamp": "2026-12-18T13:54:17Z"
+    },
+    {
+      "event": "Paris-Versailles - La grande classique",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 23329
+      },
+      "timestamp": "2026-12-18T13:54:17Z"
+    },
+    {
+      "event": "VHI Women's Mini Marathon",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 24347
+      },
+      "timestamp": "2026-12-18T13:54:16Z"
+    },
+    {
+      "event": "Generali Köln Marathon",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 17046
+      },
+      "timestamp": "2026-12-18T13:54:16Z"
+    },
+    {
+      "event": "Zevenheuvelenloop",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 24930
+      },
+      "timestamp": "2026-12-18T13:54:15Z"
+    },
+    {
+      "event": "Cursa El corte Ingles",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 30274
+      },
+      "timestamp": "2026-12-18T13:54:14Z"
+    },
+    {
+      "event": "Carrera de la Mujer Barcelona",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 23541
+      },
+      "timestamp": "2026-12-18T13:54:14Z"
+    },
+    {
       "event": "Zurich Rock 'n' Roll Running Series Madrid",
       "date": "2026-01-01",
       "data": {
@@ -1569,153 +1705,6 @@
         "winner_women": "01:14:10"
       },
       "timestamp": "2026-10-19T10:03:42Z"
-    },
-    {
-      "event": "TCS Mizuno Half Marathon",
-      "date": "2026-10-18",
-      "data": {
-        "avg_time": "02:13:17"
-      },
-      "timestamp": "2026-10-19T10:03:04Z"
-    },
-    {
-      "event": "TCS Amsterdam Marathon",
-      "date": "2026-10-18",
-      "data": {
-        "avg_time": "03:51:03"
-      },
-      "timestamp": "2026-10-19T10:03:04Z"
-    },
-    {
-      "event": "TCS Mizuno Half Marathon",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 12778
-      },
-      "timestamp": "2026-10-19T10:03:04Z"
-    },
-    {
-      "event": "TCS Amsterdam Marathon",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 23635
-      },
-      "timestamp": "2026-10-19T10:03:03Z"
-    },
-    {
-      "event": "Harmonie Mutuelle 20km de Paris",
-      "date": "2026-10-11",
-      "data": {
-        "avg_time": "01:52:35"
-      },
-      "timestamp": "2026-10-19T09:46:48Z"
-    },
-    {
-      "event": "Bank of America Chicago Marathon",
-      "date": "2026-01-01",
-      "data": {
-        "avg_time": "04:30:00"
-      },
-      "timestamp": "2026-10-19T09:21:46Z"
-    },
-    {
-      "event": "Bank of America Chicago Marathon",
-      "date": "2026-10-11",
-      "data": {
-        "finishers": 54581,
-        "winner_men": "02:01:09",
-        "winner_women": "02:13:33"
-      },
-      "timestamp": "2026-10-12T13:56:37Z"
-    },
-    {
-      "event": "Harmonie Mutuelle 20km de Paris",
-      "date": "2026-10-10",
-      "data": {
-        "finishers": 29102,
-        "winner_men": "00:57:11",
-        "winner_women": "01:04:35"
-      },
-      "timestamp": "2026-10-11T11:50:15Z"
-    },
-    {
-      "event": "Harmonie Mutuelle 20km de Paris",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 29102
-      },
-      "timestamp": "2026-10-11T11:50:15Z"
-    },
-    {
-      "event": "Run in Lyon",
-      "date": "2026-10-07",
-      "data": {
-        "avg_time": "04:15:33",
-        "winner_men": "02:23:44",
-        "winner_women": "02:47:50"
-      },
-      "timestamp": "2026-10-08T12:30:00Z"
-    },
-    {
-      "event": "Harmonie Mutuelle Marathon de Tours",
-      "date": "2026-09-20",
-      "data": {
-        "avg_time": "04:09:06",
-        "winner_men": "02:25:46",
-        "winner_women": "03:11:58"
-      },
-      "timestamp": "2026-10-07T15:35:56Z"
-    },
-    {
-      "event": "Marathon des Chateaux du Médoc",
-      "date": "2026-09-12",
-      "data": {
-        "avg_time": "06:13:53",
-        "winner_men": "02:26:45",
-        "winner_women": "02:54:38"
-      },
-      "timestamp": "2026-10-07T15:35:14Z"
-    },
-    {
-      "event": "Marathon des Chateaux du Médoc",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 8051
-      },
-      "timestamp": "2026-10-07T15:35:14Z"
-    },
-    {
-      "event": "Paris-Versailles - La grande classique",
-      "date": "2026-09-27",
-      "data": {
-        "winner_men": "00:49:05",
-        "winner_women": "00:55:58"
-      },
-      "timestamp": "2026-10-07T15:08:42Z"
-    },
-    {
-      "event": "Gasparilla Distance Classic",
-      "date": "2026-10-07",
-      "data": {
-        "finishers": 4242
-      },
-      "timestamp": "2026-10-07T14:24:05Z"
-    },
-    {
-      "event": "London Landmarks Half Marathon",
-      "date": "2026-10-07",
-      "data": {
-        "finishers": 19754
-      },
-      "timestamp": "2026-10-07T14:23:14Z"
-    },
-    {
-      "event": "Standard Chartered Hong Kong Half Marathon",
-      "date": "2026-10-07",
-      "data": {
-        "finishers": 23645
-      },
-      "timestamp": "2026-10-07T14:23:06Z"
     }
   ]
 }
