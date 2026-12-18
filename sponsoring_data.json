@@ -5148,6 +5148,86 @@
       "full_name": "Nutrisport",
       "sector": "Nutrition sport",
       "country": "ES"
+    },
+    "Artiem": {
+      "full_name": "Artiem",
+      "sector": "Hotellerie",
+      "country": ""
+    },
+    "Rafael Hoteles": {
+      "full_name": "Rafael Hoteles",
+      "sector": "Hotellerie",
+      "country": ""
+    },
+    "WBM": {
+      "full_name": "WBM",
+      "sector": "Immobilier",
+      "country": ""
+    },
+    "Xhekpon": {
+      "full_name": "Xhekpon",
+      "sector": "Sante",
+      "country": ""
+    },
+    "Styrpe": {
+      "full_name": "Styrpe",
+      "sector": "Services",
+      "country": ""
+    },
+    "AMS": {
+      "full_name": "AMS",
+      "sector": "Services",
+      "country": ""
+    },
+    "Société des Eaux de Marseille": {
+      "full_name": "Société des Eaux de Marseille",
+      "sector": "Energie/Services publics",
+      "country": ""
+    },
+    "Everlast Gyms": {
+      "full_name": "Everlast Gyms",
+      "sector": "Fitness",
+      "country": ""
+    },
+    "Chair": {
+      "full_name": "Chair",
+      "sector": "Services",
+      "country": ""
+    },
+    "Bageterie Boulevard": {
+      "full_name": "Bageterie Boulevard",
+      "sector": "Restauration",
+      "country": ""
+    },
+    "Jever": {
+      "full_name": "Jever",
+      "sector": "Brasserie",
+      "country": ""
+    },
+    "AHG": {
+      "full_name": "AHG",
+      "sector": "Automobile",
+      "country": ""
+    },
+    "BHG": {
+      "full_name": "BHG",
+      "sector": "Automobile",
+      "country": ""
+    },
+    "Sebamed": {
+      "full_name": "Sebamed",
+      "sector": "Hygiene/Cosmetique",
+      "country": ""
+    },
+    "Prescan": {
+      "full_name": "Prescan",
+      "sector": "Sante",
+      "country": ""
+    },
+    "Niestcar": {
+      "full_name": "Niestcar",
+      "sector": "Automobile",
+      "country": ""
     }
   },
   "partnerships": [
@@ -26125,51 +26205,6 @@
       "source": "https://nncpcloopdenhaag.nl/en/sponsors/"
     },
     {
-      "event": "EDP Lisboa Meia Maratona",
-      "brand": "ISDIN",
-      "type": "official",
-      "years": [
-        2027
-      ],
-      "source": "https://maratonaclubedeportugal.com/parceiros-edp-meia-maratona-de-lisboa/"
-    },
-    {
-      "event": "EDP Lisboa Meia Maratona",
-      "brand": "La Menorquina",
-      "type": "official",
-      "years": [
-        2027
-      ],
-      "source": "https://maratonaclubedeportugal.com/parceiros-edp-meia-maratona-de-lisboa/"
-    },
-    {
-      "event": "Vienna City Marathon",
-      "brand": "Vita Coco",
-      "type": "official",
-      "years": [
-        2027
-      ],
-      "source": "https://www.vienna-marathon.com/?go=sponsoring"
-    },
-    {
-      "event": "Cancer Research UK London Winter Run",
-      "brand": "Fast&Up",
-      "type": "official",
-      "years": [
-        2027
-      ],
-      "source": "https://www.londonwinterrun.co.uk/"
-    },
-    {
-      "event": "London Landmarks Half Marathon",
-      "brand": "Coopah",
-      "type": "official",
-      "years": [
-        2027
-      ],
-      "source": "https://llhm.co.uk/partners-sponsorships"
-    },
-    {
       "event": "Bilbao Night Running Fest",
       "brand": "Deloitte",
       "type": "partner",
@@ -26179,15 +26214,6 @@
       "source": "https://www.bilbaonightrun.com/"
     },
     {
-      "event": "EDP Maratona de Lisboa",
-      "brand": "ISDIN",
-      "type": "official",
-      "years": [
-        2027
-      ],
-      "source": "https://maratonaclubedeportugal.com/parceiros-edp-maratona-de-lisboa/"
-    },
-    {
       "event": "Generali Prague Half Marathon",
       "brand": "Can-Am",
       "type": "partner",
@@ -26195,15 +26221,6 @@
         2027
       ],
       "source": "https://www.runczech.com/en/useful/about-us/our-partners"
-    },
-    {
-      "event": "Mainova Frankfurt Marathon",
-      "brand": "Coopah",
-      "type": "official",
-      "years": [
-        2027
-      ],
-      "source": "https://www.frankfurt-marathon.com/sponsoren/"
     },
     {
       "event": "Freiburg Marathon",
@@ -26244,6 +26261,222 @@
     {
       "event": "Egmond Halve marathon",
       "brand": "Mateco",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://www.egmondhalvemarathon.nl/sponsors"
+    },
+    {
+      "event": "Zurich Rock 'n' Roll Running Series Madrid",
+      "brand": "Artiem",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://rocknrollmadridrun.com/patrocinadores/"
+    },
+    {
+      "event": "Zurich Rock 'n' Roll Running Series Madrid",
+      "brand": "Rafael Hoteles",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://rocknrollmadridrun.com/patrocinadores/"
+    },
+    {
+      "event": "Generali Berlin Half Marathon",
+      "brand": "WBM",
+      "type": "major",
+      "years": [
+        2027
+      ],
+      "source": "https://www.generali-berliner-halbmarathon.de/sponsoren-partner/sponsoren-partner"
+    },
+    {
+      "event": "Carrera de la Mujer Barcelona",
+      "brand": "Xhekpon",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://www.carreradelamujer.com/"
+    },
+    {
+      "event": "Acea Run Rome The Marathon",
+      "brand": "Styrpe",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://www.runromethemarathon.com"
+    },
+    {
+      "event": "EDP Lisboa Meia Maratona",
+      "brand": "ISDIN",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://maratonaclubedeportugal.com/parceiros-edp-meia-maratona-de-lisboa/"
+    },
+    {
+      "event": "EDP Lisboa Meia Maratona",
+      "brand": "La Menorquina",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://maratonaclubedeportugal.com/parceiros-edp-meia-maratona-de-lisboa/"
+    },
+    {
+      "event": "Movistar Madrid Medio Maraton",
+      "brand": "Rafael Hoteles",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://www.mediomaratonmadrid.es/"
+    },
+    {
+      "event": "Warsaw Half Marathon",
+      "brand": "AMS",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://polmaratonwarszawski.com/en/partners/"
+    },
+    {
+      "event": "Vienna City Marathon",
+      "brand": "Vita Coco",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://www.vienna-marathon.com/?go=sponsoring"
+    },
+    {
+      "event": "Marseille-Cassis AG2R La Mondiale",
+      "brand": "Société des Eaux de Marseille",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://www.marseille-cassis.com/fr/partenaires/nos-partenaires"
+    },
+    {
+      "event": "Cancer Research UK London Winter Run",
+      "brand": "Everlast Gyms",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://www.londonwinterrun.co.uk/"
+    },
+    {
+      "event": "Cancer Research UK London Winter Run",
+      "brand": "Fast&Up",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://www.londonwinterrun.co.uk/"
+    },
+    {
+      "event": "London Landmarks Half Marathon",
+      "brand": "Coopah",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://llhm.co.uk/partners-sponsorships"
+    },
+    {
+      "event": "Zurich Marathon",
+      "brand": "Chair",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://www.zuerichmarathon.ch/partner-sponsors"
+    },
+    {
+      "event": "EDP Maratona de Lisboa",
+      "brand": "ISDIN",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://maratonaclubedeportugal.com/parceiros-edp-maratona-de-lisboa/"
+    },
+    {
+      "event": "Generali Prague Half Marathon",
+      "brand": "Bageterie Boulevard",
+      "type": "official",
+      "years": [
+        2027
+      ],
+      "source": "https://www.runczech.com/en/useful/about-us/our-partners"
+    },
+    {
+      "event": "Mainova Frankfurt Marathon",
+      "brand": "Coopah",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://www.frankfurt-marathon.com/sponsoren/"
+    },
+    {
+      "event": "Mainova Frankfurt Marathon",
+      "brand": "Jever",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://www.frankfurt-marathon.com/sponsoren/"
+    },
+    {
+      "event": "Freiburg Marathon",
+      "brand": "AHG",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://mein-freiburgmarathon.de/info/sponsoren/"
+    },
+    {
+      "event": "Freiburg Marathon",
+      "brand": "BHG",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://mein-freiburgmarathon.de/info/sponsoren/"
+    },
+    {
+      "event": "Freiburg Marathon",
+      "brand": "Sebamed",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://mein-freiburgmarathon.de/info/sponsoren/"
+    },
+    {
+      "event": "Utrecht Marathon",
+      "brand": "Prescan",
+      "type": "major",
+      "years": [
+        2027
+      ],
+      "source": "https://utrechtmarathon.com/sponsoren/"
+    },
+    {
+      "event": "Egmond Halve marathon",
+      "brand": "Niestcar",
       "type": "partner",
       "years": [
         2027

@@ -29,16 +29,16 @@
 | Métrique | Valeur |
 |---|---|
 | Événements avec données sponsoring | 300 |
-| Sponsors uniques trackés | 1019 |
-| Relations sponsor-événement totales | 2003 |
+| Sponsors uniques trackés | 1035 |
+| Relations sponsor-événement totales | 2020 |
 | Sources | sponsoring_data.json, scraped_partners.json |
 
 **Répartition par type :**
 
-  - partner: 868
-  - official: 634
+  - partner: 889
+  - official: 628
   - title: 265
-  - major: 132
+  - major: 134
   - sponsor: 30
   - premium: 28
   - media: 15
@@ -61,4 +61,4 @@
 - Plus de **2,535** points de données historiques depuis 2000
 - **35,657,680** finishers cumulés sur la période 2000 - 2026
 - Historique depuis **2000** (27 années de données)
-- **1019** sponsors trackés sur **300** événements
+- **1035** sponsors trackés sur **300** événements
