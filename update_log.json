@@ -1,6 +1,38 @@
 {
   "updates": [
     {
+      "event": "Hackney Half Marathon",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 2633
+      },
+      "timestamp": "2026-12-18T12:34:33Z"
+    },
+    {
+      "event": "Tout Rennes Court",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 5605
+      },
+      "timestamp": "2026-12-18T12:33:15Z"
+    },
+    {
+      "event": "Swiss city Marathon",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 1730
+      },
+      "timestamp": "2026-12-18T12:31:12Z"
+    },
+    {
+      "event": "Irish Life Dublin Marathon",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 18880
+      },
+      "timestamp": "2026-12-18T12:27:03Z"
+    },
+    {
       "event": "Harmonie Mutuelle Marathon de Tours",
       "date": "2026-09-27",
       "data": {
@@ -1684,40 +1716,6 @@
         "finishers": 37133
       },
       "timestamp": "2026-10-07T14:17:39Z"
-    },
-    {
-      "event": "Run in Lyon",
-      "date": "2026-10-06",
-      "data": {
-        "finishers": 5591
-      },
-      "timestamp": "2026-10-07T12:24:14Z"
-    },
-    {
-      "event": "London Landmarks Half Marathon",
-      "date": "2026-10-06",
-      "data": {
-        "finishers": 23420
-      },
-      "timestamp": "2026-10-07T12:19:45Z"
-    },
-    {
-      "event": "Standard Chartered Hong Kong Half Marathon",
-      "date": "2026-10-06",
-      "data": {
-        "finishers": 26621
-      },
-      "timestamp": "2026-10-07T12:19:19Z"
-    },
-    {
-      "event": "Adidas 10K Paris",
-      "date": "2026-06-07",
-      "data": {
-        "avg_time": "00:57:59",
-        "winner_men": "00:28:11",
-        "winner_women": "00:31:48"
-      },
-      "timestamp": "2026-10-07T10:59:39Z"
     }
   ]
 }

@@ -1385,6 +1385,20 @@ reference pour ses voisines (c'est ce qui a debloque Gasparilla 2004).
 - **TimeTo** : Tours 2026 = 10 km 10 509, 20 km 5 012 (rangs numeriques
   comptes, = `totals.maxGeneralRanking`). Marathon 1 869 -> 1 876 (accord
   utilisateur).
+- **Dublin Marathon** : `raceresults.dublinmarathon.ie`, POST
+  `admin-ajax.php` action `dmr_process_search_form` (nonce dans `var dmr`),
+  pagination DataTables `start`/`length`. Compter les lignes a place
+  numerique ET temps d'arrivee (2025 : 18 505 contre 18 503 au dashboard).
+- **TrackMaxx** (Lucerne, epreuves suisses) : `trackmaxx.ch/results/?race=scm26`
+  donne `raceoid`, puis `api.trackmaxx.ch/resultlist/race/{oid}/overview`
+  porte `finished` par liste « Overall » (sommer femmes + hommes). Controle
+  2025 : semi et 10 km exacts, marathon a 1 pres.
+- **Pacer** (`results.poweredbypacer.com`, Hackney) : la page de chaque
+  course affiche « N finishers ». Semi 2026 : 23 689 contre 23 645 en cellule.
+- **Pas de classement exploitable** : Riga 2026 (mikatiming deja bascule sur
+  2027), Tallinn (recherche par nom seulement), Venise (ENDU), Bruxelles
+  (Golazo), Francfort et Fribourg (raceresult). Breda : pas d'edition 2026
+  (deplacee en avril 2027).
 - **Interdits** : my.raceresult `/RRPublish` (Cologne, Hambourg,
   Marseille-Cassis, Paris-Versailles, Stuttgart, Zurich, Luxembourg),
   Sportmaniacs (Cursa El Corte Ingles), carreradelamujer.com,
