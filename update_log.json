@@ -1,6 +1,14 @@
 {
   "updates": [
     {
+      "event": "Harmonie Mutuelle Marathon de Tours",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 5012
+      },
+      "timestamp": "2026-12-18T12:21:19Z"
+    },
+    {
       "event": "Utrecht Marathon",
       "date": "2026-01-01",
       "data": {
@@ -1607,14 +1615,6 @@
         "avg_time": "04:09:06",
         "winner_men": "02:25:46",
         "winner_women": "03:11:58"
-      },
-      "timestamp": "2026-10-07T15:35:56Z"
-    },
-    {
-      "event": "Harmonie Mutuelle Marathon de Tours",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 1869
       },
       "timestamp": "2026-10-07T15:35:56Z"
     },
