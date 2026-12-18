@@ -22,6 +22,14 @@
       "annee": 2025,
       "avant": 4148,
       "apres": 1312
+    },
+    {
+      "epreuve": "Harmonie Mutuelle Marathon de Tours",
+      "distance": "MARATHON",
+      "annee": 2026,
+      "avant": 1869,
+      "apres": 1876,
+      "source": "TimeTo y57nh9-marathon, rangs numeriques"
     }
   ]
 }

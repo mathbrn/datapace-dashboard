@@ -1383,8 +1383,8 @@ reference pour ses voisines (c'est ce qui a debloque Gasparilla 2004).
 - **Bilbao** : PDF officiels sur `irp.cdn-website.com` (2025 verifie a
   l'unite pres).
 - **TimeTo** : Tours 2026 = 10 km 10 509, 20 km 5 012 (rangs numeriques
-  comptes, = `totals.maxGeneralRanking`). Marathon : l'API donne 1 876, la
-  cellule porte 1 869 — non ecrasee.
+  comptes, = `totals.maxGeneralRanking`). Marathon 1 869 -> 1 876 (accord
+  utilisateur).
 - **Interdits** : my.raceresult `/RRPublish` (Cologne, Hambourg,
   Marseille-Cassis, Paris-Versailles, Stuttgart, Zurich, Luxembourg),
   Sportmaniacs (Cursa El Corte Ingles), carreradelamujer.com,

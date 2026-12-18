@@ -2,6 +2,14 @@
   "updates": [
     {
       "event": "Harmonie Mutuelle Marathon de Tours",
+      "date": "2026-09-27",
+      "data": {
+        "finishers": 1876
+      },
+      "timestamp": "2026-12-18T12:24:42Z"
+    },
+    {
+      "event": "Harmonie Mutuelle Marathon de Tours",
       "date": "2026-01-01",
       "data": {
         "finishers": 5012
@@ -1710,14 +1718,6 @@
         "winner_women": "00:31:48"
       },
       "timestamp": "2026-10-07T10:59:39Z"
-    },
-    {
-      "event": "Gasparilla Distance Classic",
-      "date": "2026-02-22",
-      "data": {
-        "finishers": 4244
-      },
-      "timestamp": "2026-10-07T10:52:06Z"
     }
   ]
 }
