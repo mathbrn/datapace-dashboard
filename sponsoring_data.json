@@ -26114,6 +26114,141 @@
         2026
       ],
       "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "NN CPC Loop Den Haag",
+      "brand": "Chocomel",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://nncpcloopdenhaag.nl/en/sponsors/"
+    },
+    {
+      "event": "EDP Lisboa Meia Maratona",
+      "brand": "ISDIN",
+      "type": "official",
+      "years": [
+        2027
+      ],
+      "source": "https://maratonaclubedeportugal.com/parceiros-edp-meia-maratona-de-lisboa/"
+    },
+    {
+      "event": "EDP Lisboa Meia Maratona",
+      "brand": "La Menorquina",
+      "type": "official",
+      "years": [
+        2027
+      ],
+      "source": "https://maratonaclubedeportugal.com/parceiros-edp-meia-maratona-de-lisboa/"
+    },
+    {
+      "event": "Vienna City Marathon",
+      "brand": "Vita Coco",
+      "type": "official",
+      "years": [
+        2027
+      ],
+      "source": "https://www.vienna-marathon.com/?go=sponsoring"
+    },
+    {
+      "event": "Cancer Research UK London Winter Run",
+      "brand": "Fast&Up",
+      "type": "official",
+      "years": [
+        2027
+      ],
+      "source": "https://www.londonwinterrun.co.uk/"
+    },
+    {
+      "event": "London Landmarks Half Marathon",
+      "brand": "Coopah",
+      "type": "official",
+      "years": [
+        2027
+      ],
+      "source": "https://llhm.co.uk/partners-sponsorships"
+    },
+    {
+      "event": "Bilbao Night Running Fest",
+      "brand": "Deloitte",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://www.bilbaonightrun.com/"
+    },
+    {
+      "event": "EDP Maratona de Lisboa",
+      "brand": "ISDIN",
+      "type": "official",
+      "years": [
+        2027
+      ],
+      "source": "https://maratonaclubedeportugal.com/parceiros-edp-maratona-de-lisboa/"
+    },
+    {
+      "event": "Generali Prague Half Marathon",
+      "brand": "Can-Am",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://www.runczech.com/en/useful/about-us/our-partners"
+    },
+    {
+      "event": "Mainova Frankfurt Marathon",
+      "brand": "Coopah",
+      "type": "official",
+      "years": [
+        2027
+      ],
+      "source": "https://www.frankfurt-marathon.com/sponsoren/"
+    },
+    {
+      "event": "Freiburg Marathon",
+      "brand": "Dextro Energy",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://mein-freiburgmarathon.de/info/sponsoren/"
+    },
+    {
+      "event": "Utrecht Marathon",
+      "brand": "Celsius",
+      "type": "major",
+      "years": [
+        2027
+      ],
+      "source": "https://utrechtmarathon.com/sponsoren/"
+    },
+    {
+      "event": "Egmond Halve marathon",
+      "brand": "Samsung",
+      "type": "major",
+      "years": [
+        2027
+      ],
+      "source": "https://www.egmondhalvemarathon.nl/sponsors"
+    },
+    {
+      "event": "Egmond Halve marathon",
+      "brand": "Buko",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://www.egmondhalvemarathon.nl/sponsors"
+    },
+    {
+      "event": "Egmond Halve marathon",
+      "brand": "Mateco",
+      "type": "partner",
+      "years": [
+        2027
+      ],
+      "source": "https://www.egmondhalvemarathon.nl/sponsors"
     }
   ]
 }
