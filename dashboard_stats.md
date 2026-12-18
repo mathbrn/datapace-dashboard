@@ -1,6 +1,6 @@
 # DataPace Dashboard — Stats à jour
 
-**Généré le** : 2026-12-18 17:34
+**Généré le** : 2026-12-18 17:50
 **Source historique** : finishers (mémoire)
 
 > **Note pour Claude** : c'est la source de vérité pour tous les chiffres DataPace.
@@ -35,10 +35,10 @@
 
 **Répartition par type :**
 
-  - partner: 917
-  - official: 645
+  - partner: 915
+  - official: 644
   - title: 273
-  - major: 149
+  - major: 152
   - sponsor: 30
   - premium: 28
   - media: 15

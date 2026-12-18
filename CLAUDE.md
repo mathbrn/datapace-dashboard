@@ -1427,7 +1427,10 @@ reference pour ses voisines (c'est ce qui a debloque Gasparilla 2004).
   regroupees sous « Generali Geneve Marathon » (ancien nom du 10 km dans
   `course_names.json`).
 - **Partenaire qui donne son nom a une distance** (« ROSSMANN 10K ») : rang
-  `major`. Course de relais ou d'enfants nommee : `official`.
+  `major`, partout (arbitrage du 18/12 : Mizuno et Samsung a Amsterdam,
+  Vodafone et Hyundai a Lisbonne releves de official/partner a major).
+  Course de relais ou d'enfants nommee : `official`.
+- **Tilburg Ten Miles** : exclu de la synthese sponsoring (decision du 18/12).
 
 ## ARBITRAGES EN ATTENTE (a rappeler a l'utilisateur en debut de session)
 

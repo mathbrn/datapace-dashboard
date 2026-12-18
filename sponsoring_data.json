@@ -8439,8 +8439,7 @@
         2022,
         2023,
         2024,
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -12592,14 +12591,6 @@
         2023,
         2024,
         2025,
-        2026
-      ]
-    },
-    {
-      "event": "TCS Amsterdam Marathon",
-      "brand": "Samsung",
-      "type": "official",
-      "years": [
         2026
       ]
     },
@@ -20079,15 +20070,6 @@
     },
     {
       "event": "EDP Lisboa Meia Maratona",
-      "brand": "Vodafone",
-      "type": "partner",
-      "years": [
-        2026
-      ],
-      "source": "https://maratonaclubedeportugal.com/parceiros-edp-meia-maratona-de-lisboa/"
-    },
-    {
-      "event": "EDP Lisboa Meia Maratona",
       "brand": "Mimosa",
       "type": "partner",
       "years": [
@@ -20229,15 +20211,6 @@
         2026
       ],
       "source": "https://maratonaclubedeportugal.com/parceiros-edp-meia-maratona-de-lisboa/"
-    },
-    {
-      "event": "EDP Maratona de Lisboa",
-      "brand": "Hyundai",
-      "type": "partner",
-      "years": [
-        2026
-      ],
-      "source": "https://maratonaclubedeportugal.com/parceiros-edp-maratona-de-lisboa/"
     },
     {
       "event": "EDP Maratona de Lisboa",
@@ -27246,6 +27219,42 @@
         2026
       ],
       "source": "Bandeau PATROCINAN du site des classements officiels, edition du 8/11/2026 (clasificacion.behobia-sansebastian.com)"
+    },
+    {
+      "event": "TCS Amsterdam Marathon",
+      "brand": "Mizuno",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "Nom de la distance 2026 (regle du 18/12 : partenaire nommant une distance = major)"
+    },
+    {
+      "event": "EDP Lisboa Meia Maratona",
+      "brand": "Vodafone",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "Nom de la distance 2026 (regle du 18/12 : partenaire nommant une distance = major)"
+    },
+    {
+      "event": "EDP Maratona de Lisboa",
+      "brand": "Hyundai",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "Nom de la distance 2026 (regle du 18/12 : partenaire nommant une distance = major)"
+    },
+    {
+      "event": "TCS Amsterdam Marathon",
+      "brand": "Samsung",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "Nom de la distance 2026 (regle du 18/12 : partenaire nommant une distance = major)"
     }
   ]
 }
