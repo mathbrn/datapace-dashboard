@@ -1,6 +1,14 @@
 {
   "updates": [
     {
+      "event": "Mainova Frankfurt Marathon",
+      "date": "2026-10-25",
+      "data": {
+        "finishers": 13337
+      },
+      "timestamp": "2026-12-18T15:45:52Z"
+    },
+    {
       "event": "Marathon Vert",
       "date": "2026-01-01",
       "data": {
@@ -1361,16 +1369,6 @@
       "data": {
         "winner_men": "2:25:27",
         "winner_women": "2:50:35"
-      },
-      "timestamp": "2026-10-26T16:20:16Z"
-    },
-    {
-      "event": "Mainova Frankfurt Marathon",
-      "date": "2026-10-25",
-      "data": {
-        "avg_time": "3:56:03",
-        "winner_men": "2:05:25",
-        "winner_women": "2:19:45"
       },
       "timestamp": "2026-10-26T16:20:16Z"
     },

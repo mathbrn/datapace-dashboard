@@ -94,6 +94,26 @@
       "avant": 6593,
       "apres": null,
       "source": "incoherent avec 2026 (marathon 7 852, 10 km 804), efface sur decision utilisateur"
+    },
+    {
+      "epreuve": "Mainova Frankfurt Marathon",
+      "distance": "MARATHON",
+      "annee": 2026,
+      "avant": 13331,
+      "apres": 13337,
+      "source": "chiffre fourni par l utilisateur"
+    },
+    {
+      "epreuve": "Frankfurt marathon",
+      "ligne_supprimee": {
+        "Période": "Octobre",
+        "City": "Francfort",
+        "Distance": "MARATHON",
+        "Race": "Frankfurt marathon",
+        "2025": 12329,
+        "2026": 13337
+      },
+      "source": "doublon de Mainova Frankfurt Marathon, accord utilisateur"
     }
   ]
 }

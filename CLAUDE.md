@@ -1418,6 +1418,8 @@ reference pour ses voisines (c'est ce qui a debloque Gasparilla 2004).
    `event_countries.json` passe en Etats-Unis (sort de l'Europe).
    Venise 2025 (MARATHON 2 951, SEMI 4 055, 10KM 6 593) vide : incoherent
    avec 2026 saisi par l'utilisateur. Lille 2026 : pas de 5 km au programme.
+   Francfort : ligne doublon « Frankfurt marathon » supprimee de ALL,
+   Mainova Frankfurt Marathon 2026 = 13 337 (au lieu de 13 331).
 
 
 Trois points mis au jour par l'audit du rapprochement des noms d'epreuve
