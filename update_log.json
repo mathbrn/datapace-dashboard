@@ -1,6 +1,118 @@
 {
   "updates": [
     {
+      "event": "Utrecht Marathon",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 1728
+      },
+      "timestamp": "2026-12-18T12:06:43Z"
+    },
+    {
+      "event": "Antwerp Marathon",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 3729
+      },
+      "timestamp": "2026-12-18T12:06:41Z"
+    },
+    {
+      "event": "TREK Singelloop Utrecht",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 13596
+      },
+      "timestamp": "2026-12-18T12:04:07Z"
+    },
+    {
+      "event": "ASML Marathon Eindhoven",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 4849
+      },
+      "timestamp": "2026-12-18T12:04:07Z"
+    },
+    {
+      "event": "15KM de Rotterdam",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 16006
+      },
+      "timestamp": "2026-12-18T12:01:22Z"
+    },
+    {
+      "event": "10km Fulfil des Champs Elysées",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 19074
+      },
+      "timestamp": "2026-12-18T12:00:19Z"
+    },
+    {
+      "event": "Bilbao Night Running Fest",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 9617
+      },
+      "timestamp": "2026-12-18T11:58:54Z"
+    },
+    {
+      "event": "Vitality London 10,000",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 19439
+      },
+      "timestamp": "2026-12-18T11:58:39Z"
+    },
+    {
+      "event": "Half Marathon Munchen by Brooks",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 11258
+      },
+      "timestamp": "2026-12-18T11:57:32Z"
+    },
+    {
+      "event": "AJ Bell Great South Run",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 17972
+      },
+      "timestamp": "2026-12-18T11:57:32Z"
+    },
+    {
+      "event": "AJ Bell Great Birmingham Run",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 8480
+      },
+      "timestamp": "2026-12-18T11:57:31Z"
+    },
+    {
+      "event": "AJ Bell Great Bristol Run",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 10783
+      },
+      "timestamp": "2026-12-18T11:57:30Z"
+    },
+    {
+      "event": "AJ Bell Great Scottish Run",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 17018
+      },
+      "timestamp": "2026-12-18T11:57:29Z"
+    },
+    {
+      "event": "AJ Bell Great Manchester Run",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 14250
+      },
+      "timestamp": "2026-12-18T11:57:28Z"
+    },
+    {
       "event": "Marathon de Bordeaux AG2R LA MONDIALE",
       "date": "2026-11-08",
       "data": {
@@ -1606,123 +1718,6 @@
         "finishers": 4244
       },
       "timestamp": "2026-10-07T10:52:06Z"
-    },
-    {
-      "event": "TCS London Marathon",
-      "date": "2026-01-01",
-      "data": {
-        "avg_time": "04:36:28"
-      },
-      "timestamp": "2026-10-07T10:01:10Z"
-    },
-    {
-      "event": "Haspa Marathon Hamburg",
-      "date": "2026-01-01",
-      "data": {
-        "avg_time": "04:26:21"
-      },
-      "timestamp": "2026-10-07T09:31:55Z"
-    },
-    {
-      "event": "Brighton Marathon Week end",
-      "date": "2026-01-01",
-      "data": {
-        "avg_time": "04:35:12"
-      },
-      "timestamp": "2026-10-07T09:28:50Z"
-    },
-    {
-      "event": "Vienna City Marathon",
-      "date": "2026-01-01",
-      "data": {
-        "avg_time": "04:28:21"
-      },
-      "timestamp": "2026-10-07T09:25:43Z"
-    },
-    {
-      "event": "Generali Berlin Half Marathon",
-      "date": "2026-01-01",
-      "data": {
-        "avg_time": "02:01:10"
-      },
-      "timestamp": "2026-10-07T09:05:28Z"
-    },
-    {
-      "event": "Stockholm Marathon",
-      "date": "2026-01-01",
-      "data": {
-        "avg_time": "04:30:03"
-      },
-      "timestamp": "2026-10-07T09:03:16Z"
-    },
-    {
-      "event": "Generali Berlin Half Marathon",
-      "date": "2026-04-12",
-      "data": {
-        "winner_men": "00:59:11",
-        "winner_women": "01:05:07"
-      },
-      "timestamp": "2026-10-07T08:51:07Z"
-    },
-    {
-      "event": "BMW Berlin Marathon",
-      "date": "2026-01-01",
-      "data": {
-        "avg_time": "04:16:55"
-      },
-      "timestamp": "2026-10-07T08:40:19Z"
-    },
-    {
-      "event": "Brighton Marathon Week end",
-      "date": "2026-10-06",
-      "data": {
-        "winner_men": "02:25:04",
-        "winner_women": "02:49:38"
-      },
-      "timestamp": "2026-10-07T08:20:17Z"
-    },
-    {
-      "event": "TCS London Marathon",
-      "date": "2026-10-06",
-      "data": {
-        "winner_men": "02:12:54",
-        "winner_women": "02:30:16"
-      },
-      "timestamp": "2026-10-07T08:16:29Z"
-    },
-    {
-      "event": "BMW Berlin Marathon",
-      "date": "2026-09-27",
-      "data": {
-        "winner_men": "02:02:50",
-        "winner_women": "02:11:04"
-      },
-      "timestamp": "2026-10-07T08:12:08Z"
-    },
-    {
-      "event": "20KM de Bruxelles",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 40862
-      },
-      "timestamp": "2026-09-21T12:45:21Z"
-    },
-    {
-      "event": "Stockholm Marathon",
-      "date": "2026-09-20",
-      "data": {
-        "winner_men": "02:10:46",
-        "winner_women": "02:30:58"
-      },
-      "timestamp": "2026-09-21T11:27:33Z"
-    },
-    {
-      "event": "Copenhagen Half Marathon",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 39473
-      },
-      "timestamp": "2026-09-21T10:04:07Z"
     }
   ]
 }
