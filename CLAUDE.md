@@ -1395,6 +1395,13 @@ reference pour ses voisines (c'est ce qui a debloque Gasparilla 2004).
   2025 : semi et 10 km exacts, marathon a 1 pres.
 - **Pacer** (`results.poweredbypacer.com`, Hackney) : la page de chaque
   course affiche « N finishers ». Semi 2026 : 23 689 contre 23 645 en cellule.
+- **Tracx : compter les finishers, pas `participant_count`.** `participant_count`
+  et le `total` des rankings comptent les inscrits (Hackney 2026 : 26 637
+  pour 23 689 arrivants). Les resultats sont tries finishers d'abord, avec
+  `state: finished` : dichotomie sur la derniere page contenant un
+  `finished` (`tracx_finishers.py`, ~12 requetes par course, robots.txt
+  autorise). Hackney 2026 : 23 671 contre 23 689 chez Pacer. Les classements
+  live incomplets (Escalade, Valencia) rendent des chiffres absurdes.
 - **Pas de classement exploitable** : Riga 2026 (mikatiming deja bascule sur
   2027), Tallinn (recherche par nom seulement), Venise (ENDU), Bruxelles
   (Golazo), Francfort et Fribourg (raceresult). Breda : pas d'edition 2026
