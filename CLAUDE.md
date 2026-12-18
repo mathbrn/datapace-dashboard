@@ -1354,7 +1354,46 @@ exactement a une petite edition ancienne.
 Relancer un backfill deux fois est utile : une valeur acceptee devient
 reference pour ses voisines (c'est ce qui a debloque Gasparilla 2004).
 
+## Collecte finishers 2026 (18 decembre 2026) : sources verifiees
+
+- **Great Run** : `results.greatrun.org` (pas de robots.txt). Liste
+  `/results/{raceId}?page=N`, 50 lignes par page ; total = lignes de la
+  derniere page non vide + 50 x pages pleines. IDs 2026 dans le select
+  `#SearchRace` de `/results`. Remplace RTRT (interdit par robots.txt).
+- **ChronoRace / ACN** : `prod.chronorace.be` n'a pas de robots.txt, alors que
+  `results.chronorace.be` interdit tout. Meme API :
+  `/api/results/table/search/{ctx}/LIVE{n}`. `Count` inclut DNF, DNS et
+  coureurs lus seulement a un point intermediaire : ne compter que les lignes
+  a position numerique ET dont la colonne de passage vaut `Finish`
+  (`cr2.py` du 18/12 : dichotomie sur ce critere). ctx trouves :
+  20261213_rotterdam, 20261010_eindhoven, 20261004_utrecht, 20261018_antwerp,
+  20260531_utrecht, 20260315_cpc, 20261115_paris.
+- **Piege ChronoRace** : le classement live du 10 km HOKA Paris Centre 2026
+  n'a que 6 583 arrivees lues pour 3 703 coureurs lus au km 5 seulement :
+  lecture d'arrivee incomplete, chiffre non ecrit.
+- **Sporthive** : `eventresults-api.speedhive.com` sert `Disallow: /` a tous.
+  Le fetcher sporthive du cron est donc concerne, comme RTRT.
+- **Breizh Chrono** : `resultats.breizhchrono.com/resultats-courses/.../export`
+  rend un CSV avec une colonne `Statut` (FINISHER, DNF, DNS, DSQ).
+- **Mikatiming** : les liens de pagination sont codes en `data-silver`
+  (codes caracteres separes par des virgules) ; compter les
+  `li.list-group-item.row`. Envoyer un User-Agent de navigateur, sinon 403.
+- **Bilbao** : PDF officiels sur `irp.cdn-website.com` (2025 verifie a
+  l'unite pres).
+- **Interdits** : my.raceresult `/RRPublish` (Cologne, Hambourg,
+  Marseille-Cassis, Paris-Versailles, Stuttgart, Zurich, Luxembourg),
+  Sportmaniacs (Cursa El Corte Ingles), carreradelamujer.com,
+  bsieredmenylista.hu (Budapest), trackanza.com (Boulogne),
+  `ljubljanskimaraton.si/ajax/`, endu.net `/api/`.
+
 ## ARBITRAGES EN ATTENTE (a rappeler a l'utilisateur en debut de session)
+
+6. **Cellules 2025 fausses decouvertes le 18 decembre** (non corrigees,
+   regle « jamais ecraser ») : 10 km des Champs-Elysees 2025 = 19 074, qui
+   est le chiffre de l'edition 2026 ; l'edition 2025 compte 16 391 arrivants
+   (export Breizh Chrono). Anvers 2025 : MARATHON = 1 313 est en realite le
+   10 km (1 312 arrivants, ctx 20251019_antwerp LIVE1).
+
 
 Trois points mis au jour par l'audit du rapprochement des noms d'epreuve
 (23 octobre), que l'utilisateur a choisi de traiter plus tard :
