@@ -1334,7 +1334,9 @@ puis `Disallow: /` pour une liste de robots d'**entrainement** d'IA, dont
 demande d'un utilisateur) n'y figure pas. Question posee a l'utilisateur :
 traiter ces blocages « entrainement » comme une interdiction de la collecte
 du dashboard (alors TimeTo, le fetcher du cron compris, est a arreter), ou
-non. En attendant, ne pas lancer de nouvelle collecte TimeTo.
+non. *(Regle le 18 decembre 2026 : l'utilisateur a donne son accord, ces
+blocages ne visent que l'entrainement. La collecte TimeTo, cron compris,
+reprend.)*
 
 **Verifier robots.txt AVANT d'ecrire un scraper** : trois des pistes les plus
 prometteuses se sont revelees interdites apres coup. Et lire le fichier
@@ -1380,6 +1382,9 @@ reference pour ses voisines (c'est ce qui a debloque Gasparilla 2004).
   `li.list-group-item.row`. Envoyer un User-Agent de navigateur, sinon 403.
 - **Bilbao** : PDF officiels sur `irp.cdn-website.com` (2025 verifie a
   l'unite pres).
+- **TimeTo** : Tours 2026 = 10 km 10 509, 20 km 5 012 (rangs numeriques
+  comptes, = `totals.maxGeneralRanking`). Marathon : l'API donne 1 876, la
+  cellule porte 1 869 — non ecrasee.
 - **Interdits** : my.raceresult `/RRPublish` (Cologne, Hambourg,
   Marseille-Cassis, Paris-Versailles, Stuttgart, Zurich, Luxembourg),
   Sportmaniacs (Cursa El Corte Ingles), carreradelamujer.com,
