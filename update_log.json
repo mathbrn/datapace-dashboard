@@ -1,6 +1,14 @@
 {
   "updates": [
     {
+      "event": "Zurich Rock 'n' Roll Running Series Madrid",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 7431
+      },
+      "timestamp": "2026-12-18T13:01:01Z"
+    },
+    {
       "event": "Hackney Half Marathon",
       "date": "2026-01-01",
       "data": {
@@ -1708,14 +1716,6 @@
         "finishers": 23645
       },
       "timestamp": "2026-10-07T14:23:06Z"
-    },
-    {
-      "event": "Dam tot Damloop",
-      "date": "2026-09-20",
-      "data": {
-        "finishers": 37133
-      },
-      "timestamp": "2026-10-07T14:17:39Z"
     }
   ]
 }
