@@ -5228,6 +5228,131 @@
       "full_name": "Niestcar",
       "sector": "Automobile",
       "country": ""
+    },
+    "ADAC": {
+      "full_name": "ADAC (Allgemeiner Deutscher Automobil-Club)",
+      "sector": "Automobile",
+      "country": "DE"
+    },
+    "Rossmann": {
+      "full_name": "Dirk Rossmann GmbH",
+      "sector": "Distribution",
+      "country": "DE"
+    },
+    "enercity": {
+      "full_name": "enercity AG",
+      "sector": "Energie",
+      "country": "DE"
+    },
+    "Uniper": {
+      "full_name": "Uniper SE",
+      "sector": "Energie",
+      "country": "DE"
+    },
+    "Elektramat": {
+      "full_name": "Elektramat",
+      "sector": "Distribution/Commerce",
+      "country": "NL"
+    },
+    "Forvis Mazars": {
+      "full_name": "Forvis Mazars",
+      "sector": "Services",
+      "country": "NL"
+    },
+    "ROSEN": {
+      "full_name": "ROSEN Group",
+      "sector": "Industrie/Energie",
+      "country": "DE"
+    },
+    "Univé": {
+      "full_name": "Univé",
+      "sector": "Assurance",
+      "country": "NL"
+    },
+    "Peppex": {
+      "full_name": "Peppex",
+      "sector": "Textile sport",
+      "country": "DE"
+    },
+    "Layenberger": {
+      "full_name": "Layenberger",
+      "sector": "Nutrition sport",
+      "country": "DE"
+    },
+    "Isostar": {
+      "full_name": "Isostar",
+      "sector": "Nutrition sport",
+      "country": "CH"
+    },
+    "Mainzer Stadtwerke": {
+      "full_name": "Mainzer Stadtwerke AG",
+      "sector": "Energie/Services publics",
+      "country": "DE"
+    },
+    "Mainzer Verkehrsgesellschaft": {
+      "full_name": "Mainzer Verkehrsgesellschaft (MVG)",
+      "sector": "Transport public",
+      "country": "DE"
+    },
+    "Athora": {
+      "full_name": "Athora Belgium",
+      "sector": "Assurance",
+      "country": "BE"
+    },
+    "Etixx": {
+      "full_name": "Etixx",
+      "sector": "Nutrition sport",
+      "country": "BE"
+    },
+    "Acerta": {
+      "full_name": "Acerta",
+      "sector": "Services",
+      "country": "BE"
+    },
+    "Waypoint Leuven": {
+      "full_name": "Waypoint Leuven",
+      "sector": "Immobilier",
+      "country": "BE"
+    },
+    "Stad Leuven": {
+      "full_name": "Stad Leuven",
+      "sector": "Collectivite",
+      "country": "BE"
+    },
+    "Sport Vlaanderen": {
+      "full_name": "Sport Vlaanderen",
+      "sector": "Collectivite",
+      "country": "BE"
+    },
+    "Sofico": {
+      "full_name": "Sofico",
+      "sector": "Tech/Software",
+      "country": "BE"
+    },
+    "SPAR": {
+      "full_name": "SPAR Magyarország",
+      "sector": "Grande distribution",
+      "country": "HU"
+    },
+    "ProActiv": {
+      "full_name": "ProActiv (Upfield)",
+      "sector": "Alimentaire",
+      "country": "NL"
+    },
+    "Nestlé": {
+      "full_name": "Nestlé",
+      "sector": "Alimentaire",
+      "country": "CH"
+    },
+    "Tolle": {
+      "full_name": "Tolle (Alföldi Tej)",
+      "sector": "Alimentation/Lait",
+      "country": "HU"
+    },
+    "Always": {
+      "full_name": "Always (Procter & Gamble)",
+      "sector": "Hygiene/Sante",
+      "country": "US"
     }
   },
   "partnerships": [
@@ -16746,42 +16871,6 @@
       ]
     },
     {
-      "event": "Generali Geneve Marathon 10km",
-      "brand": "Generali",
-      "type": "title",
-      "years": [
-        2007,
-        2008,
-        2009,
-        2010,
-        2011,
-        2012,
-        2013,
-        2014,
-        2015,
-        2016,
-        2017,
-        2018,
-        2019,
-        2020,
-        2021,
-        2022,
-        2023,
-        2024,
-        2025,
-        2026
-      ]
-    },
-    {
-      "event": "Generali Geneve Marathon 10km",
-      "brand": "NORQAIN",
-      "type": "official",
-      "years": [
-        2025,
-        2026
-      ]
-    },
-    {
       "event": "Lilac Bloomsday Run",
       "brand": "Northwest Orthopedic Specialist",
       "type": "presenting",
@@ -26482,6 +26571,557 @@
         2027
       ],
       "source": "https://www.egmondhalvemarathon.nl/sponsors"
+    },
+    {
+      "event": "ADAC Marathon de Hannover",
+      "brand": "ADAC",
+      "type": "title",
+      "years": [
+        2026
+      ],
+      "source": "Nom de l'epreuve et des courses (classement Tracx 2026 : ROSSMANN 10K, enercity Staffel-Marathon) ; adac.de, ADAC Hauptsponsor 2026"
+    },
+    {
+      "event": "ADAC Marathon de Hannover",
+      "brand": "Rossmann",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "Nom de l'epreuve et des courses (classement Tracx 2026 : ROSSMANN 10K, enercity Staffel-Marathon) ; adac.de, ADAC Hauptsponsor 2026"
+    },
+    {
+      "event": "ADAC Marathon de Hannover",
+      "brand": "enercity",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Nom de l'epreuve et des courses (classement Tracx 2026 : ROSSMANN 10K, enercity Staffel-Marathon) ; adac.de, ADAC Hauptsponsor 2026"
+    },
+    {
+      "event": "Uniper Marathon de Düsseldorf",
+      "brand": "Uniper",
+      "type": "title",
+      "years": [
+        2026
+      ],
+      "source": "uniper.energy/de/marathon : Uniper Titelsponsor 2026"
+    },
+    {
+      "event": "Enschede Marathon",
+      "brand": "Elektramat",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "Noms des courses 2026 (classement Tracx) ; unive.nl, 24/03/2026"
+    },
+    {
+      "event": "Enschede Marathon",
+      "brand": "Forvis Mazars",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "Noms des courses 2026 (classement Tracx) ; unive.nl, 24/03/2026"
+    },
+    {
+      "event": "Enschede Marathon",
+      "brand": "ROSEN",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "Noms des courses 2026 (classement Tracx) ; unive.nl, 24/03/2026"
+    },
+    {
+      "event": "Enschede Marathon",
+      "brand": "Univé",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "Noms des courses 2026 (classement Tracx) ; unive.nl, 24/03/2026"
+    },
+    {
+      "event": "Gutenberg Halbmarathon Mainz",
+      "brand": "Peppex",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Programme officiel 2026 (halbmarathon-mainz.de/wp-content/uploads/2026/04/Programm_Web_2026.pdf)"
+    },
+    {
+      "event": "Gutenberg Halbmarathon Mainz",
+      "brand": "Layenberger",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Programme officiel 2026 (halbmarathon-mainz.de/wp-content/uploads/2026/04/Programm_Web_2026.pdf)"
+    },
+    {
+      "event": "Gutenberg Halbmarathon Mainz",
+      "brand": "Erdinger",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Programme officiel 2026 (halbmarathon-mainz.de/wp-content/uploads/2026/04/Programm_Web_2026.pdf)"
+    },
+    {
+      "event": "Gutenberg Halbmarathon Mainz",
+      "brand": "Isostar",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Programme officiel 2026 (halbmarathon-mainz.de/wp-content/uploads/2026/04/Programm_Web_2026.pdf)"
+    },
+    {
+      "event": "Gutenberg Halbmarathon Mainz",
+      "brand": "Mainzer Stadtwerke",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Programme officiel 2026 (halbmarathon-mainz.de/wp-content/uploads/2026/04/Programm_Web_2026.pdf)"
+    },
+    {
+      "event": "Gutenberg Halbmarathon Mainz",
+      "brand": "Mainzer Verkehrsgesellschaft",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Programme officiel 2026 (halbmarathon-mainz.de/wp-content/uploads/2026/04/Programm_Web_2026.pdf)"
+    },
+    {
+      "event": "Bruges marathon",
+      "brand": "Athora",
+      "type": "title",
+      "years": [
+        2026
+      ],
+      "source": "Nom de l'epreuve 2026 (Tracx) ; etixxsports.com, edition du 11/10/2026 « Fuelled by Etixx »"
+    },
+    {
+      "event": "Bruges marathon",
+      "brand": "Etixx",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Nom de l'epreuve 2026 (Tracx) ; etixxsports.com, edition du 11/10/2026 « Fuelled by Etixx »"
+    },
+    {
+      "event": "Leuven Marathon",
+      "brand": "Acerta",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "leuvenmarathon.com/en/partners, logos deposes entre 09/2025 et 03/2026 (avant la course du 19/04/2026)"
+    },
+    {
+      "event": "Leuven Marathon",
+      "brand": "Waypoint Leuven",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "leuvenmarathon.com/en/partners, logos deposes entre 09/2025 et 03/2026 (avant la course du 19/04/2026)"
+    },
+    {
+      "event": "Leuven Marathon",
+      "brand": "HiPro",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "leuvenmarathon.com/en/partners, logos deposes entre 09/2025 et 03/2026 (avant la course du 19/04/2026)"
+    },
+    {
+      "event": "Leuven Marathon",
+      "brand": "Stad Leuven",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "leuvenmarathon.com/en/partners, logos deposes entre 09/2025 et 03/2026 (avant la course du 19/04/2026)"
+    },
+    {
+      "event": "Leuven Marathon",
+      "brand": "Sport Vlaanderen",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "leuvenmarathon.com/en/partners, logos deposes entre 09/2025 et 03/2026 (avant la course du 19/04/2026)"
+    },
+    {
+      "event": "Leuven Marathon",
+      "brand": "6d Sports Nutrition",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "leuvenmarathon.com/en/partners, logos deposes entre 09/2025 et 03/2026 (avant la course du 19/04/2026)"
+    },
+    {
+      "event": "Leuven Marathon",
+      "brand": "Culligan",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "leuvenmarathon.com/en/partners, logos deposes entre 09/2025 et 03/2026 (avant la course du 19/04/2026)"
+    },
+    {
+      "event": "Sofico Gent Marathon",
+      "brand": "Sofico",
+      "type": "title",
+      "years": [
+        2026
+      ],
+      "source": "Nom de l'epreuve 2026"
+    },
+    {
+      "event": "NN Marathon The Hague",
+      "brand": "NN",
+      "type": "title",
+      "years": [
+        2026
+      ],
+      "source": "nnmarathonthehague.nl (NN title sponsor) ; course « Asics x PassaRunning The Hague 5K » 2026"
+    },
+    {
+      "event": "NN Marathon The Hague",
+      "brand": "ASICS",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "nnmarathonthehague.nl (NN title sponsor) ; course « Asics x PassaRunning The Hague 5K » 2026"
+    },
+    {
+      "event": "NN Marathon The Hague",
+      "brand": "PassaSports",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "nnmarathonthehague.nl (NN title sponsor) ; course « Asics x PassaRunning The Hague 5K » 2026"
+    },
+    {
+      "event": "SPAR Budapest Marathon",
+      "brand": "SPAR",
+      "type": "title",
+      "years": [
+        2026
+      ],
+      "source": "Noms des courses 2026 (Tracx ; 444.hu, 17/09/2026 : INTERSPAR 30 km, ProActiv Minimaraton, Nestlé Családi futás)"
+    },
+    {
+      "event": "SPAR Budapest Marathon",
+      "brand": "ProActiv",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "Noms des courses 2026 (Tracx ; 444.hu, 17/09/2026 : INTERSPAR 30 km, ProActiv Minimaraton, Nestlé Családi futás)"
+    },
+    {
+      "event": "SPAR Budapest Marathon",
+      "brand": "Nestlé",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Noms des courses 2026 (Tracx ; 444.hu, 17/09/2026 : INTERSPAR 30 km, ProActiv Minimaraton, Nestlé Családi futás)"
+    },
+    {
+      "event": "SPAR Budapest Marathon",
+      "brand": "Powerade",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Noms des courses 2026 (Tracx ; 444.hu, 17/09/2026 : INTERSPAR 30 km, ProActiv Minimaraton, Nestlé Családi futás)"
+    },
+    {
+      "event": "SPAR Budapest Marathon",
+      "brand": "Tolle",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Noms des courses 2026 (Tracx ; 444.hu, 17/09/2026 : INTERSPAR 30 km, ProActiv Minimaraton, Nestlé Családi futás)"
+    },
+    {
+      "event": "Generali Geneve Marathon",
+      "brand": "Generali",
+      "type": "title",
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "source": "Noms des courses 2026 (Tracx : 5 KM By Always) ; partenaires Generali et NORQAIN deja releves"
+    },
+    {
+      "event": "Generali Geneve Marathon",
+      "brand": "NORQAIN",
+      "type": "official",
+      "years": [
+        2025,
+        2026
+      ],
+      "source": "Noms des courses 2026 (Tracx : 5 KM By Always) ; partenaires Generali et NORQAIN deja releves"
+    },
+    {
+      "event": "Generali Geneve Marathon",
+      "brand": "Always",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "Noms des courses 2026 (Tracx : 5 KM By Always) ; partenaires Generali et NORQAIN deja releves"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "NN",
+      "type": "title",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "On",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "Albert Heijn",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "KLM",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "Body & Fit",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "AA Drink",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "Basic-Fit",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "Chiquita",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "Avis",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "Runna",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "PostNL",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "KPN",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "Run2Day",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "STOX Energy Socks",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "RSM",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "Algeco",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "Voltaren",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "Buko",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "Dixi",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "Mateco",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "Van Hees",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "Zoetemelk",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "Intersettle",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Damloop by Night",
+      "brand": "Tinteltuin",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
     }
   ]
 }
