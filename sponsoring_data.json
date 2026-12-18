@@ -5968,7 +5968,6 @@
       "brand": "TCS",
       "type": "official",
       "years": [
-        2024,
         2025,
         2026
       ]
@@ -5978,7 +5977,6 @@
       "brand": "Turkish Airlines",
       "type": "official",
       "years": [
-        2024,
         2025,
         2026
       ]
@@ -5988,8 +5986,6 @@
       "brand": "Hoka",
       "type": "title",
       "years": [
-        2024,
-        2025,
         2026,
         2027,
         2028
@@ -6000,8 +5996,10 @@
       "brand": "Harmonie Mutuelle",
       "type": "title",
       "years": [
+        2022,
         2023,
-        2024
+        2024,
+        2025
       ]
     },
     {
@@ -8659,15 +8657,8 @@
         2022,
         2023,
         2024,
-        2025
-      ]
-    },
-    {
-      "event": "Run in Lyon",
-      "brand": "ASICS",
-      "type": "official",
-      "years": [
-        2025
+        2025,
+        2026
       ]
     },
     {
@@ -9094,16 +9085,6 @@
       "type": "title",
       "years": [
         2026
-      ]
-    },
-    {
-      "event": "HOKA Semi de Paris",
-      "brand": "AG2R",
-      "type": "official",
-      "years": [
-        2023,
-        2024,
-        2025
       ]
     },
     {
@@ -10414,7 +10395,6 @@
       "brand": "Can-Am",
       "type": "partner",
       "years": [
-        2025,
         2026
       ]
     },
@@ -10423,7 +10403,6 @@
       "brand": "Culligan",
       "type": "partner",
       "years": [
-        2025,
         2026
       ]
     },
@@ -10432,7 +10411,6 @@
       "brand": "Garnier",
       "type": "partner",
       "years": [
-        2025,
         2026
       ]
     },
@@ -10777,7 +10755,6 @@
       "brand": "Biotherm",
       "type": "official",
       "years": [
-        2025,
         2026
       ]
     },
@@ -11399,8 +11376,6 @@
       "brand": "RunMotion Coach",
       "type": "partner",
       "years": [
-        2023,
-        2024,
         2025,
         2026
       ]
@@ -26183,15 +26158,6 @@
       "event": "Lausanne Marathon",
       "brand": "Helvétique Textile",
       "type": "official",
-      "years": [
-        2026
-      ],
-      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
-    },
-    {
-      "event": "Run in Lyon",
-      "brand": "Harmonie Mutuelle",
-      "type": "presenting",
       "years": [
         2026
       ],

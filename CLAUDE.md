@@ -1445,6 +1445,26 @@ reference pour ses voisines (c'est ce qui a debloque Gasparilla 2004).
 - Marathon de Munich : le semi « Half Marathon Munchen by Brooks » est
   rattache a l'evenement « Marathon Munchen by Brooks » (`course_names.json`).
 
+## Etudes participants ASO : source de verite pour les partenaires des 4 epreuves
+
+Les etudes de satisfaction ASO (Marathon de Paris, Semi de Paris, adidas 10K
+Paris, Run in Lyon, 2022-2026) listent chaque annee les partenaires presentes
+aux participants (« Peux-tu citer les marques et institutions partenaires de
+cet evenement ? »), avec leur taux de citation et celui de l'annee precedente.
+Un « - » dans la colonne de l'annee precedente = marque non questionnee cette
+annee-la, donc pas partenaire. La liste assistee contient aussi des marques
+non partenaires : la presence dans la liste ne prouve PAS un partenariat.
+
+Corrections du 18 decembre 2026 d'apres ces etudes : TCS et Turkish Airlines
+(Marathon) sans 2024 ; Culligan, Garnier, Can-Am (Marathon) sans 2025 ;
+Harmonie Mutuelle titre du Semi 2022-2025 et HOKA titre a partir de 2026
+seulement (logos des etudes) ; AG2R officiel du Semi 2023-2025 et
+RunMotion 2023-2024 retires ; Biotherm (10K) sans 2025 ; ASICS officiel
+Run in Lyon 2025 retire ; Harmonie Mutuelle titre de Run in Lyon en 2026
+aussi (« by Harmonie Mutuelle », meme logo, nom d'epreuve = title).
+HOKA au Semi 2025 : partenaire (cite a 64 %), rang inconnu, non saisi.
+Retranscription des etudes et calibrage : `/home/claude/work/enquetes/`.
+
 ## ARBITRAGES EN ATTENTE (a rappeler a l'utilisateur en debut de session)
 
 6. *(Regle le 18 decembre, sur accord de l'utilisateur)* Champs-Elysees
