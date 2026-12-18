@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-18",
+  "motif": "Corrections validees par l'utilisateur : Champs-Elysees 2025 portait le chiffre 2026 (export Breizh Chrono 2025 = 16 391 FINISHER) ; Anvers 2025 MARATHON et 10KM inverses (ctx ChronoRace 20251019_antwerp LIVE1 = 10 km, 1 312 arrivants ; 4 148 deplace sur le marathon, coherent avec 2024 = 3 940 et 2026 = 3 729, mais sans source primaire 2025).",
+  "cellules": [
+    {
+      "epreuve": "10km Fulfil des Champs Elysées",
+      "distance": "10KM",
+      "annee": 2025,
+      "avant": 19074,
+      "apres": 16391
+    },
+    {
+      "epreuve": "Antwerp Marathon",
+      "distance": "MARATHON",
+      "annee": 2025,
+      "avant": 1313,
+      "apres": 4148
+    },
+    {
+      "epreuve": "Antwerp Marathon",
+      "distance": "10KM",
+      "annee": 2025,
+      "avant": 4148,
+      "apres": 1312
+    }
+  ]
+}

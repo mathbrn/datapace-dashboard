@@ -1388,11 +1388,10 @@ reference pour ses voisines (c'est ce qui a debloque Gasparilla 2004).
 
 ## ARBITRAGES EN ATTENTE (a rappeler a l'utilisateur en debut de session)
 
-6. **Cellules 2025 fausses decouvertes le 18 decembre** (non corrigees,
-   regle « jamais ecraser ») : 10 km des Champs-Elysees 2025 = 19 074, qui
-   est le chiffre de l'edition 2026 ; l'edition 2025 compte 16 391 arrivants
-   (export Breizh Chrono). Anvers 2025 : MARATHON = 1 313 est en realite le
-   10 km (1 312 arrivants, ctx 20251019_antwerp LIVE1).
+6. *(Regle le 18 decembre, sur accord de l'utilisateur)* Champs-Elysees
+   2025 : 19 074 -> 16 391. Anvers 2025 : 10KM et MARATHON etaient inverses,
+   10KM = 1 312, MARATHON = 4 148 (deplace, sans source primaire 2025).
+   Journal : `logs/fix_cellules_2025_2026-12-18.json`.
 
 
 Trois points mis au jour par l'audit du rapprochement des noms d'epreuve
