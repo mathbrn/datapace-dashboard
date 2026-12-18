@@ -1411,6 +1411,11 @@ reference pour ses voisines (c'est ce qui a debloque Gasparilla 2004).
    2025 : 19 074 -> 16 391. Anvers 2025 : 10KM et MARATHON etaient inverses,
    10KM = 1 312, MARATHON = 4 148 (deplace, sans source primaire 2025).
    Journal : `logs/fix_cellules_2025_2026-12-18.json`.
+7. *(Regle le 18 decembre, accord utilisateur)* Hackney semi 2026
+   23 645 -> 23 689 (Pacer) ; Tout Rennes Court semi 2025 5 264 -> 4 716
+   (export Breizh Chrono) ; Lille 2025 MARATHON 2 900, SEMI 8 900, 5KM 2 200
+   vides (arrondis sans source) ; Manchester Road Race = Connecticut,
+   `event_countries.json` passe en Etats-Unis (sort de l'Europe).
 
 
 Trois points mis au jour par l'audit du rapprochement des noms d'epreuve

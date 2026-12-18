@@ -30,6 +30,46 @@
       "avant": 1869,
       "apres": 1876,
       "source": "TimeTo y57nh9-marathon, rangs numeriques"
+    },
+    {
+      "epreuve": "Tout Rennes Court",
+      "distance": "SEMI",
+      "annee": 2025,
+      "avant": 5264,
+      "apres": 4716,
+      "source": "Export Breizh Chrono 2025 (S'MI Ouest-France) : 4 716 FINISHER"
+    },
+    {
+      "epreuve": "Hackney Half Marathon",
+      "distance": "SEMI",
+      "annee": 2026,
+      "avant": 23645,
+      "apres": 23689,
+      "source": "Pacer, page de la course : 23 689 finishers"
+    },
+    {
+      "epreuve": "Marathon de Lille",
+      "distance": "MARATHON",
+      "annee": 2025,
+      "avant": 2900,
+      "apres": null,
+      "source": "valeur arrondie sans source, videe"
+    },
+    {
+      "epreuve": "Marathon de Lille",
+      "distance": "SEMI",
+      "annee": 2025,
+      "avant": 8900,
+      "apres": null,
+      "source": "valeur arrondie sans source, videe"
+    },
+    {
+      "epreuve": "Marathon de Lille",
+      "distance": "5KM",
+      "annee": 2025,
+      "avant": 2200,
+      "apres": null,
+      "source": "valeur arrondie sans source, videe"
     }
   ]
 }
