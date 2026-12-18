@@ -1,6 +1,46 @@
 {
   "updates": [
     {
+      "event": "Behobia San Sebastian",
+      "date": "2023-01-01",
+      "data": {
+        "finishers": 25877
+      },
+      "timestamp": "2026-12-18T16:33:53Z"
+    },
+    {
+      "event": "Behobia San Sebastian",
+      "date": "2024-01-01",
+      "data": {
+        "finishers": 25105
+      },
+      "timestamp": "2026-12-18T16:33:53Z"
+    },
+    {
+      "event": "Behobia San Sebastian",
+      "date": "2025-01-01",
+      "data": {
+        "finishers": 26300
+      },
+      "timestamp": "2026-12-18T16:33:52Z"
+    },
+    {
+      "event": "Behobia San Sebastian",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 27180
+      },
+      "timestamp": "2026-12-18T16:33:52Z"
+    },
+    {
+      "event": "Linz Donau Marathon",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 2108
+      },
+      "timestamp": "2026-12-18T16:33:51Z"
+    },
+    {
       "event": "ASML Marathon Eindhoven",
       "date": "2026-01-01",
       "data": {
@@ -1654,46 +1694,6 @@
         "winner_women": "0:53:07"
       },
       "timestamp": "2026-10-23T13:14:22Z"
-    },
-    {
-      "event": "Baloise Antwerp 10 miles",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 35949
-      },
-      "timestamp": "2026-10-23T13:14:18Z"
-    },
-    {
-      "event": "TCS World 10K Bengaluru",
-      "date": "2026-04-26",
-      "data": {
-        "finishers": 16188
-      },
-      "timestamp": "2026-10-23T13:07:47Z"
-    },
-    {
-      "event": "Vancouver Sun Run",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 45408
-      },
-      "timestamp": "2026-10-23T12:13:03Z"
-    },
-    {
-      "event": "20KM de Bruxelles",
-      "date": "2024-01-01",
-      "data": {
-        "finishers": 43811
-      },
-      "timestamp": "2026-10-23T12:10:36Z"
-    },
-    {
-      "event": "Course de l'escalade",
-      "date": "2023-12-02",
-      "data": {
-        "finishers": 46369
-      },
-      "timestamp": "2026-10-20T13:29:16Z"
     }
   ]
 }

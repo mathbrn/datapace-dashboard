@@ -5353,6 +5353,31 @@
       "full_name": "Always (Procter & Gamble)",
       "sector": "Hygiene/Sante",
       "country": "US"
+    },
+    "Oberbank": {
+      "full_name": "Oberbank AG",
+      "sector": "Banque",
+      "country": "AT"
+    },
+    "ORLEN": {
+      "full_name": "ORLEN",
+      "sector": "Energie/Petrole",
+      "country": "PL"
+    },
+    "LINZ AG": {
+      "full_name": "LINZ AG (services publics de Linz)",
+      "sector": "Energie/Services publics",
+      "country": "AT"
+    },
+    "Rural Kutxa": {
+      "full_name": "Caja Rural de Navarra / Rural Kutxa",
+      "sector": "Banque/Cooperative",
+      "country": "ES"
+    },
+    "Policlínica Gipuzkoa": {
+      "full_name": "Policlínica Gipuzkoa",
+      "sector": "Sante",
+      "country": "ES"
     }
   },
   "partnerships": [
@@ -27122,6 +27147,105 @@
         2026
       ],
       "source": "Partenaires 2026 du week-end NN Dam tot Damloop (Le Champion), dont la Damloop by Night fait partie"
+    },
+    {
+      "event": "Linz Donau Marathon",
+      "brand": "Oberbank",
+      "type": "title",
+      "years": [
+        2026
+      ],
+      "source": "Noms des courses 2026 (classement officiel linzmarathon.r.mikatiming.de/2026)"
+    },
+    {
+      "event": "Linz Donau Marathon",
+      "brand": "ORLEN",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "Noms des courses 2026 (classement officiel linzmarathon.r.mikatiming.de/2026)"
+    },
+    {
+      "event": "Linz Donau Marathon",
+      "brand": "LINZ AG",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "Noms des courses 2026 (classement officiel linzmarathon.r.mikatiming.de/2026)"
+    },
+    {
+      "event": "Linz Donau Marathon",
+      "brand": "Generali",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "Noms des courses 2026 (classement officiel linzmarathon.r.mikatiming.de/2026)"
+    },
+    {
+      "event": "Linz Donau Marathon",
+      "brand": "Hyundai",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Noms des courses 2026 (classement officiel linzmarathon.r.mikatiming.de/2026)"
+    },
+    {
+      "event": "Behobia San Sebastian",
+      "brand": "Rural Kutxa",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Bandeau PATROCINAN du site des classements officiels, edition du 8/11/2026 (clasificacion.behobia-sansebastian.com)"
+    },
+    {
+      "event": "Behobia San Sebastian",
+      "brand": "Joma",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Bandeau PATROCINAN du site des classements officiels, edition du 8/11/2026 (clasificacion.behobia-sansebastian.com)"
+    },
+    {
+      "event": "Behobia San Sebastian",
+      "brand": "Kaiku",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Bandeau PATROCINAN du site des classements officiels, edition du 8/11/2026 (clasificacion.behobia-sansebastian.com)"
+    },
+    {
+      "event": "Behobia San Sebastian",
+      "brand": "Forum Sport",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Bandeau PATROCINAN du site des classements officiels, edition du 8/11/2026 (clasificacion.behobia-sansebastian.com)"
+    },
+    {
+      "event": "Behobia San Sebastian",
+      "brand": "Quirónsalud",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Bandeau PATROCINAN du site des classements officiels, edition du 8/11/2026 (clasificacion.behobia-sansebastian.com)"
+    },
+    {
+      "event": "Behobia San Sebastian",
+      "brand": "Policlínica Gipuzkoa",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Bandeau PATROCINAN du site des classements officiels, edition du 8/11/2026 (clasificacion.behobia-sansebastian.com)"
     }
   ]
 }

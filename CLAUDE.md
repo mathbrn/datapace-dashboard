@@ -1412,6 +1412,23 @@ reference pour ses voisines (c'est ce qui a debloque Gasparilla 2004).
   bsieredmenylista.hu (Budapest), trackanza.com (Boulogne),
   `ljubljanskimaraton.si/ajax/`, endu.net `/api/`.
 
+- **Behobia-San Sebastian** : `clasificacion.behobia-sansebastian.com/oficial.php`
+  (GET, `accion=buscar&tipo=1&ano=AAAA`, robots.txt sans interdit) affiche
+  « Numero total de resultados » = classes de la course a pied (tipo 2 et 3 :
+  patins, handbike). 2023 25 877, 2024 25 105, 2025 26 300, 2026 27 180.
+- **Linz** : `linzmarathon.r.mikatiming.de/2026` (codes M, HM, VM, 5K). Les
+  listes « Feuerwehr », « Schule », championnats sont des sous-classements
+  (memes dossards dans la liste principale) : ne pas les ajouter.
+- **Evenements ajoutes le 18/12 depuis Tracx** : Tilburg Ten Miles (2025
+  seulement, edition 2026 absente de Tracx), Sofico Gent, Leuven, SPAR
+  Budapest Marathon (30 km en AUTRE ; le 14 km, 1 187, n'a pas de ligne),
+  NN Marathon The Hague, Damloop by Night (memes partenaires que la Dam tot
+  Damloop, meme week-end, meme organisateur). Geneve : les courses sont
+  regroupees sous « Generali Geneve Marathon » (ancien nom du 10 km dans
+  `course_names.json`).
+- **Partenaire qui donne son nom a une distance** (« ROSSMANN 10K ») : rang
+  `major`. Course de relais ou d'enfants nommee : `official`.
+
 ## ARBITRAGES EN ATTENTE (a rappeler a l'utilisateur en debut de session)
 
 6. *(Regle le 18 decembre, sur accord de l'utilisateur)* Champs-Elysees

@@ -1,6 +1,6 @@
 # DataPace Dashboard — Stats à jour
 
-**Généré le** : 2026-12-18 17:30
+**Généré le** : 2026-12-18 17:34
 **Source historique** : finishers (mémoire)
 
 > **Note pour Claude** : c'est la source de vérité pour tous les chiffres DataPace.
@@ -14,11 +14,11 @@
 | Couples Race × Distance | 1965 |
 | Plage d'années effective | 2000 - 2026 |
 | Points de données 2000-2022 | 1,531 |
-| Points de données 2023-2026 | 1,121 |
-| Points de données totaux (2000 - 2026) | 2,652 |
+| Points de données 2023-2026 | 1,129 |
+| Points de données totaux (2000 - 2026) | 2,660 |
 | Finishers cumulés 2000-2022 | 22,375,206 |
-| Finishers cumulés 2023-2026 | 14,261,401 |
-| Finishers cumulés totaux (2000 - 2026) | 36,636,607 |
+| Finishers cumulés 2023-2026 | 14,380,156 |
+| Finishers cumulés totaux (2000 - 2026) | 36,755,362 |
 | Temps moyens marathon | 91 |
 | Temps moyens semi-marathon | 52 |
 | Chronos vainqueurs Homme | 80 |
@@ -28,17 +28,17 @@
 
 | Métrique | Valeur |
 |---|---|
-| Événements avec données sponsoring | 310 |
-| Sponsors uniques trackés | 1060 |
-| Relations sponsor-événement totales | 2077 |
+| Événements avec données sponsoring | 312 |
+| Sponsors uniques trackés | 1065 |
+| Relations sponsor-événement totales | 2088 |
 | Sources | sponsoring_data.json, scraped_partners.json |
 
 **Répartition par type :**
 
-  - partner: 911
-  - official: 644
-  - title: 272
-  - major: 146
+  - partner: 917
+  - official: 645
+  - title: 273
+  - major: 149
   - sponsor: 30
   - premium: 28
   - media: 15
@@ -58,7 +58,7 @@
 
 - **873** épreuves de course à pied trackées dans le monde
 - **1965** couples événement × distance en base
-- Plus de **2,652** points de données historiques depuis 2000
-- **36,636,607** finishers cumulés sur la période 2000 - 2026
+- Plus de **2,660** points de données historiques depuis 2000
+- **36,755,362** finishers cumulés sur la période 2000 - 2026
 - Historique depuis **2000** (27 années de données)
-- **1060** sponsors trackés sur **310** événements
+- **1065** sponsors trackés sur **312** événements
