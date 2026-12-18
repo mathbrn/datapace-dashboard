@@ -1,7 +1,7 @@
 {
  "_commentaire": "Genere par maj_dates_editions.py : date de l'edition de l'annee par ligne 'Evenement|DISTANCE'. Ne pas editer a la main ; corriger un rapprochement dans event_aliases.json.",
  "annee": 2026,
- "maj_le": "2026-12-11",
+ "maj_le": "2026-12-18",
  "dates": {
   "10K Night Race Prague|10KM": {
    "date": "2026-09-05",
@@ -165,7 +165,7 @@
    "date": "2026-11-07",
    "source": "WA",
    "nom_ext": "Athens Marathon the Authentic 5 & 10km",
-   "score": 0.552
+   "score": 0.903
   },
   "Allwyn Athens Marathon|MARATHON": {
    "date": "2026-11-08",
@@ -1263,7 +1263,7 @@
    "date": "2026-10-18",
    "source": "WA",
    "nom_ext": "Le Marathon Vert Rennes School of Business",
-   "score": 0.747
+   "score": 1.0
   },
   "Marathon de Bordeaux AG2R LA MONDIALE|10KM": {
    "date": "2026-11-08",
@@ -1372,7 +1372,7 @@
   "Maraton Murcia Costa Calida|MARATHON": {
    "date": "2026-02-01",
    "source": "WA",
-   "nom_ext": "TotalEnergies Maratón Murcia Costa Cálida",
+   "nom_ext": "TotalEnergies Media Maratón Murcia Costa Cálida",
    "score": 1.0
   },
   "Maraton Murcia Costa Calida|SEMI": {
@@ -1596,7 +1596,7 @@
   "Meia Maratona internacional Do Rio de Janeiro|SEMI": {
    "date": "2026-08-16",
    "source": "WA",
-   "nom_ext": "Meia Maratona Internacional do Rio de Janeiro - 10km",
+   "nom_ext": "28ª Meia Maratona Internacional do Rio de Janeiro",
    "score": 1.0
   },
   "Meishan Renshou Half Marathon|SEMI": {
@@ -1847,6 +1847,18 @@
    "nom_ext": "Padova Half Marathon",
    "score": 1.0
   },
+  "Peak Lake Garda 42|MARATHON": {
+   "date": "2026-04-12",
+   "source": "WA",
+   "nom_ext": "Lake Garda 42",
+   "score": 0.645
+  },
+  "Peak Lake Garda 42|SEMI": {
+   "date": "2026-04-12",
+   "source": "WA",
+   "nom_ext": "Lake Garda 42 Half Marathon",
+   "score": 0.695
+  },
   "Placentia half marathon|SEMI": {
    "date": "2026-05-10",
    "source": "WA",
@@ -1880,20 +1892,6 @@
    "source": "WA",
    "nom_ext": "Prom'Classic",
    "score": 0.631
-  },
-  "Pyramids Half Marathon|10KM": {
-   "date": "2026-12-11",
-   "source": "evenement"
-  },
-  "Pyramids Half Marathon|5KM": {
-   "date": "2026-12-11",
-   "source": "evenement"
-  },
-  "Pyramids Half Marathon|SEMI": {
-   "date": "2026-12-11",
-   "source": "AIMS",
-   "nom_ext": "Marakez Pyramids Half Marathon",
-   "score": 0.778
   },
   "Quebec City Marathon|10KM": {
    "date": "2026-10-04",
@@ -1976,28 +1974,6 @@
    "source": "WA",
    "nom_ext": "SCO Kunming Marathon",
    "score": 1.0
-  },
-  "SKF Goa River Marathon|10KM": {
-   "date": "2026-12-13",
-   "source": "evenement"
-  },
-  "SKF Goa River Marathon|5KM": {
-   "date": "2026-12-13",
-   "source": "evenement"
-  },
-  "SKF Goa River Marathon|AUTRE": {
-   "date": "2026-12-13",
-   "source": "evenement"
-  },
-  "SKF Goa River Marathon|MARATHON": {
-   "date": "2026-12-13",
-   "source": "AIMS",
-   "nom_ext": "SKF Goa River Marathon",
-   "score": 1.0
-  },
-  "SKF Goa River Marathon|SEMI": {
-   "date": "2026-12-13",
-   "source": "evenement"
   },
   "Samarkand Marathon|MARATHON": {
    "date": "2026-11-08",
@@ -2643,15 +2619,15 @@
    "motif": "mois 11 incompatible avec la Periode (4)"
   },
   {
-   "ligne": "Nairobi City Marathon|MARATHON",
-   "nom_ext": "Standard Chartered Nairobi Marathon",
+   "ligne": "Hamburg Halbmarathon|SEMI",
+   "nom_ext": "32. hella Hamburg Half Marathon",
    "date": "2026-10-25",
    "source": "WA",
    "motif": "mois 10 incompatible avec la Periode (6)"
   },
   {
-   "ligne": "Hamburg Halbmarathon|SEMI",
-   "nom_ext": "32. hella Hamburg Half Marathon",
+   "ligne": "Nairobi City Marathon|MARATHON",
+   "nom_ext": "Standard Chartered Nairobi Marathon",
    "date": "2026-10-25",
    "source": "WA",
    "motif": "mois 10 incompatible avec la Periode (6)"
@@ -2762,18 +2738,18 @@
    "motif": "mois 06 incompatible avec la Periode (10)"
   },
   {
-   "ligne": "Life Time Chicago Half Marathon & 5K|SEMI",
-   "nom_ext": "Bank of America Chicago 13.1",
-   "date": "2026-06-07",
-   "source": "WA",
-   "motif": "mois 06 incompatible avec la Periode (9)"
-  },
-  {
    "ligne": "Maratona di Palermo|MARATHON",
    "nom_ext": "Trofeo Della Legalita '' Giro pod. Int.le Città di Palermo''",
    "date": "2026-06-07",
    "source": "WA",
    "motif": "mois 06 incompatible avec la Periode (11)"
+  },
+  {
+   "ligne": "Life Time Chicago Half Marathon & 5K|SEMI",
+   "nom_ext": "Bank of America Chicago 13.1",
+   "date": "2026-06-07",
+   "source": "WA",
+   "motif": "mois 06 incompatible avec la Periode (9)"
   },
   {
    "ligne": "Meia Maratona internacional Do Rio de Janeiro|SEMI",
@@ -2797,18 +2773,18 @@
    "motif": "mois 05 incompatible avec la Periode (3)"
   },
   {
-   "ligne": "TCS Sydney Marathon presented by ASICS|MARATHON",
-   "nom_ext": "Sydney 10",
-   "date": "2026-05-17",
-   "source": "WA",
-   "motif": "mois 05 incompatible avec la Periode (8)"
-  },
-  {
    "ligne": "Rimi Riga Marathon|MARATHON",
    "nom_ext": "Rimi Riga Marathon",
    "date": "2026-05-17",
    "source": "WA",
    "motif": "mois 05 incompatible avec la Periode (9)"
+  },
+  {
+   "ligne": "TCS Sydney Marathon presented by ASICS|MARATHON",
+   "nom_ext": "Sydney 10",
+   "date": "2026-05-17",
+   "source": "WA",
+   "motif": "mois 05 incompatible avec la Periode (8)"
   },
   {
    "ligne": "Rimi Riga Marathon|10KM",
@@ -2900,13 +2876,6 @@
    "date": "2026-01-01",
    "source": "WA",
    "motif": "mois 01 incompatible avec la Periode (4)"
-  },
-  {
-   "ligne": "Midnight sun Marathon|MARATHON",
-   "nom_ext": "Bangkok Midnight Marathon",
-   "date": "2026-12-20",
-   "source": "AIMS",
-   "motif": "mois 12 incompatible avec la Periode (6)"
   },
   {
    "ligne": "EDP Lisboa Meia Maratona|SEMI",
