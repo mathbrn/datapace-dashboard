@@ -1,6 +1,94 @@
 {
   "updates": [
     {
+      "event": "ASML Marathon Eindhoven",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 5855
+      },
+      "timestamp": "2026-12-18T16:25:23Z"
+    },
+    {
+      "event": "Zandvoort circuit run",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 14488
+      },
+      "timestamp": "2026-12-18T16:25:23Z"
+    },
+    {
+      "event": "Meia Maratona do Porto",
+      "date": "2024-01-01",
+      "data": {
+        "finishers": 5278
+      },
+      "timestamp": "2026-12-18T16:25:22Z"
+    },
+    {
+      "event": "Meia Maratona do Porto",
+      "date": "2023-01-01",
+      "data": {
+        "finishers": 4455
+      },
+      "timestamp": "2026-12-18T16:25:21Z"
+    },
+    {
+      "event": "Meia Maratona do Porto",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 10004
+      },
+      "timestamp": "2026-12-18T16:25:21Z"
+    },
+    {
+      "event": "Uniper Marathon de Düsseldorf",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 9523
+      },
+      "timestamp": "2026-12-18T16:25:20Z"
+    },
+    {
+      "event": "Gutenberg Halbmarathon Mainz",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 1617
+      },
+      "timestamp": "2026-12-18T16:25:19Z"
+    },
+    {
+      "event": "Oxford Half",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 10648
+      },
+      "timestamp": "2026-12-18T16:25:18Z"
+    },
+    {
+      "event": "Bruges marathon",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 7660
+      },
+      "timestamp": "2026-12-18T16:25:17Z"
+    },
+    {
+      "event": "Enschede Marathon",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 2016
+      },
+      "timestamp": "2026-12-18T16:25:16Z"
+    },
+    {
+      "event": "ADAC Marathon de Hannover",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 4122
+      },
+      "timestamp": "2026-12-18T16:25:14Z"
+    },
+    {
       "event": "Mainova Frankfurt Marathon",
       "date": "2026-10-25",
       "data": {
@@ -293,14 +381,6 @@
       "date": "2026-01-01",
       "data": {
         "finishers": 13596
-      },
-      "timestamp": "2026-12-18T12:04:07Z"
-    },
-    {
-      "event": "ASML Marathon Eindhoven",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 4849
       },
       "timestamp": "2026-12-18T12:04:07Z"
     },
@@ -1614,86 +1694,6 @@
         "finishers": 46369
       },
       "timestamp": "2026-10-20T13:29:16Z"
-    },
-    {
-      "event": "Hallwilerseelauf",
-      "date": "2025-10-12",
-      "data": {
-        "finishers": 4301
-      },
-      "timestamp": "2026-10-20T11:44:07Z"
-    },
-    {
-      "event": "Zürcher Silvesterlauf",
-      "date": "2025-12-14",
-      "data": {
-        "finishers": 7079
-      },
-      "timestamp": "2026-10-20T11:44:07Z"
-    },
-    {
-      "event": "Kerzerslauf",
-      "date": "2025-03-16",
-      "data": {
-        "finishers": 2945
-      },
-      "timestamp": "2026-10-20T11:44:07Z"
-    },
-    {
-      "event": "Course de l'escalade",
-      "date": "2024-12-07",
-      "data": {
-        "finishers": 47476
-      },
-      "timestamp": "2026-10-20T09:56:38Z"
-    },
-    {
-      "event": "Course de l'escalade",
-      "date": "2025-12-06",
-      "data": {
-        "finishers": 50103
-      },
-      "timestamp": "2026-10-20T09:50:27Z"
-    },
-    {
-      "event": "EDP Meia Maratona de Lisboa - Vodafone 10K",
-      "date": "2026-03-08",
-      "data": {
-        "avg_time": "01:08:55"
-      },
-      "timestamp": "2026-10-19T12:22:34Z"
-    },
-    {
-      "event": "EDP Lisboa Meia Maratona",
-      "date": "2026-03-08",
-      "data": {
-        "avg_time": "01:57:19"
-      },
-      "timestamp": "2026-10-19T12:22:34Z"
-    },
-    {
-      "event": "Hyundai Meia Maratona",
-      "date": "2026-10-11",
-      "data": {
-        "avg_time": "02:06:13"
-      },
-      "timestamp": "2026-10-19T12:19:48Z"
-    },
-    {
-      "event": "EDP Maratona de Lisboa",
-      "date": "2026-10-10",
-      "data": {
-        "avg_time": "04:09:22"
-      },
-      "timestamp": "2026-10-19T12:19:48Z"
-    },
-    {
-      "event": "Hyundai Meia Maratona",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 8219
-      },
-      "timestamp": "2026-10-19T12:19:48Z"
     }
   ]
 }

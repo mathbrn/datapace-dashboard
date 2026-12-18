@@ -141,6 +141,60 @@
     },
     "Marathon du Beaujolais AG2R LA MONDIALE|AUTRE": {
       "nom": "13km du Rhône"
+    },
+    "Generali Geneve Marathon|10KM": {
+      "nom": "Generali Genève Marathon 10 km",
+      "anciens_noms": [
+        "Generali Geneve Marathon 10km"
+      ]
+    },
+    "Generali Geneve Marathon|SEMI": {
+      "nom": "Generali Genève Semi-Marathon"
+    },
+    "Generali Geneve Marathon|5KM": {
+      "nom": "Generali Genève 5 km by Always"
+    },
+    "NN Marathon Rotterdam|10KM": {
+      "nom": "10KM Rotterdam"
+    },
+    "NN Marathon Rotterdam|AUTRE": {
+      "nom": "City Run 4,2 km"
+    },
+    "TCS Amsterdam Marathon|AUTRE": {
+      "nom": "Samsung Galaxy 7.5K"
+    },
+    "Egmond Halve marathon|AUTRE": {
+      "nom": "Kwart Marathon Egmond"
+    },
+    "ASML Marathon Eindhoven|AUTRE": {
+      "nom": "Kwart Marathon Eindhoven"
+    },
+    "Tilburg Ten Miles|10KM": {
+      "nom": "Rabobank 10 KM"
+    },
+    "SPAR Budapest Marathon|SEMI": {
+      "nom": "SPAR Félmaraton"
+    },
+    "SPAR Budapest Marathon|AUTRE": {
+      "nom": "INTERSPAR 30 km"
+    },
+    "SPAR Budapest Marathon|5KM": {
+      "nom": "ProActiv Minimaraton 5 km"
+    },
+    "NN Marathon The Hague|5KM": {
+      "nom": "Asics x PassaRunning The Hague 5K"
+    },
+    "Damloop by Night|AUTRE": {
+      "nom": "Damloop by Night 5 Engelse Mijl"
+    },
+    "Leuven Marathon|SEMI": {
+      "nom": "Leuven Half Marathon"
+    },
+    "Leuven Marathon|10KM": {
+      "nom": "Leuven 10K"
+    },
+    "Sofico Gent Marathon|SEMI": {
+      "nom": "Sofico Gent Half Marathon"
     }
   }
 }

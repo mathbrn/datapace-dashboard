@@ -4102,5 +4102,33 @@
   "Fuzhou Marathon": {
     "flag": "🇨🇳",
     "pays": "Chine"
+  },
+  "Generali Geneve Marathon": {
+    "flag": "🇨🇭",
+    "pays": "Suisse"
+  },
+  "Tilburg Ten Miles": {
+    "flag": "🇳🇱",
+    "pays": "Pays-Bas"
+  },
+  "Sofico Gent Marathon": {
+    "flag": "🇧🇪",
+    "pays": "Belgique"
+  },
+  "Leuven Marathon": {
+    "flag": "🇧🇪",
+    "pays": "Belgique"
+  },
+  "SPAR Budapest Marathon": {
+    "flag": "🇭🇺",
+    "pays": "Hongrie"
+  },
+  "NN Marathon The Hague": {
+    "flag": "🇳🇱",
+    "pays": "Pays-Bas"
+  },
+  "Damloop by Night": {
+    "flag": "🇳🇱",
+    "pays": "Pays-Bas"
   }
 }
