@@ -1,6 +1,62 @@
 {
   "updates": [
     {
+      "event": "NN CPC Loop Den Haag",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 5348
+      },
+      "timestamp": "2026-12-18T15:37:12Z"
+    },
+    {
+      "event": "Allianz Jean Bouin",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 2930
+      },
+      "timestamp": "2026-12-18T15:37:11Z"
+    },
+    {
+      "event": "Wizz Air Venice Marathon",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 804
+      },
+      "timestamp": "2026-12-18T15:37:10Z"
+    },
+    {
+      "event": "Swedbank Tallinna maraton",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 2956
+      },
+      "timestamp": "2026-12-18T15:37:09Z"
+    },
+    {
+      "event": "Rimi Riga Marathon",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 6744
+      },
+      "timestamp": "2026-12-18T15:37:06Z"
+    },
+    {
+      "event": "Freiburg Marathon",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 2447
+      },
+      "timestamp": "2026-12-18T15:37:05Z"
+    },
+    {
+      "event": "Frankfurt marathon",
+      "date": "2026-01-01",
+      "data": {
+        "finishers": 13337
+      },
+      "timestamp": "2026-12-18T15:37:03Z"
+    },
+    {
       "event": "Hackney Half Marathon",
       "date": "2026-05-17",
       "data": {
@@ -1640,70 +1696,6 @@
         "finishers": 8297
       },
       "timestamp": "2026-10-19T12:19:47Z"
-    },
-    {
-      "event": "Nike Melbourne Half Marathon",
-      "date": "2026-10-11",
-      "data": {
-        "finishers": 13905,
-        "winner_men": "01:01:20",
-        "winner_women": "01:09:24"
-      },
-      "timestamp": "2026-10-19T12:14:19Z"
-    },
-    {
-      "event": "Nike Melbourne Marathon",
-      "date": "2026-10-11",
-      "data": {
-        "finishers": 17732,
-        "winner_men": "02:09:10",
-        "winner_women": "02:28:25"
-      },
-      "timestamp": "2026-10-19T12:14:19Z"
-    },
-    {
-      "event": "Royal Parks Half Marathon",
-      "date": "2026-01-01",
-      "data": {
-        "avg_time": "02:11:12"
-      },
-      "timestamp": "2026-10-19T10:08:14Z"
-    },
-    {
-      "event": "Cardiff Half Marathon",
-      "date": "2026-10-04",
-      "data": {
-        "avg_time": "02:10:27",
-        "winner_men": "00:59:34",
-        "winner_women": "01:05:39"
-      },
-      "timestamp": "2026-10-19T10:06:10Z"
-    },
-    {
-      "event": "Manchester Half Marathon",
-      "date": "2026-10-04",
-      "data": {
-        "avg_time": "02:03:45",
-        "winner_men": "01:02:50",
-        "winner_women": "01:11:39"
-      },
-      "timestamp": "2026-10-19T10:06:10Z"
-    },
-    {
-      "event": "Cardiff Half Marathon",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 24038
-      },
-      "timestamp": "2026-10-19T10:06:10Z"
-    },
-    {
-      "event": "Manchester Half Marathon",
-      "date": "2026-01-01",
-      "data": {
-        "finishers": 22918
-      },
-      "timestamp": "2026-10-19T10:06:09Z"
     }
   ]
 }
