@@ -1432,6 +1432,19 @@ reference pour ses voisines (c'est ce qui a debloque Gasparilla 2004).
   Course de relais ou d'enfants nommee : `official`.
 - **Tilburg Ten Miles** : exclu de la synthese sponsoring (decision du 18/12).
 
+- **Edinburgh Marathon Festival** : `edinburghmarathon.com/results?rs=..&event=..&page=N`
+  (robots.txt autorise), 10 coureurs par page, rang dans la 1re colonne.
+  2026 : semi 10 380, 10 km 3 752, 5 km 1 545 (dichotomie sur la derniere page).
+- **Pentek-timing** (Frauenlauf Vienne) : robots.txt `Disallow: /` pour tous.
+- **Luzerner Stadtlauf 2026** (TrackMaxx) : 15 222 classes au total, mais
+  6 600 au Familienlauf, 3 613 en courses d'entreprise, ~1 400 en courses
+  scolaires et enfants : ~2 100 adultes classes, hors perimetre.
+- **Courses sans ligne au Dashboard** (une seule ligne AUTRE par evenement),
+  ajoutees au seul total de la synthese : Midwinter 25 km 3 420 et 10 EM
+  3 461, Budapest 14 km 1 187, Anvers 5 Miles 4 466.
+- Marathon de Munich : le semi « Half Marathon Munchen by Brooks » est
+  rattache a l'evenement « Marathon Munchen by Brooks » (`course_names.json`).
+
 ## ARBITRAGES EN ATTENTE (a rappeler a l'utilisateur en debut de session)
 
 6. *(Regle le 18 decembre, sur accord de l'utilisateur)* Champs-Elysees
