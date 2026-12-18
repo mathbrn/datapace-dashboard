@@ -4130,5 +4130,41 @@
   "Damloop by Night": {
     "flag": "🇳🇱",
     "pays": "Pays-Bas"
+  },
+  "Edinburgh Marathon Festival": {
+    "flag": "🇬🇧",
+    "pays": "Royaume-Uni"
+  },
+  "Venloop": {
+    "flag": "🇳🇱",
+    "pays": "Pays-Bas"
+  },
+  "Marathon Munchen by Brooks": {
+    "flag": "🇩🇪",
+    "pays": "Allemagne"
+  },
+  "4 Mijl van Groningen": {
+    "flag": "🇳🇱",
+    "pays": "Pays-Bas"
+  },
+  "Bieg Niepodleglosci": {
+    "flag": "🇵🇱",
+    "pays": "Pologne"
+  },
+  "Eremitagelobet": {
+    "flag": "🇩🇰",
+    "pays": "Danemark"
+  },
+  "adidas Stockholm Half Marathon": {
+    "flag": "🇸🇪",
+    "pays": "Suède"
+  },
+  "Telekom Night Run Bratislava": {
+    "flag": "🇸🇰",
+    "pays": "Slovaquie"
+  },
+  "Wizz Air Warsaw Praski Night Half Marathon": {
+    "flag": "🇵🇱",
+    "pays": "Pologne"
   }
 }

@@ -195,6 +195,24 @@
     },
     "Sofico Gent Marathon|SEMI": {
       "nom": "Sofico Gent Half Marathon"
+    },
+    "Marathon Munchen by Brooks|SEMI": {
+      "nom": "Half Marathon München by Brooks",
+      "anciens_noms": [
+        "Half Marathon Munchen by Brooks"
+      ]
+    },
+    "La Parisienne|AUTRE": {
+      "nom": "La Parisienne 7 km"
+    },
+    "Midwintern Marathon|AUTRE": {
+      "nom": "Acht van Apeldoorn"
+    },
+    "Marathon des Alpes-Maritimes Nice-Cannes by Kiprun|AUTRE": {
+      "nom": "20 km Nice-Cannes"
+    },
+    "20Km de Lausanne|AUTRE": {
+      "nom": "20 km de Lausanne"
     }
   }
 }
