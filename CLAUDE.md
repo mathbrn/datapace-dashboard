@@ -1465,6 +1465,16 @@ aussi (« by Harmonie Mutuelle », meme logo, nom d'epreuve = title).
 HOKA au Semi 2025 : partenaire (cite a 64 %), rang inconnu, non saisi.
 Retranscription des etudes et calibrage : `/home/claude/work/enquetes/`.
 
+Audit des rangs non affiches (18 decembre 2026, marques classees 3e-18e de
+la synthese) : 35 liens verifies sur pages ou annonces datees, 33 Officiels
+(Runna, Brooks, Enthuse sur les Great Run ; Enthuse = partenaire officiel de
+collecte de London Marathon Events ; Powerade et Garmin a Lisbonne ; Hyundai
+« Official Automotive Partner » en Italie...), 1 Partenaire (Decathlon,
+rubrique « Partner » a Francfort), 1 Majeur (adidas « Technical Sponsor » du
+Semi de Lisbonne ; Oysho idem au Marathon). Ajoute : HydraPak (Brighton).
+Corrige : Joma Majeur a Venise, HOKA « Official Technical Sponsor » (et non
+titre) a Hackney. Pages sans hierarchie : London Marathon, Vienne, Big Half.
+
 ## ARBITRAGES EN ATTENTE (a rappeler a l'utilisateur en debut de session)
 
 6. *(Regle le 18 decembre, sur accord de l'utilisateur)* Champs-Elysees
