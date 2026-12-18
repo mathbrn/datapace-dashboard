@@ -5378,6 +5378,56 @@
       "full_name": "Policlínica Gipuzkoa",
       "sector": "Sante",
       "country": "ES"
+    },
+    "Neutrogena": {
+      "full_name": "Neutrogena (Kenvue)",
+      "sector": "Hygiene/Sante",
+      "country": "US"
+    },
+    "Valio": {
+      "full_name": "Valio",
+      "sector": "Alimentation/Lait",
+      "country": "FI"
+    },
+    "OP Uusimaa": {
+      "full_name": "OP Uusimaa (OP Financial Group)",
+      "sector": "Banque/Cooperative",
+      "country": "FI"
+    },
+    "Scandic": {
+      "full_name": "Scandic Hotels",
+      "sector": "Hotellerie",
+      "country": "SE"
+    },
+    "Maxim": {
+      "full_name": "Maxim Sports Nutrition",
+      "sector": "Nutrition sport",
+      "country": "NL"
+    },
+    "NA-KD": {
+      "full_name": "NA-KD",
+      "sector": "Mode",
+      "country": "SE"
+    },
+    "Arrow": {
+      "full_name": "Arrow Electronics",
+      "sector": "Tech/Distribution",
+      "country": "US"
+    },
+    "Menzis": {
+      "full_name": "Menzis",
+      "sector": "Assurance",
+      "country": "NL"
+    },
+    "Ayuntamiento de Madrid": {
+      "full_name": "Ayuntamiento de Madrid",
+      "sector": "Collectivite",
+      "country": "ES"
+    },
+    "Comunidad de Madrid": {
+      "full_name": "Comunidad de Madrid",
+      "sector": "Collectivite",
+      "country": "ES"
     }
   },
   "partnerships": [
@@ -27255,6 +27305,240 @@
         2026
       ],
       "source": "Nom de la distance 2026 (regle du 18/12 : partenaire nommant une distance = major)"
+    },
+    {
+      "event": "Midnattsloppet Stockholm",
+      "brand": "Stadium",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "midnattsloppet.com/en/partners-stockholm : Main partners, Midnattsloppet Stockholm 2026"
+    },
+    {
+      "event": "Midnattsloppet Stockholm",
+      "brand": "Vitamin Well",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "midnattsloppet.com/en/partners-stockholm : Main partners, Midnattsloppet Stockholm 2026"
+    },
+    {
+      "event": "Midnattsloppet Stockholm",
+      "brand": "Björn Borg",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "midnattsloppet.com/en/partners-stockholm : Main partners, Midnattsloppet Stockholm 2026"
+    },
+    {
+      "event": "Osterreichischer Frauenlauf",
+      "brand": "ASICS",
+      "type": "title",
+      "years": [
+        2026
+      ],
+      "source": "Nom 2026 « 38. ASICS Osterreichischer Frauenlauf » (Unisport Austria) ; communique dm du 11/05/2026 (pressetext)"
+    },
+    {
+      "event": "Osterreichischer Frauenlauf",
+      "brand": "dm",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Nom 2026 « 38. ASICS Osterreichischer Frauenlauf » (Unisport Austria) ; communique dm du 11/05/2026 (pressetext)"
+    },
+    {
+      "event": "Carrera de la Mujer Madrid",
+      "brand": "Central Lechera Asturiana",
+      "type": "title",
+      "years": [
+        2026
+      ],
+      "source": "El Espanol, 09/04/2026 : patrocinadores de la Carrera de la Mujer Central Lechera Asturiana 2026"
+    },
+    {
+      "event": "Carrera de la Mujer Madrid",
+      "brand": "Oysho",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "El Espanol, 09/04/2026 : patrocinadores de la Carrera de la Mujer Central Lechera Asturiana 2026"
+    },
+    {
+      "event": "Carrera de la Mujer Madrid",
+      "brand": "Banco Santander",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "El Espanol, 09/04/2026 : patrocinadores de la Carrera de la Mujer Central Lechera Asturiana 2026"
+    },
+    {
+      "event": "Carrera de la Mujer Madrid",
+      "brand": "Volvo",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "El Espanol, 09/04/2026 : patrocinadores de la Carrera de la Mujer Central Lechera Asturiana 2026"
+    },
+    {
+      "event": "Carrera de la Mujer Madrid",
+      "brand": "Neutrogena",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "El Espanol, 09/04/2026 : patrocinadores de la Carrera de la Mujer Central Lechera Asturiana 2026"
+    },
+    {
+      "event": "Carrera de la Mujer Madrid",
+      "brand": "Ayuntamiento de Madrid",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "El Espanol, 09/04/2026 : patrocinadores de la Carrera de la Mujer Central Lechera Asturiana 2026"
+    },
+    {
+      "event": "Carrera de la Mujer Madrid",
+      "brand": "Comunidad de Madrid",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "El Espanol, 09/04/2026 : patrocinadores de la Carrera de la Mujer Central Lechera Asturiana 2026"
+    },
+    {
+      "event": "Helsinki City run",
+      "brand": "Valio",
+      "type": "title",
+      "years": [
+        2026
+      ],
+      "source": "helsinkicityrun.fi : Valio title partner, Saucony main partner 2026-2027, OP Uusimaa Helsinki City Half, Scandic hotel partner et maillot Craft 2026, Maxim au ravitaillement 2026"
+    },
+    {
+      "event": "Helsinki City run",
+      "brand": "Saucony",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "helsinkicityrun.fi : Valio title partner, Saucony main partner 2026-2027, OP Uusimaa Helsinki City Half, Scandic hotel partner et maillot Craft 2026, Maxim au ravitaillement 2026"
+    },
+    {
+      "event": "Helsinki City run",
+      "brand": "OP Uusimaa",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "helsinkicityrun.fi : Valio title partner, Saucony main partner 2026-2027, OP Uusimaa Helsinki City Half, Scandic hotel partner et maillot Craft 2026, Maxim au ravitaillement 2026"
+    },
+    {
+      "event": "Helsinki City run",
+      "brand": "Scandic",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "helsinkicityrun.fi : Valio title partner, Saucony main partner 2026-2027, OP Uusimaa Helsinki City Half, Scandic hotel partner et maillot Craft 2026, Maxim au ravitaillement 2026"
+    },
+    {
+      "event": "Helsinki City run",
+      "brand": "Craft",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "helsinkicityrun.fi : Valio title partner, Saucony main partner 2026-2027, OP Uusimaa Helsinki City Half, Scandic hotel partner et maillot Craft 2026, Maxim au ravitaillement 2026"
+    },
+    {
+      "event": "Helsinki City run",
+      "brand": "Maxim",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "helsinkicityrun.fi : Valio title partner, Saucony main partner 2026-2027, OP Uusimaa Helsinki City Half, Scandic hotel partner et maillot Craft 2026, Maxim au ravitaillement 2026"
+    },
+    {
+      "event": "La Parisienne",
+      "brand": "NA-KD",
+      "type": "title",
+      "years": [
+        2026
+      ],
+      "source": "Nom de l'epreuve 2026 « La Parisienne by nakd » (29e edition)"
+    },
+    {
+      "event": "Venloop",
+      "brand": "Arrow",
+      "type": "title",
+      "years": [
+        2026
+      ],
+      "source": "Nom de l'epreuve 2026 « Arrow Venloop » (KWF, 29/03/2026)"
+    },
+    {
+      "event": "4 Mijl van Groningen",
+      "brand": "Menzis",
+      "type": "title",
+      "years": [
+        2026
+      ],
+      "source": "Nom de l'epreuve 2026 « Menzis 4 Mijl van Groningen » (11/10/2026)"
+    },
+    {
+      "event": "Marathon Munchen by Brooks",
+      "brand": "Brooks",
+      "type": "title",
+      "years": [
+        2026
+      ],
+      "source": "Nom de l'epreuve 2026 (calendrier World Athletics)"
+    },
+    {
+      "event": "Marathon des Alpes-Maritimes Nice-Cannes by Kiprun",
+      "brand": "Kiprun",
+      "type": "title",
+      "years": [
+        2026
+      ],
+      "source": "Nom de l'epreuve 2026"
+    },
+    {
+      "event": "adidas Stockholm Half Marathon",
+      "brand": "Adidas",
+      "type": "title",
+      "years": [
+        2026
+      ],
+      "source": "Nom de l'epreuve 2026 (calendrier World Athletics)"
+    },
+    {
+      "event": "Telekom Night Run Bratislava",
+      "brand": "Telekom",
+      "type": "title",
+      "years": [
+        2026
+      ],
+      "source": "Nom de l'epreuve 2026 (calendrier World Athletics)"
+    },
+    {
+      "event": "Wizz Air Warsaw Praski Night Half Marathon",
+      "brand": "Wizz Air",
+      "type": "title",
+      "years": [
+        2026
+      ],
+      "source": "Nom de l'epreuve 2026 (calendrier World Athletics)"
     }
   ]
 }
