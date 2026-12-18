@@ -5088,6 +5088,56 @@
       "full_name": "SJ",
       "sector": "Mobilite & Transport",
       "country": "SE"
+    },
+    "Hari&Co": {
+      "full_name": "Hari&Co",
+      "sector": "Alimentation",
+      "country": "FR"
+    },
+    "Konbini": {
+      "full_name": "Konbini",
+      "sector": "Medias/Presse",
+      "country": "FR"
+    },
+    "RTL2": {
+      "full_name": "RTL2",
+      "sector": "Medias/Radio",
+      "country": "FR"
+    },
+    "Le Parisien": {
+      "full_name": "Le Parisien",
+      "sector": "Medias/Presse",
+      "country": "FR"
+    },
+    "Cosmopolitan": {
+      "full_name": "Cosmopolitan",
+      "sector": "Medias/Presse",
+      "country": "FR"
+    },
+    "Neoness": {
+      "full_name": "Neoness",
+      "sector": "Fitness",
+      "country": "FR"
+    },
+    "Keepcool": {
+      "full_name": "Keepcool",
+      "sector": "Fitness",
+      "country": "FR"
+    },
+    "We Are Etendart": {
+      "full_name": "We Are Etendart",
+      "sector": "ONG/Sport",
+      "country": "FR"
+    },
+    "HBF SA": {
+      "full_name": "HBF SA",
+      "sector": "Services",
+      "country": "CH"
+    },
+    "Helvétique Textile": {
+      "full_name": "Helvétique Textile",
+      "sector": "Textile",
+      "country": "CH"
     }
   },
   "partnerships": [
@@ -6425,8 +6475,7 @@
       "type": "official",
       "years": [
         2024,
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -6440,8 +6489,7 @@
         2022,
         2023,
         2024,
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -8324,8 +8372,7 @@
         2022,
         2023,
         2024,
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -8769,8 +8816,7 @@
       "years": [
         2023,
         2024,
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -10036,8 +10082,7 @@
       "brand": "Compex",
       "type": "partner",
       "years": [
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -11056,14 +11101,6 @@
     },
     {
       "event": "HOKA Semi de Paris",
-      "brand": "Barilla",
-      "type": "partner",
-      "years": [
-        2026
-      ]
-    },
-    {
-      "event": "HOKA Semi de Paris",
       "brand": "Joyfuel",
       "type": "partner",
       "years": [
@@ -11943,8 +11980,7 @@
       "type": "partner",
       "years": [
         2024,
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -11953,8 +11989,7 @@
       "type": "partner",
       "years": [
         2024,
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -15743,8 +15778,7 @@
       "type": "official",
       "years": [
         2024,
-        2025,
-        2026
+        2025
       ]
     },
     {
@@ -17259,14 +17293,6 @@
         2029,
         2030,
         2031
-      ]
-    },
-    {
-      "event": "HOKA Semi de Paris",
-      "brand": "Ker Cadélac",
-      "type": "official",
-      "years": [
-        2026
       ]
     },
     {
@@ -21539,24 +21565,6 @@
       "source": "https://irishlifedublinmarathon.ie/"
     },
     {
-      "event": "Lausanne Marathon",
-      "brand": "Groupe Mutuel",
-      "type": "presenting",
-      "years": [
-        2026
-      ],
-      "source": "https://lausanne-marathon.com/fr/partenaires/"
-    },
-    {
-      "event": "Lausanne Marathon",
-      "brand": "Retraites Populaires",
-      "type": "partner",
-      "years": [
-        2026
-      ],
-      "source": "https://lausanne-marathon.com/fr/partenaires/"
-    },
-    {
       "event": "Ljubljana Marathon",
       "brand": "Vita",
       "type": "major",
@@ -25808,6 +25816,204 @@
         2027
       ],
       "source": "https://www.goteborgsvarvet.se/en"
+    },
+    {
+      "event": "ASICS Marathon de Paris",
+      "brand": "Intersport",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "HOKA Semi de Paris",
+      "brand": "AG2R",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "HOKA Semi de Paris",
+      "brand": "Hari&Co",
+      "type": "partner",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "HOKA Semi de Paris",
+      "brand": "Konbini",
+      "type": "media",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "HOKA Semi de Paris",
+      "brand": "RTL2",
+      "type": "media",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "HOKA Semi de Paris",
+      "brand": "Le Parisien",
+      "type": "media",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "HOKA Semi de Paris",
+      "brand": "Cosmopolitan",
+      "type": "media",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "HOKA Semi de Paris",
+      "brand": "Neoness",
+      "type": "media",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "HOKA Semi de Paris",
+      "brand": "Keepcool",
+      "type": "media",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "HOKA Semi de Paris",
+      "brand": "We Are Etendart",
+      "type": "charity",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "10km Fulfil des Champs Elysées",
+      "brand": "Orange",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "10km Fulfil des Champs Elysées",
+      "brand": "Banane Guadeloupe",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "10km Fulfil des Champs Elysées",
+      "brand": "RunMotion Coach",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "10km Fulfil des Champs Elysées",
+      "brand": "Haribo",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Lausanne Marathon",
+      "brand": "Groupe Mutuel",
+      "type": "major",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Lausanne Marathon",
+      "brand": "Retraites Populaires",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Lausanne Marathon",
+      "brand": "Migros",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Lausanne Marathon",
+      "brand": "HBF SA",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Lausanne Marathon",
+      "brand": "Helvétique Textile",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Run in Lyon",
+      "brand": "Harmonie Mutuelle",
+      "type": "presenting",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Run in Lyon",
+      "brand": "HiPro",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
+    },
+    {
+      "event": "Run in Lyon",
+      "brand": "Panzani",
+      "type": "official",
+      "years": [
+        2026
+      ],
+      "source": "Vérifié par Mathis (A.S.O.), 18/12/2026"
     }
   ]
 }
