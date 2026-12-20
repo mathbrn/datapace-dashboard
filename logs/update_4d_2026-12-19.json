@@ -1,0 +1,1441 @@
+{
+  "date": "2026-12-19",
+  "wa_races": [
+    {
+      "name": "Emek Hefer Invite 2",
+      "venue": "Hadasa, Neurim (ISR)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Meeting des Alpes 38-73-74",
+      "venue": "Halle Stéphane Diagana, Lyon (FRA)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Meeting de Noël de l'AC Miramas",
+      "venue": "Stadium Miramas Métropole, Miramas (FRA)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Cross Internacional Venta de Baños",
+      "venue": "Venta de Baños (ESP)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Torneio de Natal",
+      "venue": "Centro Desportivo da Madeira, Ribeira Brava (POR)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Try Out Games",
+      "venue": "Omnisport, Apeldoorn (NED)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "T. Lebedeva Prizes",
+      "venue": "VGAFK Arena, Volgograd (RUS)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Vieglatlētikas festivāls",
+      "venue": "Arēna Ogre, Ogre (LAT)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Campeonato Distrital de Inverno",
+      "venue": "Estádio Municipal Eduardo De Sousa Lima, Portalegre (POR)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Ded Moroz Run",
+      "venue": "Arena, Tula (RUS)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Chinese Athletics Association 10Km Elite Series Finals Meishan",
+      "venue": "Meishan (CHN)",
+      "area": "Asia",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "X Memorijal Mihajlo MIKA Švraka",
+      "venue": "Atletska dvorana, Beograd (SRB)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Windsor Holiday Open",
+      "venue": "Dennis Fairall Fieldhouse, Windsor (CAN)",
+      "area": "North and Central America",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Triatlo Jovem",
+      "venue": "Estádio Municipal de Câmara de Lobos, Câmara de Lobos (POR)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Hammer-ry Christmas",
+      "venue": "Centro di Atletica, Busto Arsizio (ITA)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "PAL Premier Athletics League - Christmas Edition",
+      "venue": "Velesajam Hall, Zagreb (CRO)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Riemse Eindejaarsmeeting",
+      "venue": "Topsporthal Vlaanderen, Gent (BEL)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Tartu Pole Vault Competition",
+      "venue": "Ülikooli Spordihoone, Tartu (EST)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Guangzhou Marathon",
+      "venue": "Guangzhou (CHN)",
+      "area": "Asia",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Bangsaen21",
+      "venue": "Chon Buri (THA)",
+      "area": "Asia",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "12. Münchner Weihnachtskugelstoßen",
+      "venue": "Werner-von-Linde-Halle, München (GER)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Pisa Marathon",
+      "venue": "Pisa (ITA)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Pisa Half Marathon",
+      "venue": "Pisa (ITA)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "5º Desafio dos Veteranos",
+      "venue": "Rio Verde (BRA)",
+      "area": "South America",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Trofeo Ambrogi 4^ Edizione",
+      "venue": "Stadio Paolo Rosi, Roma (ITA)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "The 45th SANYO Ladies Road Race",
+      "venue": "Prefectural Stadium, Okayama (JPN)",
+      "area": "Asia",
+      "dateRange": "20 DEC 2026",
+      "hasResults": true
+    },
+    {
+      "name": "Tata Steel World 25K Kolkata",
+      "venue": "Kolkata (IND)",
+      "area": "Asia",
+      "dateRange": "20 DEC 2026",
+      "hasResults": true
+    },
+    {
+      "name": "Taipei Marathon",
+      "venue": "Taipei City (TPE)",
+      "area": "Asia",
+      "dateRange": "20 DEC 2026",
+      "hasResults": true
+    },
+    {
+      "name": "Taipei Half Marathon",
+      "venue": "Taipei City (TPE)",
+      "area": "Asia",
+      "dateRange": "20 DEC 2026",
+      "hasResults": true
+    },
+    {
+      "name": "Zeo Sport Challenger - Carr 10K",
+      "venue": "Costanera Chiguayante, Concepción (CHI)",
+      "area": "South America",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "El Potro 5K",
+      "venue": "Santa Isabel (PUR)",
+      "area": "North and Central America",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Garmin Run Marathon Series – Hong Kong",
+      "venue": "Sha Tin, Hong Kong (HKG)",
+      "area": "Asia",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "World Race Walking Tour",
+      "venue": "St Anne's Park, Dublin (IRL)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Shenzhen Nanshan Half Marathon",
+      "venue": "Shenzhen (CHN)",
+      "area": "Asia",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Indoor pole vault circuit",
+      "venue": "Palestra Indoor, Canegrate (ITA)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "V.P. Kuts Memorial",
+      "venue": "Znamenskikh Arena, Moskva (RUS)",
+      "area": "Europe",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Nanning Marathon",
+      "venue": "Nanning (CHN)",
+      "area": "Asia",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "3rd Lok Sahaita 10K Women's Run",
+      "venue": "Sukkur (PAK)",
+      "area": "Asia",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "3rd Lok Sahaita Marathon",
+      "venue": "Sukkur (PAK)",
+      "area": "Asia",
+      "dateRange": "20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Capital City Athletics Classic",
+      "venue": "MKO Abiola National Stadium, Abuja (NGR)",
+      "area": "Africa",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "SEAA Indoor Days 1/2",
+      "venue": "Lee Valley Athletics Centre, London (GBR)",
+      "area": "Europe",
+      "dateRange": "19–20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Campeonato Sergipano Loterias Caixa de Atletismo Sub 23",
+      "venue": "Vila Olímpica da Universidade Tiradentes, Aracaju (BRA)",
+      "area": "South America",
+      "dateRange": "19–20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "NTA/NW Interclub Round 6C",
+      "venue": "Northern Athletic Centre, St Leonards, Launceston (AUS)",
+      "area": "Oceania",
+      "dateRange": "19 DEC 2026",
+      "hasResults": true
+    },
+    {
+      "name": "Beantown Winter Classic",
+      "venue": "The Track at New Balance, Boston, MA (USA)",
+      "area": "North and Central America",
+      "dateRange": "19–20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Božični miting",
+      "venue": "Atletska dvorana, Brežice (SLO)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "WRC meeting VITA",
+      "venue": "Topsporthal Vlaanderen, Gent (BEL)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Campbelltown High Velocity",
+      "venue": "Campbelltown Athletics Centre, Sydney (AUS)",
+      "area": "Oceania",
+      "dateRange": "19 DEC 2026",
+      "hasResults": true
+    },
+    {
+      "name": "Brussels Corrida",
+      "venue": "Centre Sportif de Woluwé St Pierre - Sport City, Woluwé (BEL)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Night of 5's",
+      "venue": "AUT Millennium, Auckland (NZL)",
+      "area": "Oceania",
+      "dateRange": "19 DEC 2026",
+      "hasResults": true
+    },
+    {
+      "name": "Neville Glean Classic",
+      "venue": "Kirani James Athletic Stadium, St. George's (GRN)",
+      "area": "North and Central America",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Encuentro Atletissimo Christmas",
+      "venue": "Centro Deportivo Olímpico Mexicano, Ciudad de México (MEX)",
+      "area": "North and Central America",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Indoor Track Run Świąteczna Paczka",
+      "venue": "Hala RKS, Łódź (POL)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Championnats régionaux Epreuves Comb en salle",
+      "venue": "Stadium Pierre-Quinon, Nantes (FRA)",
+      "area": "Europe",
+      "dateRange": "19–20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "NSW Milers Series",
+      "venue": "The Crest Athletics Centre, Bankstown, Sydney (AUS)",
+      "area": "Oceania",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Joe Gerada Memorial T&F Meeting",
+      "venue": "Marsa Athletics Track, Marsa (MLT)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "28º Triátlo Técnico Jovem e Pentátlo",
+      "venue": "Estádio Municipal Fontelo, Viseu (POR)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Rare Air Meet #2",
+      "venue": "Landy Field, Geelong (AUS)",
+      "area": "Oceania",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Bulatovykh Memorial",
+      "venue": "BU OO SSHOR Arena, Omsk (RUS)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Sakhalin Region Gouvernor Cup",
+      "venue": "Arena City, Yuzhno-Sakhalinsk (RUS)",
+      "area": "Europe",
+      "dateRange": "19–20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Ogólnopolski halowy mityng POZLA",
+      "venue": "Hala Uniwersytetu, Rzeszów (POL)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Decembarski miting AK KARANOVAC",
+      "venue": "Atletska dvorana, Beograd (SRB)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Capital Athletics Combined Event Championships",
+      "venue": "Woden Park, Canberra (AUS)",
+      "area": "Oceania",
+      "dateRange": "19–20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Copa Jalisco Etapa de Invierno",
+      "venue": "Polideportivo de la Unidad Revolución, Guadalajara (MEX)",
+      "area": "North and Central America",
+      "dateRange": "19–20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Provas de Preparação de Pista Jovem II",
+      "venue": "Complexo Desportivo de Lousada, Lousada (POR)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Festival Pista e Campo - ADPA",
+      "venue": "Pista de Atletismo da UFMA, São Luís (BRA)",
+      "area": "South America",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Bananowy mityng",
+      "venue": "Hala Lekkoatletyczna, Walbrzych (POL)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Bolton Athletics Indoor Allcomers #1",
+      "venue": "Indoor Training Facilty, Bolton (CAN)",
+      "area": "North and Central America",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Journée Open de Marche et relais 4x1 tour CJES LHDFA",
+      "venue": "Arena Stade Couvert, Liévin (FRA)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Vánoční vrhačský meeting Olomouc",
+      "venue": "Atletický tunel TJ Lokomotiva, Olomouc (CZE)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Journées Open d'Epreuves Combinées CJES LHDFA",
+      "venue": "Arena Stade Couvert, Liévin (FRA)",
+      "area": "Europe",
+      "dateRange": "19–20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Førjulsspretten",
+      "venue": "Bærum Idrettspark, Rud, Bærum (NOR)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Hong Kong Athletics Challenge",
+      "venue": "Tsueng Kwan O Sports Ground, Hong Kong (HKG)",
+      "area": "Asia",
+      "dateRange": "19–20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Taça da AASM de Inverno",
+      "venue": "Complexo Desportivo das Laranjeiras, Ponta Delgada (POR)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "BHSE Rúdugró és Sprint Verseny",
+      "venue": "Iharos Sándor Atlétikai Pálya futófolyosó, Budapest (HUN)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Compétition régionale C/J/E/S BFC",
+      "venue": "Hall Campus Universitaire, Dijon (FRA)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Open régional courses anneau P-L",
+      "venue": "Stadium Pierre-Quinon, Nantes (FRA)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Meeting Limoges Athlé",
+      "venue": "Salle Marie-José Perec, Limoges (FRA)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Meeting des Puys",
+      "venue": "Salle Jean Pellez, Aubière (FRA)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Triatlo Técnico - Fase Regional",
+      "venue": "Seixal (POR)",
+      "area": "Europe",
+      "dateRange": "19–20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Viens battre ton record",
+      "venue": "Paris (FRA)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "4th Imperial Christmas Invitational",
+      "venue": "Pista Atletica Wilson Torres Ruiz, Añasco (PUR)",
+      "area": "North and Central America",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Campeonato Distrital Estrada",
+      "venue": "Camarneira, Cantanhede (POR)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Christmas Cup",
+      "venue": "Jāņa Daliņa Manēža, Valmiera (LAT)",
+      "area": "Europe",
+      "dateRange": "19–20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Corrida de Hannut | Grand Prix Léon Jacob - Trakks LBFA Road Tour",
+      "venue": "Hannut (BEL)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Hong Kong U16 Championships",
+      "venue": "Tsueng Kwan O Sports Ground, Hong Kong (HKG)",
+      "area": "Asia",
+      "dateRange": "19–20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Hong Kong U20 Championships",
+      "venue": "Tsueng Kwan O Sports Ground, Hong Kong (HKG)",
+      "area": "Asia",
+      "dateRange": "19–20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Salon Olimpik Deneme",
+      "venue": "Osmangazi Atletizm Salonu, Bursa (TUR)",
+      "area": "Europe",
+      "dateRange": "19–20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Try Out Games Meerkamp U18 / U20 / SEN",
+      "venue": "Omnisport, Apeldoorn (NED)",
+      "area": "Europe",
+      "dateRange": "19–20 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "French U20 5km Road Running Championships",
+      "venue": "Paris (FRA)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "French U18 5km Road Running Championships",
+      "venue": "Paris (FRA)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "French U23 5km Road Running Championships",
+      "venue": "Paris (FRA)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "French 5km Road Running Championships",
+      "venue": "Paris (FRA)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Critérium LBFA de pentathlon - U16 à Senior, Courses TC - sélection - et marche BPM et TC - Open",
+      "venue": "Complexe Sportif de Blocry, Louvain-La-Neuve (BEL)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": true
+    },
+    {
+      "name": "Puerto Rican Cross Country Championships",
+      "venue": "UPR Rio Piedras, San Juan (PUR)",
+      "area": "North and Central America",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Xmas-Cup",
+      "venue": "Helmut-Körnig-Halle, Dortmund (GER)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "V Trofeu Nadal",
+      "venue": "Pistes d'atletisme Gaetà Huguet, Castellón (ESP)",
+      "area": "Europe",
+      "dateRange": "19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Na Prizy Olimpiytsev CSKA",
+      "venue": "LFK CSKA, Moskva (RUS)",
+      "area": "Europe",
+      "dateRange": "18–19 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Algiers International Half Marathon",
+      "venue": "Algiers Center Road, Algiers (ALG)",
+      "area": "Africa",
+      "dateRange": "18 DEC 2026",
+      "hasResults": true
+    },
+    {
+      "name": "Meeting Sprint ACL44",
+      "venue": "Stadium Pierre-Quinon, Nantes (FRA)",
+      "area": "Europe",
+      "dateRange": "18 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Copyworld Toshiba Meet #6",
+      "venue": "SA Athletic Stadium, Adelaide (AUS)",
+      "area": "Oceania",
+      "dateRange": "18 DEC 2026",
+      "hasResults": true
+    },
+    {
+      "name": "Crepuscule Hivernale",
+      "venue": "PEPS de l'Université Laval, Quebec City (CAN)",
+      "area": "North and Central America",
+      "dateRange": "18 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Strive Program B",
+      "venue": "WA Athletics Stadium, Perth (AUS)",
+      "area": "Oceania",
+      "dateRange": "18 DEC 2026",
+      "hasResults": true
+    },
+    {
+      "name": "Asean University Games Athletics",
+      "venue": "Stadium UPM, Selangor (MAS)",
+      "area": "Asia",
+      "dateRange": "15–18 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Batang Pinoy Athletics Championships",
+      "venue": "Panaad Parks and Stadium, Bacolod City (PHI)",
+      "area": "Asia",
+      "dateRange": "14–18 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Hong Kong U18 Athletics Championships",
+      "venue": "Tsueng Kwan O Sports Ground, Hong Kong (HKG)",
+      "area": "Asia",
+      "dateRange": "12–20 DEC 2026",
+      "hasResults": true
+    }
+  ],
+  "matched": [
+    {
+      "wa_name": "Guangzhou Marathon",
+      "our_name": "Guangzhou Marathon",
+      "score": 100
+    },
+    {
+      "wa_name": "Bangsaen21",
+      "our_name": "Bangsaen21",
+      "score": 100
+    },
+    {
+      "wa_name": "Pisa Marathon",
+      "our_name": "Maratona di Pisa",
+      "score": 100
+    },
+    {
+      "wa_name": "Tata Steel World 25K Kolkata",
+      "our_name": "World 25K Kolkata",
+      "score": 100
+    },
+    {
+      "wa_name": "Taipei Marathon",
+      "our_name": "Taipei Marathon",
+      "score": 100
+    },
+    {
+      "wa_name": "Nanning Marathon",
+      "our_name": "Nanning Marathon",
+      "score": 100
+    },
+    {
+      "wa_name": "Brussels Corrida",
+      "our_name": "20KM de Bruxelles",
+      "score": 100
+    },
+    {
+      "wa_name": "10K Montmartre",
+      "our_name": "10K Montmartre",
+      "score": 0
+    },
+    {
+      "wa_name": "Standard Chartered Hong Kong Marathon",
+      "our_name": "Standard Chartered Hong Kong Marathon",
+      "score": 0
+    },
+    {
+      "wa_name": "HOKA Semi de Paris",
+      "our_name": "HOKA Semi de Paris",
+      "score": 0
+    },
+    {
+      "wa_name": "EDP Lisboa Meia Maratona",
+      "our_name": "EDP Lisboa Meia Maratona",
+      "score": 0
+    },
+    {
+      "wa_name": "Cooper River Bridge Run",
+      "our_name": "Cooper River Bridge Run",
+      "score": 0
+    },
+    {
+      "wa_name": "NN CPC Loop Den Haag",
+      "our_name": "NN CPC Loop Den Haag",
+      "score": 0
+    },
+    {
+      "wa_name": "EDP Lisboa Meia Maratona",
+      "our_name": "EDP Lisboa Meia Maratona",
+      "score": 0
+    },
+    {
+      "wa_name": "Boston Marathon",
+      "our_name": "Boston Marathon",
+      "score": 0
+    },
+    {
+      "wa_name": "Adidas Manchester Marathon",
+      "our_name": "Adidas Manchester Marathon",
+      "score": 0
+    },
+    {
+      "wa_name": "London Landmarks Half Marathon",
+      "our_name": "London Landmarks Half Marathon",
+      "score": 0
+    },
+    {
+      "wa_name": "Statesman Capitol 10K",
+      "our_name": "Statesman Capitol 10K",
+      "score": 0
+    },
+    {
+      "wa_name": "NN Marathon Rotterdam",
+      "our_name": "NN Marathon Rotterdam",
+      "score": 0
+    },
+    {
+      "wa_name": "BOLDERBoulder 10K",
+      "our_name": "BOLDERBoulder 10K",
+      "score": 0
+    },
+    {
+      "wa_name": "Hoka Runaway Sydney Half Marathon",
+      "our_name": "Hoka Runaway Sydney Half Marathon",
+      "score": 0
+    },
+    {
+      "wa_name": "AJ Bell Great Manchester Run",
+      "our_name": "AJ Bell Great Manchester Run",
+      "score": 0
+    },
+    {
+      "wa_name": "AJ Bell Great Manchester Run",
+      "our_name": "AJ Bell Great Manchester Run",
+      "score": 0
+    },
+    {
+      "wa_name": "AJ Bell Great Bristol Run",
+      "our_name": "AJ Bell Great Bristol Run",
+      "score": 0
+    },
+    {
+      "wa_name": "Atlanta Journal-Constitution Peachtree Road Race",
+      "our_name": "Atlanta Journal-Constitution Peachtree Road Race",
+      "score": 0
+    },
+    {
+      "wa_name": "TCS Sydney Marathon presented by ASICS",
+      "our_name": "TCS Sydney Marathon presented by ASICS",
+      "score": 0
+    },
+    {
+      "wa_name": "AJ Bell Great North Run",
+      "our_name": "AJ Bell Great North Run",
+      "score": 0
+    },
+    {
+      "wa_name": "Transurban Bridge to Brisbane",
+      "our_name": "Transurban Bridge to Brisbane",
+      "score": 0
+    },
+    {
+      "wa_name": "Marine Corps Marathon",
+      "our_name": "Marine Corps Marathon",
+      "score": 0
+    },
+    {
+      "wa_name": "TCS Amsterdam Marathon",
+      "our_name": "TCS Amsterdam Marathon",
+      "score": 0
+    },
+    {
+      "wa_name": "TCS Amsterdam Marathon",
+      "our_name": "TCS Amsterdam Marathon",
+      "score": 0
+    },
+    {
+      "wa_name": "EDP Maratona de Lisboa",
+      "our_name": "EDP Maratona de Lisboa",
+      "score": 0
+    },
+    {
+      "wa_name": "EDP Maratona de Lisboa",
+      "our_name": "EDP Maratona de Lisboa",
+      "score": 0
+    },
+    {
+      "wa_name": "NN CPC Loop Den Haag",
+      "our_name": "NN CPC Loop Den Haag",
+      "score": 0
+    },
+    {
+      "wa_name": "Broad Street Run",
+      "our_name": "Broad Street Run",
+      "score": 0
+    },
+    {
+      "wa_name": "Flying Pig Marathon",
+      "our_name": "Flying Pig Marathon",
+      "score": 0
+    },
+    {
+      "wa_name": "Lilac Bloomsday Run",
+      "our_name": "Lilac Bloomsday Run",
+      "score": 0
+    },
+    {
+      "wa_name": "Dick's Pittsburgh Marathon",
+      "our_name": "Dick's Pittsburgh Marathon",
+      "score": 0
+    },
+    {
+      "wa_name": "Bay to Breakers",
+      "our_name": "Bay to Breakers",
+      "score": 0
+    },
+    {
+      "wa_name": "Gasparilla Distance Classic",
+      "our_name": "Gasparilla Distance Classic",
+      "score": 0
+    },
+    {
+      "wa_name": "Mainova Frankfurt Marathon",
+      "our_name": "Mainova Frankfurt Marathon",
+      "score": 0
+    },
+    {
+      "wa_name": "Dam tot Damloop",
+      "our_name": "Dam tot Damloop",
+      "score": 0
+    },
+    {
+      "wa_name": "City2Surf",
+      "our_name": "City2Surf",
+      "score": 0
+    },
+    {
+      "wa_name": "AJ Bell Great Birmingham Run",
+      "our_name": "AJ Bell Great Birmingham Run",
+      "score": 0
+    },
+    {
+      "wa_name": "AJ Bell Great Birmingham Run",
+      "our_name": "AJ Bell Great Birmingham Run",
+      "score": 0
+    },
+    {
+      "wa_name": "AJ Bell Great Bristol Run",
+      "our_name": "AJ Bell Great Bristol Run",
+      "score": 0
+    },
+    {
+      "wa_name": "AJ Bell Great South Run",
+      "our_name": "AJ Bell Great South Run",
+      "score": 0
+    },
+    {
+      "wa_name": "NN CPC Loop Den Haag",
+      "our_name": "NN CPC Loop Den Haag",
+      "score": 0
+    },
+    {
+      "wa_name": "Paris-Versailles - La grande classique",
+      "our_name": "Paris-Versailles - La grande classique",
+      "score": 0
+    },
+    {
+      "wa_name": "10km Hoka Paris centre",
+      "our_name": "10km Hoka Paris centre",
+      "score": 0
+    },
+    {
+      "wa_name": "La Parisienne",
+      "our_name": "La Parisienne",
+      "score": 0
+    },
+    {
+      "wa_name": "La Parisienne",
+      "our_name": "La Parisienne",
+      "score": 0
+    },
+    {
+      "wa_name": "La Grande Course RATP du Grand Paris",
+      "our_name": "La Grande Course RATP du Grand Paris",
+      "score": 0
+    },
+    {
+      "wa_name": "La Grande Course RATP du Grand Paris",
+      "our_name": "La Grande Course RATP du Grand Paris",
+      "score": 0
+    },
+    {
+      "wa_name": "La Grande Course RATP du Grand Paris",
+      "our_name": "La Grande Course RATP du Grand Paris",
+      "score": 0
+    },
+    {
+      "wa_name": "La Grande Course RATP du Grand Paris",
+      "our_name": "La Grande Course RATP du Grand Paris",
+      "score": 0
+    },
+    {
+      "wa_name": "10km Onatéra Paris 17",
+      "our_name": "10km Onatéra Paris 17",
+      "score": 0
+    },
+    {
+      "wa_name": "MAIF Ekiden de Paris",
+      "our_name": "MAIF Ekiden de Paris",
+      "score": 0
+    },
+    {
+      "wa_name": "NN Marathon Rotterdam",
+      "our_name": "NN Marathon Rotterdam",
+      "score": 0
+    },
+    {
+      "wa_name": "NN Marathon Rotterdam",
+      "our_name": "NN Marathon Rotterdam",
+      "score": 0
+    },
+    {
+      "wa_name": "TCS Amsterdam Marathon",
+      "our_name": "TCS Amsterdam Marathon",
+      "score": 0
+    }
+  ],
+  "updates": [
+    {
+      "event": "EDP Lisboa Meia Maratona",
+      "year": 2026,
+      "platform": "sporthive",
+      "finishers": 16189,
+      "avg_time": "02:03:08",
+      "winner_men": null,
+      "winner_women": null,
+      "ecrit": null
+    },
+    {
+      "event": "Cooper River Bridge Run",
+      "year": 2026,
+      "platform": "athlinks",
+      "finishers": 33686,
+      "avg_time": null,
+      "winner_men": null,
+      "winner_women": null,
+      "ecrit": null
+    },
+    {
+      "event": "EDP Lisboa Meia Maratona",
+      "year": 2026,
+      "platform": "sporthive",
+      "finishers": 7968,
+      "avg_time": "01:08:55",
+      "winner_men": null,
+      "winner_women": null,
+      "ecrit": null
+    },
+    {
+      "event": "BOLDERBoulder 10K",
+      "year": 2026,
+      "platform": "athlinks",
+      "finishers": 47508,
+      "avg_time": null,
+      "winner_men": null,
+      "winner_women": null,
+      "ecrit": null
+    },
+    {
+      "event": "Atlanta Journal-Constitution Peachtree Road Race",
+      "year": 2026,
+      "platform": "athlinks",
+      "finishers": 45299,
+      "avg_time": null,
+      "winner_men": null,
+      "winner_women": null,
+      "ecrit": null
+    },
+    {
+      "event": "TCS Amsterdam Marathon",
+      "year": 2026,
+      "platform": "sporthive",
+      "finishers": 23673,
+      "avg_time": "03:54:46",
+      "winner_men": null,
+      "winner_women": null,
+      "ecrit": null
+    },
+    {
+      "event": "TCS Amsterdam Marathon",
+      "year": 2026,
+      "platform": "sporthive",
+      "finishers": 12780,
+      "avg_time": "02:06:27",
+      "winner_men": null,
+      "winner_women": null,
+      "ecrit": null
+    },
+    {
+      "event": "EDP Maratona de Lisboa",
+      "year": 2026,
+      "platform": "sporthive",
+      "finishers": 8298,
+      "avg_time": "04:20:29",
+      "winner_men": null,
+      "winner_women": null,
+      "ecrit": null
+    },
+    {
+      "event": "EDP Maratona de Lisboa",
+      "year": 2026,
+      "platform": "sporthive",
+      "finishers": 8219,
+      "avg_time": "02:02:47",
+      "winner_men": null,
+      "winner_women": null,
+      "ecrit": null
+    },
+    {
+      "event": "Broad Street Run",
+      "year": 2026,
+      "platform": "athlinks",
+      "finishers": 34003,
+      "avg_time": null,
+      "winner_men": null,
+      "winner_women": null,
+      "ecrit": null
+    },
+    {
+      "event": "Flying Pig Marathon",
+      "year": 2026,
+      "platform": "athlinks",
+      "finishers": 5279,
+      "avg_time": null,
+      "winner_men": null,
+      "winner_women": null,
+      "ecrit": null
+    },
+    {
+      "event": "Dick's Pittsburgh Marathon",
+      "year": 2026,
+      "platform": "athlinks",
+      "finishers": 5026,
+      "avg_time": null,
+      "winner_men": null,
+      "winner_women": null,
+      "ecrit": null
+    },
+    {
+      "event": "Bay to Breakers",
+      "year": 2026,
+      "platform": "athlinks",
+      "finishers": 19814,
+      "avg_time": null,
+      "winner_men": null,
+      "winner_women": null,
+      "ecrit": null
+    },
+    {
+      "event": "Gasparilla Distance Classic",
+      "year": 2026,
+      "platform": "athlinks",
+      "finishers": 4242,
+      "avg_time": null,
+      "winner_men": null,
+      "winner_women": null,
+      "ecrit": null
+    }
+  ],
+  "skipped": [
+    {
+      "event": "Guangzhou Marathon",
+      "reason": "no_platform_mapped",
+      "platform": null
+    },
+    {
+      "event": "Bangsaen21",
+      "reason": "no_platform_mapped",
+      "platform": null
+    },
+    {
+      "event": "Maratona di Pisa",
+      "reason": "no_platform_mapped",
+      "platform": null
+    },
+    {
+      "event": "World 25K Kolkata",
+      "reason": "no_platform_mapped",
+      "platform": null
+    },
+    {
+      "event": "Taipei Marathon",
+      "reason": "no_platform_mapped",
+      "platform": null
+    },
+    {
+      "event": "Nanning Marathon",
+      "reason": "no_platform_mapped",
+      "platform": null
+    },
+    {
+      "event": "20KM de Bruxelles",
+      "reason": "no_platform_mapped",
+      "platform": null
+    },
+    {
+      "event": "10K Montmartre",
+      "reason": "fetch_returned_nothing",
+      "platform": "timeto"
+    },
+    {
+      "event": "Standard Chartered Hong Kong Marathon",
+      "reason": "fetch_returned_nothing",
+      "platform": "tracx"
+    },
+    {
+      "event": "HOKA Semi de Paris",
+      "reason": "fetch_returned_nothing",
+      "platform": "timeto"
+    },
+    {
+      "event": "NN CPC Loop Den Haag",
+      "reason": "fetch_returned_nothing",
+      "platform": "sporthive"
+    },
+    {
+      "event": "Boston Marathon",
+      "reason": "fetch_returned_nothing",
+      "platform": "baa"
+    },
+    {
+      "event": "Adidas Manchester Marathon",
+      "reason": "fetch_returned_nothing",
+      "platform": "tracx"
+    },
+    {
+      "event": "London Landmarks Half Marathon",
+      "reason": "fetch_returned_nothing",
+      "platform": "tracx"
+    },
+    {
+      "event": "Statesman Capitol 10K",
+      "reason": "fetch_returned_nothing",
+      "platform": "athlinks"
+    },
+    {
+      "event": "NN Marathon Rotterdam",
+      "reason": "fetch_returned_nothing",
+      "platform": "chronorace"
+    },
+    {
+      "event": "Hoka Runaway Sydney Half Marathon",
+      "reason": "fetch_returned_nothing",
+      "platform": "multisport"
+    },
+    {
+      "event": "AJ Bell Great Manchester Run",
+      "reason": "fetch_returned_nothing",
+      "platform": "rtrt"
+    },
+    {
+      "event": "AJ Bell Great Manchester Run",
+      "reason": "fetch_returned_nothing",
+      "platform": "rtrt"
+    },
+    {
+      "event": "AJ Bell Great Bristol Run",
+      "reason": "fetch_returned_nothing",
+      "platform": "rtrt"
+    },
+    {
+      "event": "TCS Sydney Marathon presented by ASICS",
+      "reason": "fetch_returned_nothing",
+      "platform": "multisport"
+    },
+    {
+      "event": "AJ Bell Great North Run",
+      "reason": "fetch_returned_nothing",
+      "platform": "rtrt"
+    },
+    {
+      "event": "Transurban Bridge to Brisbane",
+      "reason": "fetch_returned_nothing",
+      "platform": "multisport"
+    },
+    {
+      "event": "Marine Corps Marathon",
+      "reason": "fetch_returned_nothing",
+      "platform": "athlinks"
+    },
+    {
+      "event": "NN CPC Loop Den Haag",
+      "reason": "fetch_returned_nothing",
+      "platform": "sporthive"
+    },
+    {
+      "event": "Lilac Bloomsday Run",
+      "reason": "fetch_returned_nothing",
+      "platform": "athlinks"
+    },
+    {
+      "event": "Mainova Frankfurt Marathon",
+      "reason": "fetch_returned_nothing",
+      "platform": "mikatiming"
+    },
+    {
+      "event": "Dam tot Damloop",
+      "reason": "fetch_returned_nothing",
+      "platform": "tracx"
+    },
+    {
+      "event": "City2Surf",
+      "reason": "fetch_returned_nothing",
+      "platform": "multisport"
+    },
+    {
+      "event": "AJ Bell Great Birmingham Run",
+      "reason": "fetch_returned_nothing",
+      "platform": "rtrt"
+    },
+    {
+      "event": "AJ Bell Great Birmingham Run",
+      "reason": "fetch_returned_nothing",
+      "platform": "rtrt"
+    },
+    {
+      "event": "AJ Bell Great Bristol Run",
+      "reason": "fetch_returned_nothing",
+      "platform": "rtrt"
+    },
+    {
+      "event": "AJ Bell Great South Run",
+      "reason": "fetch_returned_nothing",
+      "platform": "rtrt"
+    },
+    {
+      "event": "NN CPC Loop Den Haag",
+      "reason": "fetch_returned_nothing",
+      "platform": "sporthive"
+    },
+    {
+      "event": "Paris-Versailles - La grande classique",
+      "reason": "fetch_returned_nothing",
+      "platform": "timeto"
+    },
+    {
+      "event": "10km Hoka Paris centre",
+      "reason": "fetch_returned_nothing",
+      "platform": "timeto"
+    },
+    {
+      "event": "La Parisienne",
+      "reason": "fetch_returned_nothing",
+      "platform": "timeto"
+    },
+    {
+      "event": "La Parisienne",
+      "reason": "fetch_returned_nothing",
+      "platform": "timeto"
+    },
+    {
+      "event": "La Grande Course RATP du Grand Paris",
+      "reason": "fetch_returned_nothing",
+      "platform": "timeto"
+    },
+    {
+      "event": "La Grande Course RATP du Grand Paris",
+      "reason": "fetch_returned_nothing",
+      "platform": "timeto"
+    },
+    {
+      "event": "La Grande Course RATP du Grand Paris",
+      "reason": "fetch_returned_nothing",
+      "platform": "timeto"
+    },
+    {
+      "event": "La Grande Course RATP du Grand Paris",
+      "reason": "fetch_returned_nothing",
+      "platform": "timeto"
+    },
+    {
+      "event": "10km Onatéra Paris 17",
+      "reason": "fetch_returned_nothing",
+      "platform": "timeto"
+    },
+    {
+      "event": "MAIF Ekiden de Paris",
+      "reason": "fetch_returned_nothing",
+      "platform": "timeto"
+    },
+    {
+      "event": "NN Marathon Rotterdam",
+      "reason": "fetch_returned_nothing",
+      "platform": "chronorace"
+    },
+    {
+      "event": "NN Marathon Rotterdam",
+      "reason": "fetch_returned_nothing",
+      "platform": "chronorace"
+    },
+    {
+      "event": "TCS Amsterdam Marathon",
+      "reason": "fetch_returned_nothing",
+      "platform": "sporthive"
+    }
+  ],
+  "errors": [],
+  "mode": "calendar+fallback",
+  "summary": {
+    "wa_races": 105,
+    "matched": 61,
+    "updated": 0,
+    "fetched": 14,
+    "skipped": 47,
+    "errors": 0,
+    "skip_reasons": {
+      "no_platform_mapped": 7,
+      "fetch_returned_nothing": 40
+    },
+    "mode": "calendar+fallback"
+  }
+}
