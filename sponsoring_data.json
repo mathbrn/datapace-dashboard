@@ -1152,7 +1152,7 @@
     },
     "Kiloutou": {
       "full_name": "Kiloutou SAS",
-      "sector": "Location/Services",
+      "sector": "Location materiel",
       "country": "FR"
     },
     "Decathlon": {
@@ -1632,7 +1632,7 @@
     },
     "FDJ": {
       "full_name": "Française des Jeux",
-      "sector": "Services",
+      "sector": "Loterie",
       "country": "FR"
     },
     "Dalkia": {
@@ -2701,7 +2701,7 @@
     },
     "Jex": {
       "full_name": "Jex",
-      "sector": "A preciser",
+      "sector": "Tech/Emploi",
       "country": ""
     },
     "Marathon Photos": {
@@ -3111,7 +3111,7 @@
     },
     "Itab": {
       "full_name": "Itab",
-      "sector": "A preciser",
+      "sector": "Evenementiel sport",
       "country": ""
     },
     "Rivervale": {
@@ -3176,7 +3176,7 @@
     },
     "VOLT": {
       "full_name": "VOLT",
-      "sector": "A preciser",
+      "sector": "Location evenementielle",
       "country": ""
     },
     "Meyers": {
@@ -3266,7 +3266,7 @@
     },
     "Zoetemelk": {
       "full_name": "Zoetemelk",
-      "sector": "A preciser",
+      "sector": "Publicite/Signaletique",
       "country": ""
     },
     "Intersettle": {
@@ -3481,7 +3481,7 @@
     },
     "Ajeto": {
       "full_name": "Ajeto",
-      "sector": "A preciser",
+      "sector": "Verrerie/Artisanat",
       "country": ""
     },
     "Hopi": {
@@ -3576,7 +3576,7 @@
     },
     "Coegi": {
       "full_name": "Coegi",
-      "sector": "A preciser",
+      "sector": "Tech/IT",
       "country": ""
     },
     "HLR Konsulten": {
@@ -3606,7 +3606,7 @@
     },
     "GLC": {
       "full_name": "GLC",
-      "sector": "A preciser",
+      "sector": "Transport",
       "country": ""
     },
     "Carotte": {
@@ -3916,7 +3916,7 @@
     },
     "Mogota": {
       "full_name": "Mogota",
-      "sector": "A preciser",
+      "sector": "Alimentation/Boisson",
       "country": ""
     },
     "Slovenske železnice": {
@@ -3936,7 +3936,7 @@
     },
     "Scimitar": {
       "full_name": "Scimitar",
-      "sector": "A preciser",
+      "sector": "Textile sport",
       "country": ""
     },
     "Messe Frankfurt": {
@@ -4251,7 +4251,7 @@
     },
     "eqm": {
       "full_name": "eqm",
-      "sector": "A preciser",
+      "sector": "Sante/Physiotherapie",
       "country": ""
     },
     "Sanytol": {
@@ -4551,7 +4551,7 @@
     },
     "Dommer": {
       "full_name": "Dommer",
-      "sector": "A preciser",
+      "sector": "Publicite/Signaletique",
       "country": ""
     },
     "A. Le Coq": {
@@ -4646,17 +4646,17 @@
     },
     "Ocean": {
       "full_name": "Ocean",
-      "sector": "A preciser",
+      "sector": "Sante",
       "country": ""
     },
     "Groupe DMD": {
       "full_name": "Groupe DMD",
-      "sector": "A preciser",
+      "sector": "Automobile",
       "country": ""
     },
     "RBI": {
       "full_name": "RBI",
-      "sector": "A preciser",
+      "sector": "Tech/IT",
       "country": ""
     },
     "AMOS Business School": {
@@ -4851,7 +4851,7 @@
     },
     "Bombus": {
       "full_name": "Bombus",
-      "sector": "A preciser",
+      "sector": "Nutrition/Barres proteinees",
       "country": ""
     },
     "Fornetti": {
@@ -4861,12 +4861,12 @@
     },
     "Mantaro": {
       "full_name": "Mantaro",
-      "sector": "A preciser",
+      "sector": "Alimentation/Boisson",
       "country": ""
     },
     "I:am": {
       "full_name": "I:am",
-      "sector": "A preciser",
+      "sector": "Nutrition sport",
       "country": ""
     },
     "Hungrana": {
@@ -4916,7 +4916,7 @@
     },
     "KC4": {
       "full_name": "KC4",
-      "sector": "A preciser",
+      "sector": "Sante",
       "country": ""
     },
     "Pinot Grigio delle Venezie": {
@@ -4951,7 +4951,7 @@
     },
     "Ekologica": {
       "full_name": "Ekologica",
-      "sector": "A preciser",
+      "sector": "Location evenementielle",
       "country": ""
     },
     "Bibanesi": {
@@ -4966,7 +4966,7 @@
     },
     "Un Sesto Acca": {
       "full_name": "Un Sesto Acca",
-      "sector": "A preciser",
+      "sector": "Distribution sport",
       "country": ""
     },
     "Circuit Zandvoort": {
@@ -4976,7 +4976,7 @@
     },
     "MGH": {
       "full_name": "MGH",
-      "sector": "A preciser",
+      "sector": "Automobile",
       "country": ""
     },
     "MYLAPS": {
@@ -4991,7 +4991,7 @@
     },
     "Wildenberg": {
       "full_name": "Wildenberg",
-      "sector": "A preciser",
+      "sector": "Juridique",
       "country": ""
     },
     "Fletcher": {
@@ -5066,17 +5066,17 @@
     },
     "Green Chef": {
       "full_name": "Green Chef",
-      "sector": "Alimentation & Boissons",
+      "sector": "Alimentaire/Livraison",
       "country": ""
     },
     "Sussex Sperm Bank": {
       "full_name": "Sussex Sperm Bank",
-      "sector": "Sante & Bien-etre",
+      "sector": "Sante",
       "country": ""
     },
     "Foto Goto": {
       "full_name": "Foto Goto",
-      "sector": "Services",
+      "sector": "Evenementiel sport",
       "country": ""
     },
     "Allwyn": {
@@ -5256,7 +5256,7 @@
     },
     "Forvis Mazars": {
       "full_name": "Forvis Mazars",
-      "sector": "Services",
+      "sector": "Conseil/Audit",
       "country": "NL"
     },
     "ROSEN": {
@@ -5306,7 +5306,7 @@
     },
     "Acerta": {
       "full_name": "Acerta",
-      "sector": "Services",
+      "sector": "RH/Services",
       "country": "BE"
     },
     "Waypoint Leuven": {
@@ -5406,12 +5406,12 @@
     },
     "NA-KD": {
       "full_name": "NA-KD",
-      "sector": "Mode",
+      "sector": "Textile",
       "country": "SE"
     },
     "Arrow": {
       "full_name": "Arrow Electronics",
-      "sector": "Tech/Distribution",
+      "sector": "Tech/Electronique",
       "country": "US"
     },
     "Menzis": {

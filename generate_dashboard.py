@@ -964,7 +964,7 @@ var _spSectorMap={
 'Hygiene/Sante':'Sante & Bien-etre','Sante/Assurance':'Finance & Assurance',
 'Finance/Credit':'Finance & Assurance','Automobile/Camions':'Mobilite & Transport',
 'Batterie/Energie':'Energie & Environnement','Traitement eau':'Energie & Environnement',
-'Machinerie/Agriculture':'Industrie','Tech/Automobile':'Tech & Telecoms',
+'Machinerie/Agriculture':'Industrie','Verrerie/Artisanat':'Industrie','Publicite/Signaletique':'Medias & Communication','Location evenementielle':'Services','Location materiel':'Services','Conseil/Audit':'Services','Juridique':'Services','RH/Services':'Services','Tech/Automobile':'Tech & Telecoms',
 'Tech/Emploi':'Tech & Telecoms','Tech/Software':'Tech & Telecoms'
 };
 var _spCols={
