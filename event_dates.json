@@ -1,2980 +1,2133 @@
 {
  "_commentaire": "Genere par maj_dates_editions.py : date de l'edition de l'annee par ligne 'Evenement|DISTANCE'. Ne pas editer a la main ; corriger un rapprochement dans event_aliases.json.",
- "annee": 2026,
- "maj_le": "2026-12-25",
+ "annee": 2027,
+ "maj_le": "2027-01-01",
  "dates": {
-  "10K Night Race Prague|10KM": {
-   "date": "2026-09-05",
-   "source": "WA",
-   "nom_ext": "Prague 10K Night Race",
-   "score": 1.0
-  },
   "10K Valencia Ibercaja by Kiprun|10KM": {
-   "date": "2026-01-11",
+   "date": "2027-01-10",
    "source": "WA",
    "nom_ext": "10K Valencia Ibercaja by Kiprun",
    "score": 1.0
   },
-  "20Km de Lausanne|10KM": {
-   "date": "2026-04-25",
-   "source": "evenement"
-  },
-  "20Km de Lausanne|5KM": {
-   "date": "2026-04-25",
-   "source": "WA",
-   "nom_ext": "20 km de Lausanne - 5km",
-   "score": 1.0
-  },
-  "20Km de Lausanne|AUTRE": {
-   "date": "2026-04-25",
-   "source": "evenement"
-  },
-  "20km de Genève|10KM": {
-   "date": "2026-11-01",
-   "source": "evenement"
-  },
-  "20km de Genève|AUTRE": {
-   "date": "2026-11-01",
-   "source": "WA",
-   "nom_ext": "Balexert 20km de Genève",
-   "score": 0.908
-  },
   "ADAC Marathon de Hannover|10KM": {
-   "date": "2026-04-12",
+   "date": "2027-04-11",
    "source": "evenement"
   },
   "ADAC Marathon de Hannover|MARATHON": {
-   "date": "2026-04-12",
+   "date": "2027-04-11",
    "source": "WA",
    "nom_ext": "Hannover Marathon",
    "score": 0.69
   },
   "ADAC Marathon de Hannover|SEMI": {
-   "date": "2026-04-12",
+   "date": "2027-04-11",
    "source": "evenement"
   },
   "ADNOC Abu Dhabi Marathon|10KM": {
-   "date": "2026-12-12",
+   "date": "2027-12-18",
    "source": "evenement"
   },
   "ADNOC Abu Dhabi Marathon|5KM": {
-   "date": "2026-12-12",
+   "date": "2027-12-18",
    "source": "evenement"
   },
   "ADNOC Abu Dhabi Marathon|AUTRE": {
-   "date": "2026-12-12",
+   "date": "2027-12-18",
    "source": "evenement"
   },
   "ADNOC Abu Dhabi Marathon|MARATHON": {
-   "date": "2026-12-12",
-   "source": "WA",
+   "date": "2027-12-18",
+   "source": "AIMS",
    "nom_ext": "ADNOC Abu Dhabi Marathon",
    "score": 1.0
   },
-  "AJ Bell Great Manchester Run|10KM": {
-   "date": "2026-05-31",
-   "source": "WA",
-   "nom_ext": "Great Manchester Run",
-   "score": 1.0
-  },
-  "AJ Bell Great Manchester Run|SEMI": {
-   "date": "2026-05-31",
-   "source": "evenement"
-  },
-  "ASICS Los Angeles Marathon|MARATHON": {
-   "date": "2026-03-07",
-   "source": "WA",
-   "nom_ext": "Los Angeles Marathon",
-   "score": 0.696
-  },
-  "ASICS Marathon de Paris|MARATHON": {
-   "date": "2026-04-12",
-   "source": "WA",
-   "nom_ext": "Schneider Electric Marathon de Paris",
-   "score": 1.0
-  },
   "ASML Marathon Eindhoven|5KM": {
-   "date": "2026-10-11",
+   "date": "2027-10-09",
    "source": "evenement"
   },
   "ASML Marathon Eindhoven|AUTRE": {
-   "date": "2026-10-11",
+   "date": "2027-10-09",
    "source": "evenement"
   },
   "ASML Marathon Eindhoven|MARATHON": {
-   "date": "2026-10-11",
-   "source": "WA",
-   "nom_ext": "ASML Eindhoven Marathon",
+   "date": "2027-10-09",
+   "source": "AIMS",
+   "nom_ext": "ASML Marathon Eindhoven",
    "score": 1.0
   },
   "ASML Marathon Eindhoven|SEMI": {
-   "date": "2026-10-11",
-   "source": "WA",
-   "nom_ext": "ASML Eindhoven Half Marathon",
-   "score": 1.0
-  },
-  "Access Bank Lagos City Marathon|MARATHON": {
-   "date": "2026-02-14",
-   "source": "WA",
-   "nom_ext": "Access Bank Lagos City Marathon",
-   "score": 1.0
-  },
-  "Acea Run Rome The Marathon|5KM": {
-   "date": "2026-03-22",
+   "date": "2027-10-09",
    "source": "evenement"
   },
-  "Acea Run Rome The Marathon|AUTRE": {
-   "date": "2026-03-22",
-   "source": "evenement"
-  },
-  "Acea Run Rome The Marathon|MARATHON": {
-   "date": "2026-03-22",
+  "Adidas Manchester Marathon|MARATHON": {
+   "date": "2027-04-18",
    "source": "WA",
-   "nom_ext": "Acea Run Rome The Marathon",
+   "nom_ext": "adidas Manchester Marathon",
    "score": 1.0
   },
-  "Adani Ahmedabad Marathon|10KM": {
-   "date": "2026-11-29",
+  "Alliance Bank Borneo International Marathon|10KM": {
+   "date": "2027-05-09",
    "source": "evenement"
   },
-  "Adani Ahmedabad Marathon|5KM": {
-   "date": "2026-11-29",
-   "source": "evenement"
-  },
-  "Adani Ahmedabad Marathon|MARATHON": {
-   "date": "2026-11-29",
-   "source": "WA",
-   "nom_ext": "Adani Ahmedabad Marathon",
+  "Alliance Bank Borneo International Marathon|MARATHON": {
+   "date": "2027-05-09",
+   "source": "AIMS",
+   "nom_ext": "Alliance Bank Borneo International Marathon",
    "score": 1.0
   },
-  "Adani Ahmedabad Marathon|SEMI": {
-   "date": "2026-11-29",
+  "Alliance Bank Borneo International Marathon|SEMI": {
+   "date": "2027-05-09",
    "source": "evenement"
   },
-  "Adidas Runners city night|10KM": {
-   "date": "2026-08-01",
-   "source": "WA",
-   "nom_ext": "adidas Runners City Night",
-   "score": 0.65
+  "Almaty Marathon|MARATHON": {
+   "date": "2027-10-03",
+   "source": "AIMS",
+   "nom_ext": "Almaty Marathon",
+   "score": 1.0
   },
-  "Adidas Runners city night|5KM": {
-   "date": "2026-08-01",
+  "Antwerp Marathon|10KM": {
+   "date": "2027-10-24",
    "source": "evenement"
   },
-  "Allwyn Athens Marathon|10KM": {
-   "date": "2026-11-07",
-   "source": "WA",
-   "nom_ext": "Athens Marathon the Authentic 5 & 10km",
-   "score": 0.903
+  "Antwerp Marathon|AUTRE": {
+   "date": "2027-10-24",
+   "source": "evenement"
   },
-  "Allwyn Athens Marathon|MARATHON": {
-   "date": "2026-11-08",
-   "source": "WA",
-   "nom_ext": "Athens Marathon. The Authentic",
+  "Antwerp Marathon|MARATHON": {
+   "date": "2027-10-24",
+   "source": "AIMS",
+   "nom_ext": "TREK Antwerp Marathon",
    "score": 1.0
   },
-  "Atlanta Journal-Constitution Peachtree Road Race|10KM": {
-   "date": "2026-07-04",
-   "source": "WA",
-   "nom_ext": "Northside Hospital Peachtree Road Race",
-   "score": 1.0
+  "Antwerp Marathon|SEMI": {
+   "date": "2027-09-19",
+   "source": "AIMS",
+   "nom_ext": "Walls Great Half Antwerpen",
+   "score": 0.803
   },
   "BMW Berlin Marathon|MARATHON": {
-   "date": "2026-09-27",
+   "date": "2027-09-26",
    "source": "WA",
-   "nom_ext": "BMW Berlin Marathon",
+   "nom_ext": "Generali Berlin Marathon",
    "score": 1.0
-  },
-  "BOLDERBoulder 10K|10KM": {
-   "date": "2026-05-25",
-   "source": "WA",
-   "nom_ext": "BOLDERBoulder",
-   "score": 1.0
-  },
-  "BYD Singapore International Marathon|MARATHON": {
-   "date": "2026-12-06",
-   "source": "WA",
-   "nom_ext": "BYD Singapore International Marathon presented by Adidas",
-   "score": 1.0
-  },
-  "BYD Singapore International Marathon|SEMI": {
-   "date": "2026-12-06",
-   "source": "evenement"
   },
   "Bajaj Pune Marathon|10KM": {
-   "date": "2026-12-13",
+   "date": "2027-12-12",
    "source": "evenement"
   },
   "Bajaj Pune Marathon|5KM": {
-   "date": "2026-12-13",
+   "date": "2027-12-12",
    "source": "evenement"
   },
   "Bajaj Pune Marathon|MARATHON": {
-   "date": "2026-12-13",
-   "source": "WA",
+   "date": "2027-12-12",
+   "source": "AIMS",
    "nom_ext": "Bajaj Pune Marathon",
    "score": 1.0
   },
   "Bajaj Pune Marathon|SEMI": {
-   "date": "2026-12-13",
+   "date": "2027-12-12",
    "source": "evenement"
   },
-  "Bangsaen21|SEMI": {
-   "date": "2026-12-20",
-   "source": "WA",
-   "nom_ext": "Bangsaen21",
-   "score": 1.0
-  },
-  "Bangsaen42 Chonburi Marathon|MARATHON": {
-   "date": "2026-11-15",
-   "source": "WA",
-   "nom_ext": "Bangsaen42 Chonburi Marathon",
-   "score": 1.0
-  },
-  "Bank Jateng Borobudur Marathon|MARATHON": {
-   "date": "2026-11-15",
-   "source": "WA",
-   "nom_ext": "Bank Jateng Borobudur Marathon",
-   "score": 1.0
-  },
   "Bank of America Chicago Marathon|MARATHON": {
-   "date": "2026-10-11",
+   "date": "2027-10-10",
    "source": "WA",
    "nom_ext": "Bank of America Chicago Marathon",
    "score": 1.0
   },
   "Bank of China Beijing Half Marathon|SEMI": {
-   "date": "2026-04-12",
+   "date": "2027-04-11",
    "source": "WA",
    "nom_ext": "Beijing Half Marathon",
    "score": 1.0
   },
-  "Beijing Marathon|MARATHON": {
-   "date": "2026-10-18",
-   "source": "WA",
-   "nom_ext": "Bank of China Beijing Marathon",
-   "score": 1.0
+  "Baxters Marathon du Loch Ness|10KM": {
+   "date": "2027-09-26",
+   "source": "evenement"
+  },
+  "Baxters Marathon du Loch Ness|5KM": {
+   "date": "2027-09-26",
+   "source": "evenement"
+  },
+  "Baxters Marathon du Loch Ness|MARATHON": {
+   "date": "2027-09-26",
+   "source": "AIMS",
+   "nom_ext": "Loch Ness Marathon",
+   "score": 0.748
+  },
+  "Belfast City Marathon|AUTRE": {
+   "date": "2027-05-02",
+   "source": "evenement"
+  },
+  "Belfast City Marathon|MARATHON": {
+   "date": "2027-05-02",
+   "source": "AIMS",
+   "nom_ext": "Phoenix Energy Belfast City Marathon",
+   "score": 0.871
   },
   "Belgrade Marathon|10KM": {
-   "date": "2026-04-18",
-   "source": "WA",
-   "nom_ext": "Belgrade Marathon - 10km",
-   "score": 1.0
+   "date": "2027-04-17",
+   "source": "evenement"
   },
   "Belgrade Marathon|MARATHON": {
-   "date": "2026-04-19",
-   "source": "WA",
-   "nom_ext": "39th Powerade Belgrade Marathon",
+   "date": "2027-04-17",
+   "source": "AIMS",
+   "nom_ext": "40th Powerade Belgrade Marathon",
    "score": 1.0
   },
-  "Beneva Montréal Marathon|10KM": {
-   "date": "2026-10-11",
+  "Belgrade Marathon|SEMI": {
+   "date": "2027-04-17",
    "source": "evenement"
   },
-  "Beneva Montréal Marathon|5KM": {
-   "date": "2026-10-11",
+  "Bengaluru Marathon|10KM": {
+   "date": "2027-09-25",
    "source": "evenement"
   },
-  "Beneva Montréal Marathon|MARATHON": {
-   "date": "2026-10-11",
-   "source": "WA",
-   "nom_ext": "Marathon Beneva de Montréal",
-   "score": 1.0
-  },
-  "Beneva Montréal Marathon|SEMI": {
-   "date": "2026-10-11",
+  "Bengaluru Marathon|5KM": {
+   "date": "2027-09-25",
    "source": "evenement"
   },
-  "Beneva Vancouver Half Marathon|10KM": {
-   "date": "2026-06-28",
-   "source": "evenement"
+  "Bengaluru Marathon|MARATHON": {
+   "date": "2027-09-25",
+   "source": "AIMS",
+   "nom_ext": "Wipro Bengaluru Marathon",
+   "score": 0.871
   },
-  "Beneva Vancouver Half Marathon|5KM": {
-   "date": "2026-06-28",
+  "Bengaluru Marathon|SEMI": {
+   "date": "2027-09-25",
    "source": "evenement"
-  },
-  "Beneva Vancouver Half Marathon|SEMI": {
-   "date": "2026-06-28",
-   "source": "WA",
-   "nom_ext": "Vancouver Half Marathon",
-   "score": 0.875
   },
   "Beppu-Oita Mainichi Marathon|MARATHON": {
-   "date": "2026-02-01",
+   "date": "2027-02-07",
    "source": "WA",
-   "nom_ext": "74th Beppu-Oita Mainichi Marathon",
+   "nom_ext": "75th Beppu-Oita Mainichi Marathon",
    "score": 1.0
   },
-  "Bergamo21|10KM": {
-   "date": "2026-02-08",
+  "Bergen City Marathon|5KM": {
+   "date": "2027-04-24",
    "source": "evenement"
   },
-  "Bergamo21|SEMI": {
-   "date": "2026-02-08",
-   "source": "WA",
-   "nom_ext": "Bergamo21",
-   "score": 0.65
+  "Bergen City Marathon|MARATHON": {
+   "date": "2027-04-24",
+   "source": "AIMS",
+   "nom_ext": "Fjordkraft Bergen City Marathon",
+   "score": 0.928
   },
-  "Bilbao Night Running Fest|10KM": {
-   "date": "2026-10-17",
+  "Bergen City Marathon|SEMI": {
+   "date": "2027-04-24",
    "source": "evenement"
   },
-  "Bilbao Night Running Fest|SEMI": {
-   "date": "2026-10-17",
-   "source": "WA",
-   "nom_ext": "Bilbao Night Half Marathon",
-   "score": 0.73
+  "Bodhgaya Marathon|10KM": {
+   "date": "2027-02-14",
+   "source": "evenement"
   },
-  "Boilermaker Road Race|AUTRE": {
-   "date": "2026-07-12",
-   "source": "WA",
-   "nom_ext": "Boilermaker Road Race",
-   "score": 1.0
+  "Bodhgaya Marathon|5KM": {
+   "date": "2027-02-14",
+   "source": "evenement"
+  },
+  "Bodhgaya Marathon|MARATHON": {
+   "date": "2027-02-14",
+   "source": "AIMS",
+   "nom_ext": "Bodhgaya Marathon â Run For Global Peace",
+   "score": 0.747
+  },
+  "Bodhgaya Marathon|SEMI": {
+   "date": "2027-02-14",
+   "source": "evenement"
   },
   "Boston Marathon|MARATHON": {
-   "date": "2026-04-20",
+   "date": "2027-04-19",
    "source": "WA",
    "nom_ext": "Boston Marathon",
    "score": 1.0
   },
   "Bratislava Marathon|AUTRE": {
-   "date": "2026-04-12",
+   "date": "2027-04-11",
    "source": "evenement"
   },
   "Bratislava Marathon|MARATHON": {
-   "date": "2026-04-12",
+   "date": "2027-04-11",
    "source": "WA",
    "nom_ext": "ČSOB Bratislava Marathon",
    "score": 1.0
   },
   "Bratislava Marathon|SEMI": {
-   "date": "2026-04-12",
-   "source": "WA",
-   "nom_ext": "ČSOB Bratislava Half Marathon",
-   "score": 1.0
+   "date": "2027-04-11",
+   "source": "evenement"
   },
   "Brisbane marathon festival|10KM": {
-   "date": "2026-06-07",
+   "date": "2027-06-06",
    "source": "evenement"
   },
   "Brisbane marathon festival|5KM": {
-   "date": "2026-06-07",
+   "date": "2027-06-06",
    "source": "evenement"
   },
   "Brisbane marathon festival|MARATHON": {
-   "date": "2026-06-07",
-   "source": "WA",
-   "nom_ext": "Brisbane Marathon Festival - Marathon",
+   "date": "2027-06-06",
+   "source": "AIMS",
+   "nom_ext": "Brisbane Marathon Festival",
    "score": 1.0
   },
   "Brisbane marathon festival|SEMI": {
-   "date": "2026-06-07",
-   "source": "WA",
-   "nom_ext": "Brisbane Marathon Festival - Half Marathon, 10K, 5K",
+   "date": "2027-06-06",
+   "source": "evenement"
+  },
+  "Brooks Adelaide Marathon festival|10KM": {
+   "date": "2027-05-02",
+   "source": "evenement"
+  },
+  "Brooks Adelaide Marathon festival|5KM": {
+   "date": "2027-05-02",
+   "source": "evenement"
+  },
+  "Brooks Adelaide Marathon festival|MARATHON": {
+   "date": "2027-05-02",
+   "source": "AIMS",
+   "nom_ext": "Brooks Adelaide Marathon Festival",
    "score": 1.0
   },
-  "Bucharest international half marathon|10KM": {
-   "date": "2026-04-26",
+  "Brooks Adelaide Marathon festival|SEMI": {
+   "date": "2027-05-02",
    "source": "evenement"
   },
   "Bucharest international half marathon|SEMI": {
-   "date": "2026-04-26",
+   "date": "2027-05-09",
    "source": "WA",
-   "nom_ext": "Bucharest International Half Marathon - 10km",
-   "score": 1.0
-  },
-  "Burj2Burj Half Marathon|SEMI": {
-   "date": "2026-02-08",
-   "source": "WA",
-   "nom_ext": "Burj2Burj Half Marathon",
-   "score": 1.0
+   "nom_ext": "OMV Petrom Bucharest Half Marathon",
+   "score": 0.825
   },
   "C&D Xiamen Marathon|MARATHON": {
-   "date": "2026-01-11",
+   "date": "2027-01-10",
    "source": "WA",
-   "nom_ext": "C&D Xiamen Marathon",
+   "nom_ext": "2027 C&D Xiamen Marathon",
    "score": 1.0
   },
   "Cairns Marathon Festival|10KM": {
-   "date": "2026-07-12",
+   "date": "2027-07-11",
    "source": "evenement"
   },
   "Cairns Marathon Festival|5KM": {
-   "date": "2026-07-12",
+   "date": "2027-07-11",
    "source": "evenement"
   },
   "Cairns Marathon Festival|MARATHON": {
-   "date": "2026-07-12",
+   "date": "2027-07-11",
    "source": "WA",
-   "nom_ext": "Cairns Marathon Festival - Marathon",
+   "nom_ext": "Cairns Marathon Festival",
    "score": 1.0
   },
   "Cairns Marathon Festival|SEMI": {
-   "date": "2026-07-12",
-   "source": "WA",
-   "nom_ext": "Cairns Marathon Festival - Half Marathon, 10K, 5K",
-   "score": 1.0
-  },
-  "California International Marathon|MARATHON": {
-   "date": "2026-12-06",
-   "source": "WA",
-   "nom_ext": "California International Marathon",
-   "score": 1.0
-  },
-  "Cardiff Half Marathon|SEMI": {
-   "date": "2026-10-04",
-   "source": "WA",
-   "nom_ext": "Cardiff Half Marathon",
-   "score": 1.0
-  },
-  "Casablanca Marathon|AUTRE": {
-   "date": "2026-10-25",
+   "date": "2027-07-11",
    "source": "evenement"
   },
-  "Casablanca Marathon|MARATHON": {
-   "date": "2026-10-25",
-   "source": "WA",
-   "nom_ext": "Casablanca Marathon",
+  "Canberra Times Marathon Festival|10KM": {
+   "date": "2027-04-10",
+   "source": "evenement"
+  },
+  "Canberra Times Marathon Festival|5KM": {
+   "date": "2027-04-10",
+   "source": "evenement"
+  },
+  "Canberra Times Marathon Festival|MARATHON": {
+   "date": "2027-04-10",
+   "source": "AIMS",
+   "nom_ext": "Canberra Times Marathon Festival",
    "score": 1.0
   },
-  "Casablanca Marathon|SEMI": {
-   "date": "2026-10-25",
-   "source": "WA",
-   "nom_ext": "Casablanca Half Marathon",
-   "score": 1.0
+  "Canberra Times Marathon Festival|SEMI": {
+   "date": "2027-04-10",
+   "source": "evenement"
   },
   "Chang'an Automobile Chongqing Marathon|MARATHON": {
-   "date": "2026-01-18",
+   "date": "2027-01-10",
    "source": "WA",
-   "nom_ext": "Chang'an Automobile Chongqing Marathon",
-   "score": 1.0
-  },
-  "Chengdu Marathon|MARATHON": {
-   "date": "2026-10-25",
-   "source": "WA",
-   "nom_ext": "Chengdu Marathon",
-   "score": 1.0
-  },
-  "Chester marathon|10KM": {
-   "date": "2026-10-11",
-   "source": "evenement"
-  },
-  "Chester marathon|MARATHON": {
-   "date": "2026-10-11",
-   "source": "WA",
-   "nom_ext": "Top Flight by RunThrough MBNA Chester Marathon",
-   "score": 0.735
-  },
-  "Chester marathon|SEMI": {
-   "date": "2026-10-11",
-   "source": "evenement"
+   "nom_ext": "Chongqing Marathon",
+   "score": 0.67
   },
   "Chevron Houston Marathon|MARATHON": {
-   "date": "2026-01-11",
+   "date": "2027-01-17",
    "source": "WA",
    "nom_ext": "Chevron Houston Marathon",
    "score": 1.0
   },
   "Chevron Houston Marathon|SEMI": {
-   "date": "2026-01-11",
+   "date": "2027-01-17",
    "source": "WA",
    "nom_ext": "Aramco Houston Half Marathon",
    "score": 1.0
   },
   "Coelmo Napoli City Half Marathon|SEMI": {
-   "date": "2026-02-22",
-   "source": "WA",
-   "nom_ext": "Coelmo Napoli City Half Marathon",
+   "date": "2027-02-21",
+   "source": "AIMS",
+   "nom_ext": "Napoli City Half Marathon",
    "score": 1.0
   },
-  "Columbus Marathon|MARATHON": {
-   "date": "2026-10-18",
+  "Copenhagen Half Marathon|SEMI": {
+   "date": "2027-09-19",
    "source": "WA",
-   "nom_ext": "Nationwide Children's Hospital Columbus Marathon",
-   "score": 0.938
+   "nom_ext": "Copenhagen Half Marathon",
+   "score": 1.0
   },
   "Copenhagen Marathon|MARATHON": {
-   "date": "2026-05-10",
+   "date": "2027-05-09",
    "source": "WA",
    "nom_ext": "Copenhagen Marathon",
    "score": 1.0
   },
-  "Corrida de Houilles|10KM": {
-   "date": "2026-12-27",
-   "source": "WA",
-   "nom_ext": "54ème Corrida de Houilles",
-   "score": 1.0
-  },
-  "Course de l'escalade|AUTRE": {
-   "date": "2026-12-06",
-   "source": "WA",
-   "nom_ext": "Course de l'Escalade",
-   "score": 1.0
-  },
-  "Credit Union Cherry Blossom|AUTRE": {
-   "date": "2026-04-12",
-   "source": "WA",
-   "nom_ext": "Credit Union Cherry Blossom 10 Mile",
-   "score": 0.7
-  },
-  "Cursa dels Nassos|10KM": {
-   "date": "2026-12-31",
-   "source": "WA",
-   "nom_ext": "B100 Cursa dels Nassos",
-   "score": 1.0
-  },
-  "Cursa dels Nassos|5KM": {
-   "date": "2026-12-31",
+  "Cracovia Maraton|10KM": {
+   "date": "2027-04-18",
    "source": "evenement"
   },
+  "Cracovia Maraton|MARATHON": {
+   "date": "2027-04-18",
+   "source": "AIMS",
+   "nom_ext": "Cracovia Marathon",
+   "score": 1.0
+  },
   "Daegu Marathon|MARATHON": {
-   "date": "2026-02-22",
+   "date": "2027-02-28",
    "source": "WA",
    "nom_ext": "Daegu Marathon",
    "score": 1.0
   },
   "Dalian Marathon|10KM": {
-   "date": "2026-04-26",
+   "date": "2027-04-25",
    "source": "evenement"
   },
   "Dalian Marathon|MARATHON": {
-   "date": "2026-04-26",
-   "source": "WA",
-   "nom_ext": "The 36th Dalian Marathon",
+   "date": "2027-04-25",
+   "source": "AIMS",
+   "nom_ext": "Dalian International Marathon",
    "score": 1.0
   },
   "Dalian Marathon|SEMI": {
-   "date": "2026-04-26",
+   "date": "2027-04-25",
    "source": "evenement"
   },
   "Dam tot Damloop|AUTRE": {
-   "date": "2026-09-20",
+   "date": "2027-09-19",
    "source": "WA",
    "nom_ext": "Dam tot Damloop",
    "score": 1.0
   },
   "Doha Marathon|10KM": {
-   "date": "2026-01-16",
+   "date": "2027-01-15",
    "source": "evenement"
   },
   "Doha Marathon|5KM": {
-   "date": "2026-01-16",
+   "date": "2027-01-15",
    "source": "evenement"
   },
   "Doha Marathon|AUTRE": {
-   "date": "2026-01-16",
+   "date": "2027-01-15",
    "source": "evenement"
   },
   "Doha Marathon|MARATHON": {
-   "date": "2026-01-16",
+   "date": "2027-01-15",
    "source": "WA",
    "nom_ext": "Doha Marathon by Ooredoo",
    "score": 0.875
   },
   "Doha Marathon|SEMI": {
-   "date": "2026-01-16",
+   "date": "2027-01-15",
+   "source": "evenement"
+  },
+  "Drammen 10K|10KM": {
+   "date": "2027-04-10",
+   "source": "WA",
+   "nom_ext": "Drammen 10K",
+   "score": 1.0
+  },
+  "Drammen 10K|AUTRE": {
+   "date": "2027-04-10",
    "source": "evenement"
   },
   "Dresden Marathon|SEMI": {
-   "date": "2026-09-06",
+   "date": "2027-09-05",
    "source": "WA",
    "nom_ext": "Dresden HALF",
    "score": 1.0
   },
   "EDP Lisboa Meia Maratona|10KM": {
-   "date": "2026-03-08",
+   "date": "2027-03-07",
    "source": "evenement"
   },
   "EDP Lisboa Meia Maratona|SEMI": {
-   "date": "2026-03-08",
-   "source": "WA",
+   "date": "2027-03-07",
+   "source": "AIMS",
    "nom_ext": "EDP Lisbon Half Marathon",
    "score": 1.0
   },
   "EDP Maratona de Lisboa|MARATHON": {
-   "date": "2026-10-10",
-   "source": "WA",
+   "date": "2027-10-09",
+   "source": "AIMS",
    "nom_ext": "EDP Lisbon Marathon",
    "score": 1.0
   },
   "EDP Maratona de Lisboa|SEMI": {
-   "date": "2026-10-11",
-   "source": "WA",
-   "nom_ext": "Hyundai Half Marathon",
-   "score": 1.0
+   "date": "2027-10-09",
+   "source": "evenement"
   },
   "Enschede Marathon|10KM": {
-   "date": "2026-04-12",
+   "date": "2027-04-11",
    "source": "evenement"
   },
   "Enschede Marathon|5KM": {
-   "date": "2026-04-12",
+   "date": "2027-04-11",
    "source": "evenement"
   },
   "Enschede Marathon|MARATHON": {
-   "date": "2026-04-12",
-   "source": "WA",
+   "date": "2027-04-11",
+   "source": "AIMS",
    "nom_ext": "Enschede Marathon",
    "score": 1.0
   },
   "Enschede Marathon|SEMI": {
-   "date": "2026-04-12",
-   "source": "WA",
-   "nom_ext": "Enschede Half Marathon",
-   "score": 1.0
+   "date": "2027-04-11",
+   "source": "evenement"
   },
   "Estra Firenze Marathon|10KM": {
-   "date": "2026-11-29",
-   "source": "WA",
-   "nom_ext": "10k Firenze Marathon",
-   "score": 0.664
+   "date": "2027-11-28",
+   "source": "evenement"
   },
   "Estra Firenze Marathon|AUTRE": {
-   "date": "2026-11-29",
+   "date": "2027-11-28",
    "source": "evenement"
   },
   "Estra Firenze Marathon|MARATHON": {
-   "date": "2026-11-29",
-   "source": "WA",
-   "nom_ext": "42th Estra Firenze Marathon",
+   "date": "2027-11-28",
+   "source": "AIMS",
+   "nom_ext": "Estra Firenze Marathon",
    "score": 1.0
   },
   "Eugene Marathon|MARATHON": {
-   "date": "2026-04-26",
+   "date": "2027-04-25",
    "source": "WA",
    "nom_ext": "Eugene Marathon",
    "score": 1.0
   },
-  "Eurospin RomaOstia Half Marathon|SEMI": {
-   "date": "2026-03-01",
-   "source": "WA",
-   "nom_ext": "Eurospin RomaOstia Half Marathon",
+  "Eva Air Marathon|10KM": {
+   "date": "2027-10-24",
+   "source": "evenement"
+  },
+  "Eva Air Marathon|MARATHON": {
+   "date": "2027-10-24",
+   "source": "AIMS",
+   "nom_ext": "EVA Air Marathon",
    "score": 1.0
   },
-  "Falmouth Road Race|AUTRE": {
-   "date": "2026-08-16",
-   "source": "WA",
-   "nom_ext": "ASICS Falmouth Road Race",
+  "Eva Air Marathon|SEMI": {
+   "date": "2027-10-24",
+   "source": "evenement"
+  },
+  "Federal Bank Pune Marathon|MARATHON": {
+   "date": "2027-12-05",
+   "source": "AIMS",
+   "nom_ext": "Pune International Marathon",
    "score": 1.0
   },
-  "Frankfurter Mainova Half Marathon|SEMI": {
-   "date": "2026-03-22",
-   "source": "WA",
-   "nom_ext": "Frankfurter Mainova Half Marathon",
+  "Freshworks Chennai Marathon|10KM": {
+   "date": "2027-01-03",
+   "source": "evenement"
+  },
+  "Freshworks Chennai Marathon|AUTRE": {
+   "date": "2027-01-03",
+   "source": "evenement"
+  },
+  "Freshworks Chennai Marathon|MARATHON": {
+   "date": "2027-01-03",
+   "source": "AIMS",
+   "nom_ext": "Freshworks Chennai Marathon",
    "score": 1.0
   },
-  "Fuzhou Marathon|MARATHON": {
-   "date": "2026-12-27",
-   "source": "WA",
-   "nom_ext": "Fuzhou Marathona",
-   "score": 1.0
+  "Freshworks Chennai Marathon|SEMI": {
+   "date": "2027-01-03",
+   "source": "evenement"
   },
   "Gate River Run|AUTRE": {
-   "date": "2026-03-07",
+   "date": "2027-03-06",
    "source": "WA",
    "nom_ext": "Gate River Run 15K",
    "score": 1.0
   },
   "Generali Berlin Half Marathon|SEMI": {
-   "date": "2026-03-29",
+   "date": "2027-04-04",
    "source": "WA",
    "nom_ext": "Generali Berliner Halbmarathon",
    "score": 1.0
   },
   "Generali Geneve Marathon|10KM": {
-   "date": "2026-05-10",
+   "date": "2027-05-09",
    "source": "evenement"
   },
   "Generali Geneve Marathon|5KM": {
-   "date": "2026-05-10",
+   "date": "2027-05-09",
    "source": "evenement"
   },
   "Generali Geneve Marathon|MARATHON": {
-   "date": "2026-05-10",
+   "date": "2027-05-09",
    "source": "WA",
    "nom_ext": "Generali Genève Marathon",
    "score": 1.0
   },
   "Generali Geneve Marathon|SEMI": {
-   "date": "2026-05-10",
-   "source": "WA",
-   "nom_ext": "Generali Genève Half Marathon",
-   "score": 1.0
+   "date": "2027-05-09",
+   "source": "evenement"
   },
   "Generali Köln Marathon|AUTRE": {
-   "date": "2026-10-04",
+   "date": "2027-10-03",
    "source": "evenement"
   },
   "Generali Köln Marathon|MARATHON": {
-   "date": "2026-10-04",
+   "date": "2027-10-03",
    "source": "WA",
    "nom_ext": "Generali Köln Marathon",
    "score": 1.0
   },
   "Generali Köln Marathon|SEMI": {
-   "date": "2026-10-04",
-   "source": "WA",
-   "nom_ext": "Generali Köln Half Marathon",
-   "score": 1.0
-  },
-  "Generali Maraton Malaga|MARATHON": {
-   "date": "2026-11-08",
-   "source": "WA",
-   "nom_ext": "Generali Maratón de Málaga",
-   "score": 1.0
-  },
-  "Generali Maraton Malaga|SEMI": {
-   "date": "2026-11-08",
+   "date": "2027-10-03",
    "source": "evenement"
   },
   "Generali Prague Half Marathon|SEMI": {
-   "date": "2026-03-28",
+   "date": "2027-04-03",
    "source": "WA",
    "nom_ext": "Generali Prague Half Marathon",
    "score": 1.0
   },
   "Gifu Half Marathon|SEMI": {
-   "date": "2026-04-26",
+   "date": "2027-04-25",
    "source": "WA",
    "nom_ext": "Gifu Half Marathon",
    "score": 1.0
   },
   "Gold Coast Marathon|MARATHON": {
-   "date": "2026-07-05",
-   "source": "WA",
+   "date": "2027-07-03",
+   "source": "AIMS",
    "nom_ext": "ASICS Gold Coast Marathon",
    "score": 1.0
   },
   "Grand Prix Von Bern|AUTRE": {
-   "date": "2026-05-09",
+   "date": "2027-05-15",
    "source": "WA",
    "nom_ext": "Grand-Prix von Bern",
    "score": 1.0
   },
-  "Grandma's Marathon|MARATHON": {
-   "date": "2026-06-20",
-   "source": "WA",
-   "nom_ext": "Grandma's Marathon",
-   "score": 1.0
-  },
   "Graz Marathon|10KM": {
-   "date": "2026-10-11",
+   "date": "2027-10-10",
    "source": "evenement"
   },
   "Graz Marathon|5KM": {
-   "date": "2026-10-11",
+   "date": "2027-10-10",
    "source": "evenement"
   },
   "Graz Marathon|AUTRE": {
-   "date": "2026-10-11",
+   "date": "2027-10-10",
    "source": "evenement"
   },
   "Graz Marathon|MARATHON": {
-   "date": "2026-10-11",
+   "date": "2027-10-10",
    "source": "WA",
    "nom_ext": "Graz Marathon",
    "score": 1.0
   },
   "Graz Marathon|SEMI": {
-   "date": "2026-10-11",
-   "source": "WA",
-   "nom_ext": "Graz Half Marathon",
-   "score": 1.0
-  },
-  "Great 10K|10KM": {
-   "date": "2026-10-11",
-   "source": "WA",
-   "nom_ext": "The Great 10K",
-   "score": 1.0
+   "date": "2027-10-10",
+   "source": "evenement"
   },
   "Great Ethiopan Run|10KM": {
-   "date": "2026-11-22",
-   "source": "WA",
-   "nom_ext": "Great Ethiopian Run 10km Presented by Bank of America",
-   "score": 0.675
-  },
-  "Guadalajara Half Marathon|SEMI": {
-   "date": "2026-02-22",
-   "source": "WA",
-   "nom_ext": "XL Medio Maratón Internacional Guadalajara Electrolit",
+   "date": "2027-10-24",
+   "source": "AIMS",
+   "nom_ext": "Great Ethiopian Run 10km presented by Bank of America",
    "score": 1.0
   },
-  "Guadalajara Marathon|MARATHON": {
-   "date": "2026-11-08",
+  "Greifenseelauf|10KM": {
+   "date": "2027-09-18",
+   "source": "evenement"
+  },
+  "Greifenseelauf|AUTRE": {
+   "date": "2027-09-18",
+   "source": "evenement"
+  },
+  "Greifenseelauf|SEMI": {
+   "date": "2027-09-18",
+   "source": "AIMS",
+   "nom_ext": "Greifenseelauf Uster",
+   "score": 0.728
+  },
+  "Guadalajara Half Marathon|SEMI": {
+   "date": "2027-02-21",
    "source": "WA",
-   "nom_ext": "XLI Maratón Internacional Guadalajara Hidratado por Electrolit",
-   "score": 0.822
+   "nom_ext": "XLI Medio Maraton De Guadalajara Electrolit Nutrido Por Granvita",
+   "score": 0.762
   },
   "Guangzhou Marathon|MARATHON": {
-   "date": "2026-12-20",
+   "date": "2027-12-19",
    "source": "WA",
    "nom_ext": "Guangzhou Marathon",
    "score": 1.0
   },
-  "Guiyang Marathon|10KM": {
-   "date": "2026-06-14",
-   "source": "evenement"
-  },
-  "Guiyang Marathon|MARATHON": {
-   "date": "2026-06-14",
-   "source": "WA",
-   "nom_ext": "Guiyang Marathon",
-   "score": 1.0
-  },
-  "Guiyang Marathon|SEMI": {
-   "date": "2026-06-14",
-   "source": "evenement"
-  },
-  "Gutenberg Halbmarathon Mainz|10KM": {
-   "date": "2026-05-10",
-   "source": "evenement"
-  },
-  "Gutenberg Halbmarathon Mainz|SEMI": {
-   "date": "2026-05-10",
-   "source": "WA",
-   "nom_ext": "Gutenberg Halbmarathon Mainz",
-   "score": 1.0
-  },
-  "Gyeongju International Marathon|MARATHON": {
-   "date": "2026-10-17",
-   "source": "WA",
-   "nom_ext": "Gyeongju International Marathon",
-   "score": 1.0
-  },
   "Göteborgsvarvet|SEMI": {
-   "date": "2026-05-23",
+   "date": "2027-05-22",
    "source": "WA",
    "nom_ext": "Göteborgsvarvet",
    "score": 0.65
   },
   "HOKA Semi de Paris|SEMI": {
-   "date": "2026-03-08",
+   "date": "2027-03-07",
    "source": "WA",
    "nom_ext": "HOKA Semi de Paris",
    "score": 1.0
   },
   "Haier Qingdao Marathon|MARATHON": {
-   "date": "2026-04-19",
+   "date": "2027-04-18",
    "source": "WA",
-   "nom_ext": "Haier Qingdao Marathon",
-   "score": 1.0
-  },
-  "Halong Bay Heritage Marathon|10KM": {
-   "date": "2026-11-22",
-   "source": "evenement"
-  },
-  "Halong Bay Heritage Marathon|5KM": {
-   "date": "2026-11-22",
-   "source": "evenement"
-  },
-  "Halong Bay Heritage Marathon|MARATHON": {
-   "date": "2026-11-22",
-   "source": "WA",
-   "nom_ext": "Halong Bay Heritage",
-   "score": 1.0
-  },
-  "Halong Bay Heritage Marathon|SEMI": {
-   "date": "2026-11-22",
-   "source": "evenement"
+   "nom_ext": "Qingdao Marathon",
+   "score": 0.672
   },
   "Halve Marathon Zwolle|SEMI": {
-   "date": "2026-06-13",
+   "date": "2027-06-12",
    "source": "WA",
    "nom_ext": "Scania Halve Marathon Zwolle",
    "score": 1.0
   },
+  "Hamburg Halbmarathon|SEMI": {
+   "date": "2027-06-27",
+   "source": "AIMS",
+   "nom_ext": "hella hamburg half marathon",
+   "score": 1.0
+  },
   "Hangzhou Marathon|MARATHON": {
-   "date": "2026-11-01",
+   "date": "2027-11-21",
    "source": "WA",
    "nom_ext": "Hangzhou Marathon",
    "score": 1.0
   },
-  "Harbin Marathon|MARATHON": {
-   "date": "2026-09-13",
-   "source": "WA",
-   "nom_ext": "Harbin Marathon",
-   "score": 1.0
-  },
-  "Harmonie Mutuelle 20km de Paris|AUTRE": {
-   "date": "2026-10-11",
-   "source": "WA",
-   "nom_ext": "Harmonie Mutuelle 20km de Paris",
-   "score": 1.0
-  },
-  "Harmonie Mutuelle Marathon de Tours|10KM": {
-   "date": "2026-09-27",
-   "source": "evenement"
-  },
-  "Harmonie Mutuelle Marathon de Tours|AUTRE": {
-   "date": "2026-09-27",
-   "source": "WA",
-   "nom_ext": "Harmonie Mutuelle Marathon 10-20K Tours",
-   "score": 1.0
-  },
-  "Harmonie Mutuelle Marathon de Tours|MARATHON": {
-   "date": "2026-09-27",
-   "source": "evenement"
-  },
   "Haspa Marathon Hamburg|MARATHON": {
-   "date": "2026-04-26",
-   "source": "WA",
-   "nom_ext": "40. Haspa Marathon Hamburg",
+   "date": "2027-04-25",
+   "source": "AIMS",
+   "nom_ext": "Haspa Marathon Hamburg",
    "score": 1.0
   },
   "Helsinki City run|5KM": {
-   "date": "2026-05-16",
+   "date": "2027-05-07",
    "source": "evenement"
   },
   "Helsinki City run|AUTRE": {
-   "date": "2026-05-16",
+   "date": "2027-05-07",
    "source": "evenement"
   },
   "Helsinki City run|MARATHON": {
-   "date": "2026-05-16",
-   "source": "WA",
-   "nom_ext": "Helsinki City Run - Marathon",
+   "date": "2027-05-07",
+   "source": "AIMS",
+   "nom_ext": "Helsinki City Run",
    "score": 1.0
   },
   "Helsinki City run|SEMI": {
-   "date": "2026-05-16",
-   "source": "evenement"
-  },
-  "Ho Chi Minh city marathon|10KM": {
-   "date": "2026-12-05",
-   "source": "evenement"
-  },
-  "Ho Chi Minh city marathon|MARATHON": {
-   "date": "2026-12-05",
-   "source": "WA",
-   "nom_ext": "Techcombank Ho Chi Minh International Marathon",
-   "score": 1.0
-  },
-  "Ho Chi Minh city marathon|SEMI": {
-   "date": "2026-12-05",
-   "source": "evenement"
+   "date": "2027-06-12",
+   "source": "AIMS",
+   "nom_ext": "BjÃ¶rn Borg Helsinki Half Marathon",
+   "score": 0.899
   },
   "Hofu Yomiuri Marathon|MARATHON": {
-   "date": "2026-12-06",
+   "date": "2027-12-05",
    "source": "WA",
-   "nom_ext": "57th Hofu Yomiuri Marathon",
-   "score": 1.0
-  },
-  "Hokkaido Marathon|MARATHON": {
-   "date": "2026-08-30",
-   "source": "WA",
-   "nom_ext": "Hokkaido Marathon",
-   "score": 1.0
-  },
-  "Honolulu Marathon|MARATHON": {
-   "date": "2026-12-13",
-   "source": "WA",
-   "nom_ext": "JAL Honolulu Marathon",
-   "score": 1.0
-  },
-  "IndianOil WNC Navy Half|10KM": {
-   "date": "2026-11-22",
-   "source": "evenement"
-  },
-  "IndianOil WNC Navy Half|5KM": {
-   "date": "2026-11-22",
-   "source": "evenement"
-  },
-  "IndianOil WNC Navy Half|SEMI": {
-   "date": "2026-11-22",
-   "source": "WA",
-   "nom_ext": "IndianOil WNC Navy Half Marathon",
-   "score": 1.0
-  },
-  "Indianapolis Monumental Marathon|5KM": {
-   "date": "2026-11-07",
-   "source": "evenement"
-  },
-  "Indianapolis Monumental Marathon|MARATHON": {
-   "date": "2026-11-07",
-   "source": "WA",
-   "nom_ext": "CNO Financial Indianapolis Monumental Marathon",
-   "score": 1.0
-  },
-  "Indianapolis Monumental Marathon|SEMI": {
-   "date": "2026-11-07",
-   "source": "WA",
-   "nom_ext": "CNO Financial Indianapolis Monumental Half Marathon, & 5K",
-   "score": 1.0
-  },
-  "International Mersin Marathon|MARATHON": {
-   "date": "2026-12-13",
-   "source": "WA",
-   "nom_ext": "8th International Mersin Marathon",
+   "nom_ext": "58th Hofu Yomiuri Marathon",
    "score": 1.0
   },
   "Irish Life Dublin Marathon|MARATHON": {
-   "date": "2026-10-25",
-   "source": "WA",
+   "date": "2027-10-24",
+   "source": "AIMS",
    "nom_ext": "Irish Life Dublin Marathon",
    "score": 1.0
   },
   "Istanbul Half Marathon|SEMI": {
-   "date": "2026-04-19",
+   "date": "2027-04-18",
    "source": "WA",
    "nom_ext": "Istanbul Half Marathon",
    "score": 1.0
   },
   "Istanbul Marathon|MARATHON": {
-   "date": "2026-11-01",
+   "date": "2027-11-07",
    "source": "WA",
    "nom_ext": "Istanbul Marathon",
    "score": 1.0
   },
-  "Jakarta Running Festival|MARATHON": {
-   "date": "2026-10-25",
-   "source": "WA",
-   "nom_ext": "Jakarta Running Festival - Marathon",
-   "score": 1.0
-  },
-  "Jakarta Running Festival|SEMI": {
-   "date": "2026-10-24",
-   "source": "WA",
-   "nom_ext": "Jakarta Running Festival - Half Marathon",
-   "score": 1.0
-  },
-  "Jilin City Marathon|MARATHON": {
-   "date": "2026-05-31",
-   "source": "WA",
-   "nom_ext": "Jilin City Marathon",
-   "score": 1.0
-  },
-  "Jonkoping Marathon|MARATHON": {
-   "date": "2026-08-29",
-   "source": "WA",
-   "nom_ext": "Jönköping Marathon",
-   "score": 1.0
-  },
-  "Jonkoping Marathon|SEMI": {
-   "date": "2026-08-29",
-   "source": "WA",
-   "nom_ext": "Jönköping Half Marathon",
-   "score": 1.0
-  },
-  "KPMG Lentermarathon|10KM": {
-   "date": "2026-03-15",
+  "Jaipur Marathon|10KM": {
+   "date": "2027-02-14",
    "source": "evenement"
   },
-  "KPMG Lentermarathon|5KM": {
-   "date": "2026-03-15",
+  "Jaipur Marathon|5KM": {
+   "date": "2027-02-14",
    "source": "evenement"
   },
-  "KPMG Lentermarathon|MARATHON": {
-   "date": "2026-03-15",
-   "source": "WA",
-   "nom_ext": "KPMG Lentemarathon Amstelveen",
-   "score": 0.833
-  },
-  "KPMG Lentermarathon|SEMI": {
-   "date": "2026-03-15",
+  "Jaipur Marathon|AUTRE": {
+   "date": "2027-02-14",
    "source": "evenement"
+  },
+  "Jaipur Marathon|MARATHON": {
+   "date": "2027-02-14",
+   "source": "AIMS",
+   "nom_ext": "AU Jaipur Marathon",
+   "score": 1.0
   },
   "Kagawa Marugame International Half Marathon|SEMI": {
-   "date": "2026-02-01",
+   "date": "2027-02-07",
    "source": "WA",
-   "nom_ext": "78th Kagawa Marugame International Half Marathon",
+   "nom_ext": "79th Kagawa Marugame International Half Marathon",
    "score": 1.0
   },
   "Kigali International Peace Marathon|MARATHON": {
-   "date": "2026-06-14",
-   "source": "WA",
+   "date": "2027-06-13",
+   "source": "AIMS",
    "nom_ext": "Kigali International Peace Marathon",
    "score": 1.0
   },
-  "Kobe Marathon|MARATHON": {
-   "date": "2026-11-15",
-   "source": "WA",
-   "nom_ext": "Kobe Marathon",
-   "score": 1.0
-  },
-  "La route du vin|SEMI": {
-   "date": "2026-09-27",
-   "source": "WA",
-   "nom_ext": "Route du Vin Semi-Marathon",
+  "Kitakyushu Marathon|MARATHON": {
+   "date": "2027-02-21",
+   "source": "AIMS",
+   "nom_ext": "Kitakyushu Marathon",
    "score": 1.0
   },
   "Lanzhou Marathon|MARATHON": {
-   "date": "2026-05-24",
+   "date": "2027-05-23",
    "source": "WA",
    "nom_ext": "Lanzhou Marathon",
    "score": 1.0
   },
   "Lausanne Marathon|10KM": {
-   "date": "2026-10-25",
+   "date": "2027-10-24",
    "source": "evenement"
   },
   "Lausanne Marathon|MARATHON": {
-   "date": "2026-10-25",
-   "source": "WA",
+   "date": "2027-10-24",
+   "source": "AIMS",
    "nom_ext": "Lausanne Marathon",
    "score": 1.0
   },
   "Lausanne Marathon|SEMI": {
-   "date": "2026-10-25",
+   "date": "2027-10-24",
    "source": "evenement"
   },
   "Leiden Marathon|MARATHON": {
-   "date": "2026-05-10",
-   "source": "WA",
-   "nom_ext": "35e Leiden Marathon",
+   "date": "2027-05-08",
+   "source": "AIMS",
+   "nom_ext": "Leiden Marathon",
    "score": 1.0
   },
   "Leiden Marathon|SEMI": {
-   "date": "2026-05-10",
-   "source": "WA",
-   "nom_ext": "35e Leiden Marathon - Half marathon",
-   "score": 1.0
+   "date": "2027-05-08",
+   "source": "evenement"
   },
   "Les foulées Valenciennoises|10KM": {
-   "date": "2026-04-12",
+   "date": "2027-03-28",
    "source": "WA",
    "nom_ext": "Les Foulées Valenciennoises",
    "score": 1.0
   },
-  "Les foulées Valenciennoises|5KM": {
-   "date": "2026-04-12",
-   "source": "evenement"
-  },
-  "Les foulées Valenciennoises|AUTRE": {
-   "date": "2026-04-12",
-   "source": "evenement"
-  },
-  "Lilac Bloomsday Run|AUTRE": {
-   "date": "2026-05-03",
-   "source": "WA",
-   "nom_ext": "Lilac Bloomsday Run",
-   "score": 1.0
-  },
-  "Limassol Marathon|10KM": {
-   "date": "2026-03-22",
-   "source": "evenement"
-  },
-  "Limassol Marathon|5KM": {
-   "date": "2026-03-22",
-   "source": "evenement"
-  },
   "Limassol Marathon|MARATHON": {
-   "date": "2026-03-22",
-   "source": "WA",
+   "date": "2027-04-03",
+   "source": "AIMS",
    "nom_ext": "XM Limassol Marathon",
    "score": 1.0
   },
-  "Limassol Marathon|SEMI": {
-   "date": "2026-03-22",
-   "source": "evenement"
-  },
   "Linz Donau Marathon|10KM": {
-   "date": "2026-04-12",
+   "date": "2027-04-11",
    "source": "evenement"
   },
   "Linz Donau Marathon|5KM": {
-   "date": "2026-04-12",
+   "date": "2027-04-11",
    "source": "evenement"
   },
   "Linz Donau Marathon|AUTRE": {
-   "date": "2026-04-12",
+   "date": "2027-04-11",
    "source": "evenement"
   },
   "Linz Donau Marathon|MARATHON": {
-   "date": "2026-04-12",
+   "date": "2027-04-11",
    "source": "WA",
    "nom_ext": "Linz Donau Marathon",
    "score": 1.0
   },
   "Linz Donau Marathon|SEMI": {
-   "date": "2026-04-12",
-   "source": "WA",
-   "nom_ext": "Linz Donau Marathon - Half Marathon, 5K",
-   "score": 1.0
+   "date": "2027-04-11",
+   "source": "evenement"
+  },
+  "Ljubljana Marathon|10KM": {
+   "date": "2027-10-16",
+   "source": "evenement"
   },
   "Ljubljana Marathon|MARATHON": {
-   "date": "2026-10-18",
-   "source": "WA",
+   "date": "2027-10-16",
+   "source": "AIMS",
    "nom_ext": "NLB Ljubljana Marathon",
    "score": 1.0
   },
   "Ljubljana Marathon|SEMI": {
-   "date": "2026-10-17",
-   "source": "WA",
-   "nom_ext": "Ljubljana Generali Halfmarathon & Garmin 10 km",
-   "score": 0.859
+   "date": "2027-10-16",
+   "source": "evenement"
   },
-  "MAIF Ekiden de Paris|AUTRE": {
-   "date": "2026-11-01",
-   "source": "WA",
-   "nom_ext": "MAIF Ekiden de Paris",
+  "MG Vadodara International Marathon|10KM": {
+   "date": "2027-02-07",
+   "source": "evenement"
+  },
+  "MG Vadodara International Marathon|5KM": {
+   "date": "2027-02-07",
+   "source": "evenement"
+  },
+  "MG Vadodara International Marathon|MARATHON": {
+   "date": "2027-02-07",
+   "source": "AIMS",
+   "nom_ext": "MG Vadodara International Marathon",
    "score": 1.0
   },
+  "MG Vadodara International Marathon|SEMI": {
+   "date": "2027-02-07",
+   "source": "evenement"
+  },
   "Mainova Frankfurt Marathon|MARATHON": {
-   "date": "2026-10-25",
-   "source": "WA",
+   "date": "2027-10-31",
+   "source": "AIMS",
    "nom_ext": "Mainova Frankfurt Marathon",
    "score": 1.0
   },
-  "Manchester Road Race|AUTRE": {
-   "date": "2026-11-26",
-   "source": "WA",
-   "nom_ext": "Manchester Road Race",
-   "score": 1.0
-  },
   "Marathon Comar Tunis-Carthage|MARATHON": {
-   "date": "2026-12-06",
-   "source": "WA",
-   "nom_ext": "Marathon COMAR de Tunis-Carthage",
-   "score": 1.0
-  },
-  "Marathon Comar Tunis-Carthage|SEMI": {
-   "date": "2026-12-06",
-   "source": "WA",
-   "nom_ext": "Half Marathon COMAR de Tunis-Carthage",
+   "date": "2027-12-05",
+   "source": "AIMS",
+   "nom_ext": "Marathon COMAR Tunis - Carthage",
    "score": 1.0
   },
   "Marathon Golfe de Saint-Tropez|5KM": {
-   "date": "2026-03-29",
+   "date": "2027-03-14",
    "source": "evenement"
   },
   "Marathon Golfe de Saint-Tropez|AUTRE": {
-   "date": "2026-03-29",
+   "date": "2027-03-14",
    "source": "evenement"
   },
   "Marathon Golfe de Saint-Tropez|MARATHON": {
-   "date": "2026-03-29",
+   "date": "2027-03-14",
    "source": "WA",
    "nom_ext": "Marathon du Golfe de Saint-Tropez",
    "score": 0.7
   },
   "Marathon International de Rabat|MARATHON": {
-   "date": "2026-05-10",
+   "date": "2027-04-11",
    "source": "WA",
-   "nom_ext": "Marathon International de Rabat",
-   "score": 1.0
-  },
-  "Marathon International de la Côte d’Amour Amarris|10KM": {
-   "date": "2026-11-08",
-   "source": "evenement"
-  },
-  "Marathon International de la Côte d’Amour Amarris|5KM": {
-   "date": "2026-11-08",
-   "source": "evenement"
-  },
-  "Marathon International de la Côte d’Amour Amarris|MARATHON": {
-   "date": "2026-11-08",
-   "source": "WA",
-   "nom_ext": "Marathon de la Côte d'Amour",
-   "score": 0.744
-  },
-  "Marathon International de la Côte d’Amour Amarris|SEMI": {
-   "date": "2026-11-08",
-   "source": "evenement"
-  },
-  "Marathon Munchen by Brooks|10KM": {
-   "date": "2026-10-11",
-   "source": "evenement"
-  },
-  "Marathon Munchen by Brooks|MARATHON": {
-   "date": "2026-10-11",
-   "source": "WA",
-   "nom_ext": "Marathon München by Brooks",
-   "score": 1.0
-  },
-  "Marathon Munchen by Brooks|SEMI": {
-   "date": "2026-10-11",
-   "source": "WA",
-   "nom_ext": "München Half Marathon & 10K",
-   "score": 1.0
-  },
-  "Marathon Vert|10KM": {
-   "date": "2026-10-18",
-   "source": "evenement"
-  },
-  "Marathon Vert|AUTRE": {
-   "date": "2026-10-18",
-   "source": "evenement"
-  },
-  "Marathon Vert|MARATHON": {
-   "date": "2026-10-18",
-   "source": "WA",
-   "nom_ext": "Le Marathon Vert Rennes School of Business",
-   "score": 1.0
-  },
-  "Marathon de Bordeaux AG2R LA MONDIALE|10KM": {
-   "date": "2026-11-08",
-   "source": "evenement"
-  },
-  "Marathon de Bordeaux AG2R LA MONDIALE|MARATHON": {
-   "date": "2026-11-08",
-   "source": "evenement"
-  },
-  "Marathon de Bordeaux AG2R LA MONDIALE|SEMI": {
-   "date": "2026-11-08",
-   "source": "WA",
-   "nom_ext": "Marathon de Bordeaux AG2R La Mondiale - Semi & 10km",
+   "nom_ext": "Marathon International de Rabat 10ème Edition",
    "score": 1.0
   },
   "Marathon de Funchal|AUTRE": {
-   "date": "2026-01-17",
+   "date": "2027-01-31",
    "source": "evenement"
   },
   "Marathon de Funchal|MARATHON": {
-   "date": "2026-01-17",
+   "date": "2027-01-31",
    "source": "WA",
-   "nom_ext": "Maratona do Funchal",
+   "nom_ext": "XII Maratona do Funchal",
    "score": 1.0
   },
   "Marathon de Funchal|SEMI": {
-   "date": "2026-01-17",
+   "date": "2027-01-31",
    "source": "evenement"
-  },
-  "Marathon de La Rochelle Serge Vigot|10KM": {
-   "date": "2026-11-29",
-   "source": "evenement"
-  },
-  "Marathon de La Rochelle Serge Vigot|AUTRE": {
-   "date": "2026-11-29",
-   "source": "evenement"
-  },
-  "Marathon de La Rochelle Serge Vigot|MARATHON": {
-   "date": "2026-11-29",
-   "source": "WA",
-   "nom_ext": "Marathon de la Rochelle Serge Vigot",
-   "score": 1.0
-  },
-  "Marathon de Lille|10KM": {
-   "date": "2026-10-25",
-   "source": "evenement"
-  },
-  "Marathon de Lille|5KM": {
-   "date": "2026-10-25",
-   "source": "evenement"
-  },
-  "Marathon de Lille|AUTRE": {
-   "date": "2026-10-25",
-   "source": "evenement"
-  },
-  "Marathon de Lille|MARATHON": {
-   "date": "2026-10-25",
-   "source": "WA",
-   "nom_ext": "TREK Marathon de Lille",
-   "score": 1.0
-  },
-  "Marathon de Lille|SEMI": {
-   "date": "2026-10-25",
-   "source": "WA",
-   "nom_ext": "TREK Marathon de Lille - Half Marathon",
-   "score": 1.0
-  },
-  "Marathon des Alpes-Maritimes Nice-Cannes by Kiprun|AUTRE": {
-   "date": "2026-11-08",
-   "source": "evenement"
-  },
-  "Marathon des Alpes-Maritimes Nice-Cannes by Kiprun|MARATHON": {
-   "date": "2026-11-08",
-   "source": "WA",
-   "nom_ext": "Marathon des Alpes-Maritimes Nice-Cannes",
-   "score": 1.0
   },
   "Marathon international de Marrakech|MARATHON": {
-   "date": "2026-01-25",
-   "source": "WA",
-   "nom_ext": "Marrakesh International Marathon",
-   "score": 1.0
+   "date": "2027-01-31",
+   "source": "evenement"
   },
   "Marathon international de Marrakech|SEMI": {
-   "date": "2026-01-25",
-   "source": "WA",
-   "nom_ext": "Marrakesh International Half Marathon",
+   "date": "2027-01-31",
+   "source": "AIMS",
+   "nom_ext": "Marathon & Semi-marathon International de Marrakech",
    "score": 1.0
   },
   "Maraton Lima 42K|10KM": {
-   "date": "2026-05-24",
+   "date": "2027-05-23",
    "source": "evenement"
   },
   "Maraton Lima 42K|MARATHON": {
-   "date": "2026-05-24",
-   "source": "WA",
-   "nom_ext": "Lima Marathon",
+   "date": "2027-05-23",
+   "source": "AIMS",
+   "nom_ext": "ï»¿ï»¿Lima 42k Marathon",
    "score": 1.0
   },
   "Maraton Lima 42K|SEMI": {
-   "date": "2026-05-24",
-   "source": "WA",
-   "nom_ext": "Lima Half Marathon",
-   "score": 1.0
-  },
-  "Maraton Murcia Costa Calida|MARATHON": {
-   "date": "2026-02-01",
-   "source": "WA",
-   "nom_ext": "TotalEnergies Maratón Murcia Costa Cálida",
-   "score": 1.0
-  },
-  "Maraton Murcia Costa Calida|SEMI": {
-   "date": "2026-02-01",
+   "date": "2027-05-23",
    "source": "evenement"
   },
-  "Maraton Powerade Monterrey|MARATHON": {
-   "date": "2026-12-13",
-   "source": "WA",
-   "nom_ext": "Maraton Powerade Monterrey",
-   "score": 1.0
-  },
   "Maraton de Cali|MARATHON": {
-   "date": "2026-05-03",
-   "source": "WA",
-   "nom_ext": "Maraton de Cali",
-   "score": 1.0
+   "date": "2027-04-25",
+   "source": "AIMS",
+   "nom_ext": "MaratÃ³n de Cali",
+   "score": 0.948
   },
-  "Maraton de Santiago|10KM": {
-   "date": "2026-04-26",
+  "Maraton de Mendoza|10KM": {
+   "date": "2027-05-02",
+   "source": "evenement"
+  },
+  "Maraton de Mendoza|AUTRE": {
+   "date": "2027-05-02",
+   "source": "evenement"
+  },
+  "Maraton de Mendoza|MARATHON": {
+   "date": "2027-05-02",
+   "source": "AIMS",
+   "nom_ext": "MaratÃ³n Internacional de Mendoza",
+   "score": 0.922
+  },
+  "Maraton de Mendoza|SEMI": {
+   "date": "2027-05-02",
    "source": "evenement"
   },
   "Maraton de Santiago|MARATHON": {
-   "date": "2026-04-26",
-   "source": "WA",
-   "nom_ext": "Maratón de Santiago",
-   "score": 1.0
-  },
-  "Maraton de Santiago|SEMI": {
-   "date": "2026-04-26",
-   "source": "WA",
-   "nom_ext": "Medio Maratón de Santiago",
-   "score": 1.0
+   "date": "2027-05-16",
+   "source": "AIMS",
+   "nom_ext": "MaratÃ³n de Santiago",
+   "score": 0.928
   },
   "Maratona Di Ravenna|10KM": {
-   "date": "2026-11-08",
+   "date": "2027-11-14",
    "source": "evenement"
   },
   "Maratona Di Ravenna|MARATHON": {
-   "date": "2026-11-08",
-   "source": "WA",
-   "nom_ext": "Maratona Di Ravenna Cittá D'Arte",
-   "score": 0.778
+   "date": "2027-11-14",
+   "source": "AIMS",
+   "nom_ext": "Ravenna Marathon City of Art",
+   "score": 0.875
   },
   "Maratona Di Ravenna|SEMI": {
-   "date": "2026-11-08",
-   "source": "WA",
-   "nom_ext": "Mezza Maratona Di Ravenna Cittá D'Arte",
-   "score": 0.778
-  },
-  "Maratona Do Rio|10KM": {
-   "date": "2026-06-07",
-   "source": "evenement"
-  },
-  "Maratona Do Rio|5KM": {
-   "date": "2026-06-07",
+   "date": "2027-11-14",
    "source": "evenement"
   },
   "Maratona Do Rio|MARATHON": {
-   "date": "2026-06-07",
+   "date": "2027-05-30",
    "source": "WA",
    "nom_ext": "Maratona da Cidade do Rio de Janeiro",
    "score": 0.74
   },
-  "Maratona Do Rio|SEMI": {
-   "date": "2026-06-07",
-   "source": "evenement"
-  },
   "Maratona Internacional de Sao Paulo|10KM": {
-   "date": "2026-04-12",
+   "date": "2027-04-04",
    "source": "evenement"
   },
   "Maratona Internacional de Sao Paulo|5KM": {
-   "date": "2026-04-12",
+   "date": "2027-04-04",
    "source": "evenement"
   },
   "Maratona Internacional de Sao Paulo|MARATHON": {
-   "date": "2026-04-12",
+   "date": "2027-04-04",
    "source": "WA",
-   "nom_ext": "30ª Maratona Internacional de Sao Paulo",
+   "nom_ext": "31ª Maratona Internacional de Sao Paulo",
    "score": 1.0
   },
   "Maratona Internacional de Sao Paulo|SEMI": {
-   "date": "2026-04-12",
+   "date": "2027-04-04",
    "source": "evenement"
   },
   "Maratona Maga Circe|AUTRE": {
-   "date": "2026-02-01",
+   "date": "2027-02-07",
    "source": "evenement"
   },
   "Maratona Maga Circe|MARATHON": {
-   "date": "2026-02-01",
+   "date": "2027-02-07",
    "source": "WA",
    "nom_ext": "Maratona Maga Circe",
    "score": 0.7
   },
-  "Maratona Monumental Brasilia|10KM": {
-   "date": "2026-11-22",
+  "Maratona di san valentino|AUTRE": {
+   "date": "2027-02-21",
    "source": "evenement"
   },
-  "Maratona Monumental Brasilia|5KM": {
-   "date": "2026-11-22",
+  "Maratona di san valentino|MARATHON": {
+   "date": "2027-02-21",
+   "source": "AIMS",
+   "nom_ext": "Maratona di San Valentino",
+   "score": 1.0
+  },
+  "Maratona di san valentino|SEMI": {
+   "date": "2027-02-21",
    "source": "evenement"
-  },
-  "Maratona Monumental Brasilia|MARATHON": {
-   "date": "2026-11-22",
-   "source": "WA",
-   "nom_ext": "Maratona Monumental de Brasília",
-   "score": 1.0
-  },
-  "Maratona Monumental Brasilia|SEMI": {
-   "date": "2026-11-22",
-   "source": "WA",
-   "nom_ext": "Meia Maratona Monumental de Brasília",
-   "score": 1.0
   },
   "Maratona do Porto|10KM": {
-   "date": "2026-11-08",
+   "date": "2027-11-07",
    "source": "evenement"
   },
   "Maratona do Porto|AUTRE": {
-   "date": "2026-11-08",
+   "date": "2027-11-07",
    "source": "evenement"
   },
   "Maratona do Porto|MARATHON": {
-   "date": "2026-11-08",
+   "date": "2027-11-07",
    "source": "WA",
    "nom_ext": "EDP Porto Marathon",
    "score": 1.0
   },
   "Maratón de la Ciudad de México Telcel|MARATHON": {
-   "date": "2026-08-30",
+   "date": "2027-08-29",
    "source": "WA",
    "nom_ext": "Mexico City Marathon Telcel",
    "score": 0.685
   },
-  "Marine Corps Marathon|MARATHON": {
-   "date": "2026-10-25",
-   "source": "WA",
-   "nom_ext": "Marine Corps Marathon",
-   "score": 0.7
-  },
   "Mattoni Running Festival Ceské Budejovice|10KM": {
-   "date": "2026-05-30",
+   "date": "2027-05-29",
    "source": "evenement"
   },
   "Mattoni Running Festival Ceské Budejovice|AUTRE": {
-   "date": "2026-05-30",
+   "date": "2027-05-29",
    "source": "evenement"
   },
   "Mattoni Running Festival Ceské Budejovice|SEMI": {
-   "date": "2026-05-30",
+   "date": "2027-05-29",
    "source": "WA",
    "nom_ext": "Mattoni Half Marathon České Budějovice",
    "score": 1.0
   },
   "Mattoni Running Festival Olomouc|5KM": {
-   "date": "2026-06-13",
+   "date": "2027-06-12",
    "source": "evenement"
   },
   "Mattoni Running Festival Olomouc|SEMI": {
-   "date": "2026-06-13",
+   "date": "2027-06-12",
    "source": "WA",
    "nom_ext": "Mattoni Half Marathon Olomouc",
    "score": 1.0
   },
   "Mattoni Running Festival Usti Nad Labem|10KM": {
-   "date": "2026-09-19",
+   "date": "2027-09-18",
    "source": "evenement"
   },
   "Mattoni Running Festival Usti Nad Labem|SEMI": {
-   "date": "2026-09-19",
+   "date": "2027-09-18",
    "source": "WA",
    "nom_ext": "Mattoni Half Marathon Ústí nad Labem",
    "score": 1.0
   },
-  "Maybank Marathon|MARATHON": {
-   "date": "2026-08-23",
-   "source": "WA",
-   "nom_ext": "Maybank Marathon",
-   "score": 1.0
-  },
-  "Medio Maraton de Sevilla|SEMI": {
-   "date": "2026-12-13",
-   "source": "WA",
-   "nom_ext": "Medio Maraton Sevilla",
-   "score": 1.0
-  },
-  "Medtronic Twin Cities Marathon|MARATHON": {
-   "date": "2026-10-04",
-   "source": "WA",
-   "nom_ext": "Medtronic Twin Cities Marathon",
-   "score": 1.0
-  },
   "Meia Maratona do Porto|SEMI": {
-   "date": "2026-09-13",
+   "date": "2027-09-19",
    "source": "WA",
    "nom_ext": "Hyundai Porto Half Marathon",
    "score": 1.0
   },
-  "Meia Maratona internacional Do Rio de Janeiro|10KM": {
-   "date": "2026-08-16",
-   "source": "evenement"
-  },
-  "Meia Maratona internacional Do Rio de Janeiro|5KM": {
-   "date": "2026-08-16",
-   "source": "evenement"
-  },
-  "Meia Maratona internacional Do Rio de Janeiro|SEMI": {
-   "date": "2026-08-16",
-   "source": "WA",
-   "nom_ext": "Meia Maratona Internacional do Rio de Janeiro - 10km",
-   "score": 1.0
-  },
   "Meishan Renshou Half Marathon|SEMI": {
-   "date": "2026-03-15",
+   "date": "2027-02-28",
    "source": "WA",
    "nom_ext": "Meishan Renshou Half Marathon",
    "score": 1.0
   },
+  "Midnight sun Marathon|MARATHON": {
+   "date": "2027-06-19",
+   "source": "AIMS",
+   "nom_ext": "Midnight Sun Marathon",
+   "score": 1.0
+  },
+  "Midnight sun Marathon|SEMI": {
+   "date": "2027-06-19",
+   "source": "evenement"
+  },
   "Milano Marathon|MARATHON": {
-   "date": "2026-04-12",
+   "date": "2027-04-04",
    "source": "WA",
    "nom_ext": "Wizz Air Milano Marathon",
    "score": 1.0
   },
   "Mitja Marato Barcelona by Brooks|SEMI": {
-   "date": "2026-02-15",
+   "date": "2027-02-14",
    "source": "WA",
    "nom_ext": "Hyundai Mitja Marató de Barcelona by Brooks",
    "score": 1.0
   },
   "Monaco Run|10KM": {
-   "date": "2026-02-15",
-   "source": "evenement"
+   "date": "2027-02-14",
+   "source": "WA",
+   "nom_ext": "Monaco Run 10km",
+   "score": 1.0
   },
   "Monaco Run|AUTRE": {
-   "date": "2026-02-15",
+   "date": "2027-02-14",
    "source": "evenement"
   },
   "Monaco Run|SEMI": {
-   "date": "2026-02-15",
-   "source": "WA",
-   "nom_ext": "MONACO RUN",
-   "score": 1.0
+   "date": "2027-02-14",
+   "source": "evenement"
   },
   "Montepio Meia Maratona Cascais|10KM": {
-   "date": "2026-02-01",
-   "source": "WA",
-   "nom_ext": "10K de Cascais",
-   "score": 0.672
+   "date": "2027-02-06",
+   "source": "evenement"
   },
   "Montepio Meia Maratona Cascais|5KM": {
-   "date": "2026-02-01",
+   "date": "2027-02-06",
    "source": "evenement"
   },
   "Montepio Meia Maratona Cascais|SEMI": {
-   "date": "2026-02-01",
+   "date": "2027-02-06",
    "source": "WA",
    "nom_ext": "Meia Maratona de Cascais",
    "score": 0.672
   },
-  "Movistar Madrid Medio Maraton|5KM": {
-   "date": "2026-03-22",
+  "Muscat Marathon|10KM": {
+   "date": "2027-01-29",
    "source": "evenement"
   },
-  "Movistar Madrid Medio Maraton|SEMI": {
-   "date": "2026-03-22",
-   "source": "WA",
-   "nom_ext": "Movistar Madrid Medio Maratón",
+  "Muscat Marathon|5KM": {
+   "date": "2027-01-29",
+   "source": "evenement"
+  },
+  "Muscat Marathon|AUTRE": {
+   "date": "2027-01-29",
+   "source": "evenement"
+  },
+  "Muscat Marathon|MARATHON": {
+   "date": "2027-01-29",
+   "source": "AIMS",
+   "nom_ext": "Muscat Marathon",
    "score": 1.0
   },
+  "Muscat Marathon|SEMI": {
+   "date": "2027-01-29",
+   "source": "evenement"
+  },
   "Münster Marathon|10KM": {
-   "date": "2026-09-13",
+   "date": "2027-09-12",
    "source": "evenement"
   },
   "Münster Marathon|MARATHON": {
-   "date": "2026-09-13",
+   "date": "2027-09-12",
    "source": "WA",
-   "nom_ext": "24. Volksbank-Münster-Marathon",
+   "nom_ext": "25. Volksbank-Münster-Marathon",
    "score": 0.928
   },
   "Münster Marathon|SEMI": {
-   "date": "2026-09-13",
+   "date": "2027-09-12",
    "source": "evenement"
   },
   "NMDC Hyderabad Marathon|10KM": {
-   "date": "2026-08-30",
+   "date": "2027-08-28",
    "source": "evenement"
   },
   "NMDC Hyderabad Marathon|5KM": {
-   "date": "2026-08-30",
+   "date": "2027-08-28",
    "source": "evenement"
   },
   "NMDC Hyderabad Marathon|MARATHON": {
-   "date": "2026-08-30",
-   "source": "WA",
-   "nom_ext": "NMDC Hyderabad Marathon",
+   "date": "2027-08-28",
+   "source": "AIMS",
+   "nom_ext": "NMDC Hyderabad Marathon powered by IDFC FIRST Bank",
    "score": 1.0
   },
   "NMDC Hyderabad Marathon|SEMI": {
-   "date": "2026-08-30",
+   "date": "2027-08-28",
    "source": "evenement"
   },
   "NN CPC Loop Den Haag|10KM": {
-   "date": "2026-03-15",
+   "date": "2027-03-14",
    "source": "evenement"
   },
   "NN CPC Loop Den Haag|5KM": {
-   "date": "2026-03-15",
+   "date": "2027-03-14",
    "source": "evenement"
   },
   "NN CPC Loop Den Haag|SEMI": {
-   "date": "2026-03-15",
+   "date": "2027-03-14",
    "source": "WA",
-   "nom_ext": "NN CPC Loop Den Haag Halve Marathon",
-   "score": 0.7
+   "nom_ext": "NN CPC Loop Den Haag",
+   "score": 1.0
   },
   "NN Marathon Rotterdam|10KM": {
-   "date": "2026-04-12",
+   "date": "2027-04-10",
    "source": "evenement"
   },
   "NN Marathon Rotterdam|AUTRE": {
-   "date": "2026-04-12",
+   "date": "2027-04-10",
    "source": "evenement"
   },
   "NN Marathon Rotterdam|MARATHON": {
-   "date": "2026-04-12",
-   "source": "WA",
+   "date": "2027-04-10",
+   "source": "AIMS",
    "nom_ext": "NN Marathon Rotterdam",
    "score": 1.0
   },
-  "NN Marathon The Hague|10KM": {
-   "date": "2026-11-01",
-   "source": "evenement"
-  },
-  "NN Marathon The Hague|5KM": {
-   "date": "2026-11-01",
-   "source": "evenement"
-  },
-  "NN Marathon The Hague|MARATHON": {
-   "date": "2026-11-01",
-   "source": "WA",
-   "nom_ext": "Marathon The Hague",
-   "score": 1.0
-  },
   "NN Maraton Warszawski|MARATHON": {
-   "date": "2026-09-27",
-   "source": "WA",
-   "nom_ext": "48th Warsaw Marathon",
+   "date": "2027-09-26",
+   "source": "AIMS",
+   "nom_ext": "49th Warsaw Marathon",
    "score": 1.0
-  },
-  "NN San Silvestre Vallecana|10KM": {
-   "date": "2026-12-31",
-   "source": "WA",
-   "nom_ext": "LXII Nationale-Nederlanden San Silvestre Vallecana",
-   "score": 0.89
   },
   "Nagoya Women's Marathon|MARATHON": {
-   "date": "2026-03-08",
+   "date": "2027-03-14",
    "source": "WA",
    "nom_ext": "Nagoya Women's Marathon",
    "score": 1.0
   },
-  "Nanjing Marathon|MARATHON": {
-   "date": "2026-11-22",
-   "source": "WA",
-   "nom_ext": "Nanjing Marathon",
-   "score": 1.0
-  },
-  "Nanning Marathon|MARATHON": {
-   "date": "2026-12-20",
-   "source": "WA",
-   "nom_ext": "Nanning Marathon",
-   "score": 1.0
-  },
   "Neapolis marathon|AUTRE": {
-   "date": "2026-10-18",
+   "date": "2027-10-24",
    "source": "evenement"
   },
   "Neapolis marathon|MARATHON": {
-   "date": "2026-10-18",
-   "source": "WA",
+   "date": "2027-10-24",
+   "source": "AIMS",
    "nom_ext": "Neapolis Marathon",
    "score": 1.0
   },
   "Neapolis marathon|SEMI": {
-   "date": "2026-10-18",
+   "date": "2027-10-24",
    "source": "evenement"
   },
   "New Delhi Marathon|10KM": {
-   "date": "2026-02-22",
+   "date": "2027-02-28",
    "source": "evenement"
   },
   "New Delhi Marathon|5KM": {
-   "date": "2026-02-22",
+   "date": "2027-02-28",
    "source": "evenement"
   },
   "New Delhi Marathon|MARATHON": {
-   "date": "2026-02-22",
-   "source": "WA",
+   "date": "2027-02-28",
+   "source": "AIMS",
    "nom_ext": "Cognizant New Delhi Marathon",
    "score": 0.846
   },
   "New Delhi Marathon|SEMI": {
-   "date": "2026-02-22",
+   "date": "2027-02-28",
    "source": "evenement"
   },
   "Nice Semi-Marathon International|10KM": {
-   "date": "2026-04-19",
+   "date": "2027-04-04",
    "source": "evenement"
   },
   "Nice Semi-Marathon International|5KM": {
-   "date": "2026-04-19",
+   "date": "2027-04-04",
    "source": "evenement"
   },
   "Nice Semi-Marathon International|SEMI": {
-   "date": "2026-04-19",
+   "date": "2027-04-04",
    "source": "WA",
    "nom_ext": "Semi-marathon International de Nice",
    "score": 1.0
   },
   "Nike Melbourne Marathon|MARATHON": {
-   "date": "2026-10-11",
-   "source": "WA",
-   "nom_ext": "Nike Melbourne Marathon Festival - Marathon",
+   "date": "2027-10-16",
+   "source": "AIMS",
+   "nom_ext": "Nike Melbourne Marathon Festival",
    "score": 1.0
   },
   "Nike Melbourne Marathon|SEMI": {
-   "date": "2026-10-11",
+   "date": "2027-10-16",
    "source": "evenement"
   },
   "Osaka Marathon|MARATHON": {
-   "date": "2026-02-22",
-   "source": "WA",
+   "date": "2027-02-28",
+   "source": "AIMS",
    "nom_ext": "Osaka Marathon",
    "score": 1.0
   },
   "Osterreichischer Frauenlauf|10KM": {
-   "date": "2026-05-31",
+   "date": "2027-06-06",
    "source": "WA",
    "nom_ext": "ASICS Österreichischer Frauenlauf",
    "score": 0.645
   },
-  "Osterreichischer Frauenlauf|5KM": {
-   "date": "2026-05-31",
-   "source": "evenement"
-  },
   "PKO Gdynia Half Marathon|SEMI": {
-   "date": "2026-04-25",
-   "source": "WA",
-   "nom_ext": "PKO Gdynia Half Marathlon",
+   "date": "2027-04-24",
+   "source": "AIMS",
+   "nom_ext": "PKO Gdynia Half Marathon",
    "score": 1.0
   },
-  "Paderborner Osterlauf|10KM": {
-   "date": "2026-04-04",
-   "source": "evenement"
-  },
-  "Paderborner Osterlauf|5KM": {
-   "date": "2026-04-04",
-   "source": "evenement"
-  },
-  "Paderborner Osterlauf|SEMI": {
-   "date": "2026-04-04",
-   "source": "WA",
-   "nom_ext": "Paderborner Osterlauf",
-   "score": 0.65
-  },
   "Padova marathon|10KM": {
-   "date": "2026-04-26",
+   "date": "2027-04-18",
    "source": "evenement"
   },
   "Padova marathon|MARATHON": {
-   "date": "2026-04-26",
-   "source": "WA",
+   "date": "2027-04-18",
+   "source": "AIMS",
    "nom_ext": "Padova Marathon",
    "score": 1.0
   },
   "Padova marathon|SEMI": {
-   "date": "2026-04-26",
+   "date": "2027-04-18",
    "source": "WA",
-   "nom_ext": "Padova Half Marathon",
+   "nom_ext": "Padova Marathon - Padova Half Marathon",
    "score": 1.0
   },
+  "Palma Marathon Mallorca|10KM": {
+   "date": "2027-10-17",
+   "source": "evenement"
+  },
+  "Palma Marathon Mallorca|MARATHON": {
+   "date": "2027-10-17",
+   "source": "AIMS",
+   "nom_ext": "TUI Palma Marathon Mallorca",
+   "score": 0.878
+  },
+  "Palma Marathon Mallorca|SEMI": {
+   "date": "2027-10-17",
+   "source": "evenement"
+  },
   "Peak Lake Garda 42|MARATHON": {
-   "date": "2026-04-12",
+   "date": "2027-04-11",
    "source": "WA",
    "nom_ext": "Lake Garda 42",
    "score": 0.645
   },
   "Peak Lake Garda 42|SEMI": {
-   "date": "2026-04-12",
-   "source": "WA",
-   "nom_ext": "Lake Garda 42 Half Marathon",
-   "score": 0.695
+   "date": "2027-04-11",
+   "source": "evenement"
   },
-  "Placentia half marathon|SEMI": {
-   "date": "2026-05-10",
-   "source": "WA",
-   "nom_ext": "29^ Placentia Half Marathon",
-   "score": 0.7
+  "Phuket marathon|10KM": {
+   "date": "2027-06-12",
+   "source": "evenement"
+  },
+  "Phuket marathon|5KM": {
+   "date": "2027-06-12",
+   "source": "evenement"
+  },
+  "Phuket marathon|MARATHON": {
+   "date": "2027-06-12",
+   "source": "AIMS",
+   "nom_ext": "Laguna Phuket Marathon",
+   "score": 0.922
+  },
+  "Phuket marathon|SEMI": {
+   "date": "2027-06-12",
+   "source": "evenement"
   },
   "Poseidon Athens Half Marathon|SEMI": {
-   "date": "2026-03-08",
+   "date": "2027-03-07",
    "source": "WA",
    "nom_ext": "Athens Half Marathon",
    "score": 0.661
   },
   "Powerade Milano Half Marathon|10KM": {
-   "date": "2026-11-22",
+   "date": "2027-11-28",
    "source": "evenement"
   },
   "Powerade Milano Half Marathon|SEMI": {
-   "date": "2026-11-22",
-   "source": "WA",
-   "nom_ext": "Milano Half Marathon",
+   "date": "2027-11-28",
+   "source": "AIMS",
+   "nom_ext": "Powerade Milano Half Marathon",
    "score": 1.0
   },
   "Prague International Marathon|MARATHON": {
-   "date": "2026-05-03",
+   "date": "2027-05-02",
    "source": "WA",
    "nom_ext": "Vodafone Prague Marathon",
    "score": 1.0
   },
   "Prom'Classique|10KM": {
-   "date": "2026-01-04",
+   "date": "2027-01-10",
    "source": "WA",
    "nom_ext": "Prom'Classic",
    "score": 0.631
   },
-  "Quebec City Marathon|10KM": {
-   "date": "2026-10-04",
-   "source": "evenement"
-  },
-  "Quebec City Marathon|5KM": {
-   "date": "2026-10-04",
-   "source": "evenement"
-  },
-  "Quebec City Marathon|MARATHON": {
-   "date": "2026-10-04",
-   "source": "WA",
-   "nom_ext": "Marathon Beneva de Québec",
-   "score": 1.0
-  },
-  "Quebec City Marathon|SEMI": {
-   "date": "2026-10-04",
-   "source": "evenement"
-  },
   "Ras Al Khaimah Half Marathon|SEMI": {
-   "date": "2026-02-14",
-   "source": "WA",
-   "nom_ext": "Ras Al Khaimah Half Marathon",
+   "date": "2027-01-30",
+   "source": "AIMS",
+   "nom_ext": "Ras al Khaimah Half Marathon",
    "score": 1.0
-  },
-  "Renascenca Fatima Half Marathon|10KM": {
-   "date": "2026-03-29",
-   "source": "evenement"
-  },
-  "Renascenca Fatima Half Marathon|SEMI": {
-   "date": "2026-03-29",
-   "source": "WA",
-   "nom_ext": "Fátima Half Marathon",
-   "score": 0.672
   },
   "Riyadh Marathon|MARATHON": {
-   "date": "2026-01-31",
+   "date": "2027-02-06",
    "source": "WA",
    "nom_ext": "Riyadh Marathon",
    "score": 1.0
   },
   "Riyadh Marathon|SEMI": {
-   "date": "2026-01-31",
+   "date": "2027-02-06",
    "source": "WA",
    "nom_ext": "Riyadh Half Marathon",
    "score": 1.0
   },
   "Romeo & Giuletta Run Half marathon|AUTRE": {
-   "date": "2026-02-15",
+   "date": "2027-02-14",
    "source": "evenement"
   },
   "Romeo & Giuletta Run Half marathon|SEMI": {
-   "date": "2026-02-15",
+   "date": "2027-02-14",
    "source": "WA",
    "nom_ext": "Romeo & Giulietta Run Half Marathon",
    "score": 0.7
   },
+  "Route du Louvre|10KM": {
+   "date": "2027-05-09",
+   "source": "evenement"
+  },
+  "Route du Louvre|5KM": {
+   "date": "2027-05-09",
+   "source": "evenement"
+  },
+  "Route du Louvre|AUTRE": {
+   "date": "2027-05-09",
+   "source": "evenement"
+  },
+  "Route du Louvre|MARATHON": {
+   "date": "2027-05-09",
+   "source": "WA",
+   "nom_ext": "La Route du Louvre",
+   "score": 1.0
+  },
   "Royal Victoria Marathon|5KM": {
-   "date": "2026-10-11",
+   "date": "2027-10-10",
    "source": "evenement"
   },
   "Royal Victoria Marathon|AUTRE": {
-   "date": "2026-10-11",
+   "date": "2027-10-10",
    "source": "evenement"
   },
   "Royal Victoria Marathon|MARATHON": {
-   "date": "2026-10-11",
-   "source": "WA",
+   "date": "2027-10-10",
+   "source": "AIMS",
    "nom_ext": "Royal Victoria Marathon",
    "score": 1.0
   },
   "Royal Victoria Marathon|SEMI": {
-   "date": "2026-10-11",
-   "source": "WA",
-   "nom_ext": "Royal Victoria Marathon - Half Marathon",
+   "date": "2027-10-10",
+   "source": "evenement"
+  },
+  "SPAR Budapest Marathon|5KM": {
+   "date": "2027-10-09",
+   "source": "evenement"
+  },
+  "SPAR Budapest Marathon|AUTRE": {
+   "date": "2027-10-09",
+   "source": "evenement"
+  },
+  "SPAR Budapest Marathon|MARATHON": {
+   "date": "2027-10-09",
+   "source": "AIMS",
+   "nom_ext": "42nd SPAR Budapest Marathon",
    "score": 1.0
   },
-  "SCO Kunming Marathon|MARATHON": {
-   "date": "2026-12-06",
-   "source": "WA",
-   "nom_ext": "SCO Kunming Marathon",
-   "score": 1.0
+  "SPAR Budapest Marathon|SEMI": {
+   "date": "2027-10-09",
+   "source": "evenement"
   },
   "Samarkand Marathon|MARATHON": {
-   "date": "2026-11-08",
-   "source": "WA",
+   "date": "2027-11-13",
+   "source": "AIMS",
    "nom_ext": "Samarkand Marathon",
    "score": 1.0
   },
-  "San Antonio Marathon|MARATHON": {
-   "date": "2026-12-04",
-   "source": "WA",
-   "nom_ext": "San Antonio Marathon",
-   "score": 0.7
+  "Sarmang Dehradun Marathon|10KM": {
+   "date": "2027-10-03",
+   "source": "evenement"
   },
-  "Sanlam Cape Town Marathon|MARATHON": {
-   "date": "2026-05-24",
-   "source": "WA",
-   "nom_ext": "Cape Town City Marathon",
-   "score": 0.696
+  "Sarmang Dehradun Marathon|5KM": {
+   "date": "2027-10-03",
+   "source": "evenement"
   },
-  "Sao Silvestre de Lisboa|10KM": {
-   "date": "2026-12-26",
-   "source": "WA",
-   "nom_ext": "São Silvestre de Lisboa",
+  "Sarmang Dehradun Marathon|AUTRE": {
+   "date": "2027-10-03",
+   "source": "evenement"
+  },
+  "Sarmang Dehradun Marathon|MARATHON": {
+   "date": "2027-10-03",
+   "source": "AIMS",
+   "nom_ext": "Sarmang Dehradun Marathon",
    "score": 1.0
   },
-  "Semi-Marathon de Boulogne-Billancourt|SEMI": {
-   "date": "2026-11-15",
-   "source": "WA",
-   "nom_ext": "Semi-Marathon de Boulogne-Billancourt",
-   "score": 1.0
+  "Sarmang Dehradun Marathon|SEMI": {
+   "date": "2027-10-03",
+   "source": "evenement"
   },
   "Seoul Marathon|MARATHON": {
-   "date": "2026-03-15",
+   "date": "2027-03-21",
    "source": "WA",
    "nom_ext": "Seoul Marathon",
    "score": 1.0
   },
-  "Shanghai Marathon|MARATHON": {
-   "date": "2026-12-06",
-   "source": "WA",
-   "nom_ext": "Shanghai Marathon",
-   "score": 1.0
-  },
   "Shanghai Yangtze River Half Marathon|SEMI": {
-   "date": "2026-03-15",
+   "date": "2027-03-21",
    "source": "WA",
    "nom_ext": "Shanghai Half Marathon",
    "score": 0.598
   },
-  "Sharqiyah International Race|5KM": {
-   "date": "2026-12-12",
-   "source": "WA",
-   "nom_ext": "Sharqiyah International Race - 5km",
-   "score": 0.7
-  },
-  "Sharqiyah International Race|AUTRE": {
-   "date": "2026-12-12",
-   "source": "evenement"
-  },
-  "Sharqiyah International Race|SEMI": {
-   "date": "2026-12-12",
-   "source": "WA",
-   "nom_ext": "Sharqiyah International Race - Half Marathon",
-   "score": 0.7
-  },
-  "Shenyang Marathon|MARATHON": {
-   "date": "2026-09-06",
-   "source": "WA",
-   "nom_ext": "Shenyang Marathon",
-   "score": 1.0
-  },
   "Shenzhen Marathon|MARATHON": {
-   "date": "2026-12-06",
-   "source": "WA",
+   "date": "2027-12-05",
+   "source": "AIMS",
    "nom_ext": "Shenzhen Marathon",
    "score": 1.0
   },
   "Split Marathon|10KM": {
-   "date": "2026-02-14",
+   "date": "2027-02-14",
    "source": "evenement"
   },
   "Split Marathon|MARATHON": {
-   "date": "2026-02-14",
-   "source": "WA",
+   "date": "2027-02-14",
+   "source": "AIMS",
    "nom_ext": "Split Marathon",
    "score": 1.0
   },
   "Split Marathon|SEMI": {
-   "date": "2026-02-14",
-   "source": "WA",
-   "nom_ext": "Split Half Marathon & 10km & 5km",
-   "score": 1.0
-  },
-  "Standard Chartered Dubai Marathon|MARATHON": {
-   "date": "2026-02-01",
-   "source": "WA",
-   "nom_ext": "Dubai Marathon",
-   "score": 1.0
-  },
-  "Standard Chartered Hong Kong Marathon|10KM": {
-   "date": "2026-01-18",
+   "date": "2027-02-14",
    "source": "evenement"
   },
+  "Standard Chartered Hong Kong Marathon|10KM": {
+   "date": "2027-01-17",
+   "source": "WA",
+   "nom_ext": "Standard Chartered Hong Kong Marathon 10km",
+   "score": 1.0
+  },
   "Standard Chartered Hong Kong Marathon|MARATHON": {
-   "date": "2026-01-18",
+   "date": "2027-01-17",
    "source": "WA",
    "nom_ext": "Standard Chartered Hong Kong Marathon",
    "score": 1.0
   },
   "Standard Chartered Hong Kong Marathon|SEMI": {
-   "date": "2026-01-18",
+   "date": "2027-01-17",
    "source": "WA",
-   "nom_ext": "Standard Chartered Hong Kong Marathon 10km & Half Marathon",
+   "nom_ext": "Standard Chartered Hong Kong Half Marathon",
    "score": 1.0
   },
-  "Standard Chartered KL Marathon|10KM": {
-   "date": "2026-10-04",
-   "source": "evenement"
-  },
-  "Standard Chartered KL Marathon|MARATHON": {
-   "date": "2026-10-04",
+  "Stavanger Marathon|MARATHON": {
+   "date": "2027-08-28",
    "source": "WA",
-   "nom_ext": "Kuala Lumpur Standard Chartered Marathon",
-   "score": 0.571
-  },
-  "Standard Chartered KL Marathon|SEMI": {
-   "date": "2026-10-04",
-   "source": "WA",
-   "nom_ext": "Kuala Lumpur Standard Chartered Marathon - Half Marathon & 10K",
-   "score": 0.571
+   "nom_ext": "Stavanger Marathon",
+   "score": 1.0
   },
   "Stockholm Marathon|MARATHON": {
-   "date": "2026-05-30",
-   "source": "WA",
+   "date": "2027-05-29",
+   "source": "AIMS",
    "nom_ext": "adidas Stockholm Marathon",
    "score": 1.0
   },
-  "Stramilano|10KM": {
-   "date": "2026-05-03",
-   "source": "evenement"
-  },
-  "Stramilano|5KM": {
-   "date": "2026-05-03",
-   "source": "evenement"
-  },
-  "Stramilano|SEMI": {
-   "date": "2026-05-03",
-   "source": "WA",
-   "nom_ext": "Stramilano Half Marathon",
-   "score": 1.0
-  },
-  "Sunshine coast Marathon Festival|10KM": {
-   "date": "2026-08-02",
-   "source": "WA",
-   "nom_ext": "Sunshine Coast Marathon Festival - 10K & 5K",
-   "score": 0.7
-  },
-  "Sunshine coast Marathon Festival|5KM": {
-   "date": "2026-08-02",
-   "source": "evenement"
-  },
-  "Sunshine coast Marathon Festival|SEMI": {
-   "date": "2026-08-02",
-   "source": "evenement"
-  },
   "Swedbank Tallinna maraton|10KM": {
-   "date": "2026-09-12",
-   "source": "WA",
-   "nom_ext": "Tallinn Marathon 10 km",
-   "score": 1.0
+   "date": "2027-09-11",
+   "source": "evenement"
+  },
+  "Swedbank Tallinna maraton|5KM": {
+   "date": "2027-09-11",
+   "source": "evenement"
+  },
+  "Swedbank Tallinna maraton|AUTRE": {
+   "date": "2027-09-11",
+   "source": "evenement"
   },
   "Swedbank Tallinna maraton|MARATHON": {
-   "date": "2026-09-13",
-   "source": "WA",
-   "nom_ext": "Tallinn Marathon",
-   "score": 1.0
+   "date": "2027-09-11",
+   "source": "evenement"
   },
   "Swedbank Tallinna maraton|SEMI": {
-   "date": "2026-09-12",
+   "date": "2027-09-11",
    "source": "WA",
    "nom_ext": "Tallinn Half Marathon",
    "score": 1.0
   },
   "TCS Amsterdam Marathon|AUTRE": {
-   "date": "2026-10-18",
+   "date": "2027-10-30",
    "source": "evenement"
   },
   "TCS Amsterdam Marathon|MARATHON": {
-   "date": "2026-10-18",
-   "source": "WA",
+   "date": "2027-10-30",
+   "source": "AIMS",
    "nom_ext": "TCS Amsterdam Marathon",
    "score": 1.0
   },
   "TCS Amsterdam Marathon|SEMI": {
-   "date": "2026-10-18",
-   "source": "WA",
-   "nom_ext": "Mizuno Amsterdam Half Marathon",
-   "score": 1.0
+   "date": "2027-10-30",
+   "source": "evenement"
   },
   "TCS London Marathon|MARATHON": {
-   "date": "2026-04-26",
+   "date": "2027-04-24",
    "source": "WA",
    "nom_ext": "TCS London Marathon",
    "score": 1.0
   },
   "TCS New York City Marathon|MARATHON": {
-   "date": "2026-11-01",
+   "date": "2027-11-07",
    "source": "WA",
    "nom_ext": "TCS New York City Marathon",
    "score": 1.0
   },
   "TCS Sydney Marathon presented by ASICS|MARATHON": {
-   "date": "2026-08-30",
+   "date": "2027-08-29",
    "source": "WA",
-   "nom_ext": "TCS Sydney Marathon Presented by ASICS",
+   "nom_ext": "Sydney Marathon",
    "score": 1.0
   },
   "TCS Toronto Waterfront Marathon|MARATHON": {
-   "date": "2026-10-18",
-   "source": "WA",
+   "date": "2027-10-16",
+   "source": "AIMS",
    "nom_ext": "TCS Toronto Waterfront Marathon",
    "score": 1.0
   },
   "TCS Toronto Waterfront Marathon|SEMI": {
-   "date": "2026-10-18",
-   "source": "WA",
-   "nom_ext": "TCS Toronto Waterfront Half Marathon",
-   "score": 1.0
-  },
-  "TCS World 10K Bengaluru|10KM": {
-   "date": "2026-04-26",
-   "source": "WA",
-   "nom_ext": "TCS World 10K Bengaluru",
-   "score": 1.0
+   "date": "2027-10-16",
+   "source": "evenement"
   },
   "Taipei Marathon|MARATHON": {
-   "date": "2026-12-20",
+   "date": "2027-12-19",
    "source": "WA",
    "nom_ext": "Taipei Marathon",
    "score": 1.0
   },
   "Taipei Marathon|SEMI": {
-   "date": "2026-12-20",
-   "source": "WA",
-   "nom_ext": "Taipei Half Marathon",
-   "score": 1.0
+   "date": "2027-12-19",
+   "source": "evenement"
   },
   "Taiyuan Marathon|MARATHON": {
-   "date": "2026-09-27",
+   "date": "2027-09-19",
    "source": "WA",
    "nom_ext": "Taiyuan Marathon",
    "score": 1.0
   },
   "Tamarack Ottawa Race week end|10KM": {
-   "date": "2026-05-23",
-   "source": "WA",
-   "nom_ext": "Ottawa 10K",
-   "score": 1.0
+   "date": "2027-05-29",
+   "source": "evenement"
+  },
+  "Tamarack Ottawa Race week end|5KM": {
+   "date": "2027-05-29",
+   "source": "evenement"
   },
   "Tamarack Ottawa Race week end|MARATHON": {
-   "date": "2026-05-24",
-   "source": "WA",
-   "nom_ext": "Tartan Ottawa International Marathon",
-   "score": 0.913
+   "date": "2027-05-29",
+   "source": "AIMS",
+   "nom_ext": "Tamarack Ottawa Race Weekend",
+   "score": 1.0
+  },
+  "Tamarack Ottawa Race week end|SEMI": {
+   "date": "2027-05-29",
+   "source": "evenement"
   },
   "Tata Mumbai Marathon|MARATHON": {
-   "date": "2026-01-18",
+   "date": "2027-01-17",
    "source": "WA",
    "nom_ext": "Tata Mumbai Marathon",
    "score": 1.0
   },
   "Tata Mumbai Marathon|SEMI": {
-   "date": "2026-01-18",
+   "date": "2027-01-17",
    "source": "evenement"
   },
-  "Termal Bologna Marathon|5KM": {
-   "date": "2026-03-01",
-   "source": "evenement"
-  },
-  "Termal Bologna Marathon|AUTRE": {
-   "date": "2026-03-01",
-   "source": "evenement"
-  },
-  "Termal Bologna Marathon|MARATHON": {
-   "date": "2026-03-01",
-   "source": "WA",
-   "nom_ext": "Bologna Marathon",
-   "score": 0.672
-  },
-  "Termal Bologna Marathon|SEMI": {
-   "date": "2026-03-01",
-   "source": "evenement"
-  },
-  "Tjejmilen|10KM": {
-   "date": "2026-09-05",
-   "source": "WA",
-   "nom_ext": "Tjejmilen",
-   "score": 1.0
-  },
-  "Tjejmilen|AUTRE": {
-   "date": "2026-09-05",
-   "source": "evenement"
-  },
-  "Tokyo Legacy Half Marathon|SEMI": {
-   "date": "2026-10-18",
-   "source": "WA",
-   "nom_ext": "Tokyo Legacy Half Marathon 2026",
+  "Tokushima Marathon|MARATHON": {
+   "date": "2027-03-14",
+   "source": "AIMS",
+   "nom_ext": "Tokushima Marathon",
    "score": 1.0
   },
   "Tokyo Marathon|MARATHON": {
-   "date": "2026-03-01",
+   "date": "2027-03-07",
    "source": "WA",
    "nom_ext": "Tokyo Marathon",
    "score": 1.0
   },
   "Toronto Marathon|10KM": {
-   "date": "2026-04-18",
-   "source": "WA",
-   "nom_ext": "Under Armour Toronto 10K",
-   "score": 1.0
+   "date": "2027-05-02",
+   "source": "evenement"
   },
-  "Toyota Amazing Thailand Bangkok Marathon|10KM": {
-   "date": "2026-11-29",
-   "source": "WA",
-   "nom_ext": "Amazing Thailand Marathon Bangkok 10k - Official Bangkok Capital City Marathon",
-   "score": 1.0
+  "Toronto Marathon|5KM": {
+   "date": "2027-05-02",
+   "source": "evenement"
   },
-  "Toyota Amazing Thailand Bangkok Marathon|MARATHON": {
-   "date": "2026-11-29",
-   "source": "WA",
-   "nom_ext": "Amazing Thailand Marathon Bangkok - Official Bangkok Capital City Marathon",
-   "score": 1.0
+  "Toronto Marathon|MARATHON": {
+   "date": "2027-05-02",
+   "source": "evenement"
   },
-  "Toyota Amazing Thailand Bangkok Marathon|SEMI": {
-   "date": "2026-11-28",
-   "source": "WA",
-   "nom_ext": "Amazing Thailand Marathon Bangkok 21k - Official Bangkok Capital City Marathon",
+  "Toronto Marathon|SEMI": {
+   "date": "2027-05-02",
+   "source": "AIMS",
+   "nom_ext": "Toronto Marathon, Half Marathon, 10k, 5k",
    "score": 1.0
   },
   "Trento Running Festival|10KM": {
-   "date": "2026-09-27",
+   "date": "2027-09-26",
    "source": "evenement"
   },
   "Trento Running Festival|SEMI": {
-   "date": "2026-09-27",
-   "source": "WA",
+   "date": "2027-09-26",
+   "source": "AIMS",
    "nom_ext": "Trento Half Marathon",
-   "score": 0.7
-  },
-  "Uniper Marathon de Düsseldorf|MARATHON": {
-   "date": "2026-04-26",
-   "source": "WA",
-   "nom_ext": "Uniper Düsseldorf Marathon",
    "score": 1.0
   },
-  "Uniper Marathon de Düsseldorf|SEMI": {
-   "date": "2026-04-26",
-   "source": "WA",
-   "nom_ext": "Uniper Düsseldorf Half Marathon",
+  "UST Trivandrum Marathon|10KM": {
+   "date": "2027-11-14",
+   "source": "evenement"
+  },
+  "UST Trivandrum Marathon|5KM": {
+   "date": "2027-11-14",
+   "source": "evenement"
+  },
+  "UST Trivandrum Marathon|MARATHON": {
+   "date": "2027-11-14",
+   "source": "AIMS",
+   "nom_ext": "Ust Trivandrum Marathon",
    "score": 1.0
+  },
+  "UST Trivandrum Marathon|SEMI": {
+   "date": "2027-11-14",
+   "source": "evenement"
   },
   "United Airlines NYC Half|SEMI": {
-   "date": "2026-03-15",
+   "date": "2027-03-21",
    "source": "WA",
    "nom_ext": "United Airlines NYC Half",
    "score": 1.0
   },
-  "Utrecht Marathon|10KM": {
-   "date": "2026-05-31",
-   "source": "evenement"
-  },
   "Utrecht Marathon|MARATHON": {
-   "date": "2026-05-31",
+   "date": "2027-06-23",
    "source": "WA",
-   "nom_ext": "Hipro Utrecht Marathon",
-   "score": 1.0
-  },
-  "Utrecht Marathon|SEMI": {
-   "date": "2026-05-31",
-   "source": "WA",
-   "nom_ext": "Hipro Utrecht Half Marathon & 10km",
+   "nom_ext": "Utrecht Marathon",
    "score": 1.0
   },
   "Valencia Half Marathon Trinidad Alfonso Zurich|SEMI": {
-   "date": "2026-10-25",
+   "date": "2027-10-24",
    "source": "WA",
-   "nom_ext": "Medio Marathon Valencia Trinidad Alfonso Zurich",
-   "score": 1.0
+   "nom_ext": "Medio Maratón Valencia Trinidad Alfonso",
+   "score": 0.919
   },
   "Valencia Marathon Trinidad Alfonso Zurich|MARATHON": {
-   "date": "2026-12-06",
+   "date": "2027-12-05",
    "source": "WA",
-   "nom_ext": "Maratón Valencia Trinidad Alfonso Zurich",
-   "score": 1.0
-  },
-  "Vancouver Sun Run|10KM": {
-   "date": "2026-04-19",
-   "source": "WA",
-   "nom_ext": "Vancouver Sun Run",
+   "nom_ext": "Marathon Valencia Trinidad Alfonso Zurich",
    "score": 1.0
   },
   "Vedanta Delhi Half|SEMI": {
-   "date": "2026-10-18",
-   "source": "WA",
+   "date": "2027-10-17",
+   "source": "AIMS",
    "nom_ext": "Vedanta Delhi Half Marathon",
    "score": 1.0
   },
+  "Vedanta Zinc City Half Marathon|10KM": {
+   "date": "2027-09-05",
+   "source": "evenement"
+  },
+  "Vedanta Zinc City Half Marathon|5KM": {
+   "date": "2027-09-05",
+   "source": "evenement"
+  },
+  "Vedanta Zinc City Half Marathon|SEMI": {
+   "date": "2027-09-05",
+   "source": "AIMS",
+   "nom_ext": "Vedanta Zinc City Half Marathon",
+   "score": 1.0
+  },
   "Venloop|10KM": {
-   "date": "2026-03-29",
+   "date": "2027-03-21",
    "source": "evenement"
   },
   "Venloop|5KM": {
-   "date": "2026-03-29",
+   "date": "2027-03-21",
    "source": "evenement"
   },
   "Venloop|SEMI": {
-   "date": "2026-03-29",
+   "date": "2027-03-21",
    "source": "WA",
    "nom_ext": "Arrow Venloop",
    "score": 1.0
   },
   "Vienna City Marathon|MARATHON": {
-   "date": "2026-04-19",
+   "date": "2027-04-18",
    "source": "WA",
    "nom_ext": "Vienna City Marathon",
    "score": 1.0
   },
   "Vienna City Marathon|SEMI": {
-   "date": "2026-04-19",
+   "date": "2027-04-18",
    "source": "WA",
    "nom_ext": "Vienna City Marathon Wiener Städtische Halbmarathon",
    "score": 1.0
   },
-  "Vilniaus Maratonas|10KM": {
-   "date": "2026-09-13",
-   "source": "evenement"
-  },
-  "Vilniaus Maratonas|5KM": {
-   "date": "2026-09-13",
-   "source": "evenement"
-  },
-  "Vilniaus Maratonas|MARATHON": {
-   "date": "2026-09-13",
-   "source": "WA",
-   "nom_ext": "Swedbank Vilnius Marathon",
-   "score": 0.667
-  },
-  "Vilniaus Maratonas|SEMI": {
-   "date": "2026-09-13",
-   "source": "WA",
-   "nom_ext": "Swedbank Vilnius Marathon - Half Marathon, 10K & 5K",
-   "score": 0.667
-  },
   "Warsaw Half Marathon|SEMI": {
-   "date": "2026-03-22",
-   "source": "WA",
-   "nom_ext": "20th Warsaw Half Marathon",
+   "date": "2027-03-14",
+   "source": "AIMS",
+   "nom_ext": "21st Warsaw Half Marathon",
    "score": 1.0
   },
+  "Waterford Viking Marathon|10KM": {
+   "date": "2027-06-20",
+   "source": "evenement"
+  },
+  "Waterford Viking Marathon|MARATHON": {
+   "date": "2027-06-20",
+   "source": "AIMS",
+   "nom_ext": "Waterford Viking Marathon",
+   "score": 1.0
+  },
+  "Waterford Viking Marathon|SEMI": {
+   "date": "2027-06-20",
+   "source": "evenement"
+  },
   "White marble marathon|AUTRE": {
-   "date": "2026-02-15",
+   "date": "2027-02-14",
    "source": "evenement"
   },
   "White marble marathon|MARATHON": {
-   "date": "2026-02-15",
+   "date": "2027-02-14",
    "source": "WA",
    "nom_ext": "White Marble Marathon",
    "score": 0.7
   },
   "White marble marathon|SEMI": {
-   "date": "2026-02-15",
-   "source": "WA",
-   "nom_ext": "White Marble Half Marathon & 10km",
-   "score": 0.7
+   "date": "2027-02-14",
+   "source": "evenement"
   },
-  "Wizz Air Rome Half Marathon by Brooks|SEMI": {
-   "date": "2026-10-18",
-   "source": "WA",
-   "nom_ext": "Wizz Air Rome Half Marathon",
+  "Wizz Air Budapest Half marathon|10KM": {
+   "date": "2027-09-05",
+   "source": "evenement"
+  },
+  "Wizz Air Budapest Half marathon|AUTRE": {
+   "date": "2027-09-05",
+   "source": "evenement"
+  },
+  "Wizz Air Budapest Half marathon|SEMI": {
+   "date": "2027-09-05",
+   "source": "AIMS",
+   "nom_ext": "42nd Wizz Air Budapest Half Marathon",
    "score": 1.0
   },
+  "Wizz Air Napoca Marathon|MARATHON": {
+   "date": "2027-04-11",
+   "source": "AIMS",
+   "nom_ext": "Wizz Air Cluj-Napoca Marathon",
+   "score": 0.929
+  },
   "Wizz Air Sofia Marathon|10KM": {
-   "date": "2026-10-11",
+   "date": "2027-10-09",
    "source": "evenement"
   },
   "Wizz Air Sofia Marathon|5KM": {
-   "date": "2026-10-11",
+   "date": "2027-10-09",
    "source": "evenement"
   },
   "Wizz Air Sofia Marathon|MARATHON": {
-   "date": "2026-10-11",
-   "source": "WA",
+   "date": "2027-10-09",
+   "source": "AIMS",
    "nom_ext": "Wizz Air Sofia Marathon",
    "score": 1.0
   },
   "Wizz Air Sofia Marathon|SEMI": {
-   "date": "2026-10-11",
-   "source": "WA",
-   "nom_ext": "Wizz Air Sofia Half Marathon",
-   "score": 1.0
-  },
-  "Wizz Air Venice Marathon|10KM": {
-   "date": "2026-10-25",
+   "date": "2027-10-09",
    "source": "evenement"
   },
-  "Wizz Air Venice Marathon|MARATHON": {
-   "date": "2026-10-25",
-   "source": "evenement"
-  },
-  "Wizz Air Venice Marathon|SEMI": {
-   "date": "2026-10-25",
-   "source": "WA",
-   "nom_ext": "Venice Half Marathon",
+  "Women's Race|5KM": {
+   "date": "2027-04-11",
+   "source": "AIMS",
+   "nom_ext": "TS Women Run",
    "score": 1.0
-  },
-  "Wizz Air Warsaw Praski Night Half Marathon|SEMI": {
-   "date": "2026-09-05",
-   "source": "WA",
-   "nom_ext": "11. Wizz Air Warsaw Praski Night Half Marathon",
-   "score": 1.0
-  },
-  "World 25K Kolkata|10KM": {
-   "date": "2026-12-20",
-   "source": "evenement"
-  },
-  "World 25K Kolkata|AUTRE": {
-   "date": "2026-12-20",
-   "source": "WA",
-   "nom_ext": "Tata Steel World 25K Kolkata",
-   "score": 1.0
-  },
-  "Wuhan Marathon|MARATHON": {
-   "date": "2026-03-22",
-   "source": "WA",
-   "nom_ext": "Bank of China Wuhan Marathon",
-   "score": 1.0
-  },
-  "Wuhan Marathon|SEMI": {
-   "date": "2026-03-22",
-   "source": "evenement"
   },
   "Wuxi Marathon|MARATHON": {
-   "date": "2026-03-22",
+   "date": "2027-03-14",
    "source": "WA",
    "nom_ext": "Wuxi Marathon",
    "score": 1.0
   },
   "Wuxi Marathon|SEMI": {
-   "date": "2026-03-22",
+   "date": "2027-03-14",
    "source": "evenement"
   },
-  "Xinyu Fairy Lake Marathon|10KM": {
-   "date": "2026-11-08",
+  "Würzburg marathon|10KM": {
+   "date": "2027-05-23",
    "source": "evenement"
   },
-  "Xinyu Fairy Lake Marathon|5KM": {
-   "date": "2026-11-08",
-   "source": "evenement"
+  "Würzburg marathon|MARATHON": {
+   "date": "2027-05-23",
+   "source": "AIMS",
+   "nom_ext": "WVV Marathon Wuerzburg",
+   "score": 0.725
   },
-  "Xinyu Fairy Lake Marathon|MARATHON": {
-   "date": "2026-11-08",
-   "source": "WA",
-   "nom_ext": "Xinyu fairy lake marathon",
-   "score": 1.0
-  },
-  "Xinyu Fairy Lake Marathon|SEMI": {
-   "date": "2026-11-08",
+  "Würzburg marathon|SEMI": {
+   "date": "2027-05-23",
    "source": "evenement"
   },
   "Yangzhou Half Marathon|SEMI": {
-   "date": "2026-03-29",
+   "date": "2027-03-28",
    "source": "WA",
    "nom_ext": "Yangzhou Half Marathon",
    "score": 1.0
   },
   "Yellow River Estuary Dongying Marathon|MARATHON": {
-   "date": "2026-10-18",
+   "date": "2027-10-17",
    "source": "WA",
    "nom_ext": "Yellow River Estuary Dongying Marathon",
    "score": 1.0
   },
   "Zagreb Marathon|10KM": {
-   "date": "2026-10-11",
+   "date": "2027-10-10",
    "source": "evenement"
   },
   "Zagreb Marathon|MARATHON": {
-   "date": "2026-10-11",
-   "source": "WA",
-   "nom_ext": "34th Zagreb Powerade Marathon",
-   "score": 1.0
-  },
-  "Zagreb Marathon|SEMI": {
-   "date": "2026-10-11",
-   "source": "WA",
-   "nom_ext": "Zagreb Half Marathon & Garmin 10K",
-   "score": 1.0
-  },
-  "Zevenheuvelenloop|AUTRE": {
-   "date": "2026-11-15",
-   "source": "WA",
-   "nom_ext": "Garmin Zevenheuvelenloop",
-   "score": 1.0
-  },
-  "Zurich Marathon|10KM": {
-   "date": "2026-04-12",
+   "date": "2027-10-10",
    "source": "evenement"
   },
-  "Zurich Marathon|MARATHON": {
-   "date": "2026-04-12",
-   "source": "WA",
-   "nom_ext": "Zürich Marathon",
-   "score": 1.0
-  },
-  "Zurich Marathon|SEMI": {
-   "date": "2026-04-12",
-   "source": "WA",
-   "nom_ext": "Zürich Marathon - Half Marathon & 10K",
+  "Zagreb Marathon|SEMI": {
+   "date": "2027-10-10",
+   "source": "AIMS",
+   "nom_ext": "Zagreb Marathon, Half and 10K",
    "score": 1.0
   },
   "Zurich Marató de Barcelona|MARATHON": {
-   "date": "2026-03-15",
-   "source": "WA",
-   "nom_ext": "Zurich Marató de Barcelona",
+   "date": "2027-03-14",
+   "source": "AIMS",
+   "nom_ext": "Zurich MaratÃ³ de Barcelona",
    "score": 1.0
   },
   "Zurich Maratón de Sevilla|MARATHON": {
-   "date": "2026-02-15",
+   "date": "2027-02-21",
    "source": "WA",
    "nom_ext": "Zurich Maratón Sevilla",
    "score": 1.0
   },
   "Zurich Rock 'n' Roll Running Series Madrid|10KM": {
-   "date": "2026-04-26",
+   "date": "2027-04-25",
    "source": "evenement"
   },
   "Zurich Rock 'n' Roll Running Series Madrid|MARATHON": {
-   "date": "2026-04-26",
+   "date": "2027-04-25",
    "source": "WA",
    "nom_ext": "Zurich Rock 'n' Roll Running Series Madrid Maraton",
    "score": 1.0
   },
   "Zurich Rock 'n' Roll Running Series Madrid|SEMI": {
-   "date": "2026-04-26",
+   "date": "2027-04-25",
    "source": "WA",
    "nom_ext": "Zurich Rock 'n' Roll Running Series Madrid Half Marathon",
    "score": 1.0
   },
   "adidas Stockholm Half Marathon|SEMI": {
-   "date": "2026-08-29",
-   "source": "WA",
+   "date": "2027-08-21",
+   "source": "AIMS",
    "nom_ext": "adidas Stockholm Half Marathon",
    "score": 1.0
   }
  },
  "rejets": [
   {
-   "ligne": "Vienna City Marathon|SEMI",
-   "nom_ext": "Int. Wiener Silvesterlauf des LCC Wien",
-   "date": "2026-12-31",
+   "ligne": "Medio Maraton de Sevilla|SEMI",
+   "nom_ext": "Medio Maraton Sevilla",
+   "date": "2027-11-28",
    "source": "WA",
-   "motif": "mois 12 incompatible avec la Periode (4)"
-  },
-  {
-   "ligne": "20KM de Bruxelles|AUTRE",
-   "nom_ext": "Brussels Corrida",
-   "date": "2026-12-19",
-   "source": "WA",
-   "motif": "mois 12 incompatible avec la Periode (5)"
-  },
-  {
-   "ligne": "Kolkata Full Marathon|MARATHON",
-   "nom_ext": "JBG Kolkata Marathon",
-   "date": "2026-11-29",
-   "source": "WA",
-   "motif": "mois 11 incompatible avec la Periode (2)"
-  },
-  {
-   "ligne": "Belgrade Marathon|SEMI",
-   "nom_ext": "7th Sava osiguranje Belgrade Half Marathon",
-   "date": "2026-11-22",
-   "source": "WA",
-   "motif": "mois 11 incompatible avec la Periode (4)"
-  },
-  {
-   "ligne": "Hamburg Halbmarathon|SEMI",
-   "nom_ext": "32. hella Hamburg Half Marathon",
-   "date": "2026-10-25",
-   "source": "WA",
-   "motif": "mois 10 incompatible avec la Periode (6)"
-  },
-  {
-   "ligne": "Nairobi City Marathon|MARATHON",
-   "nom_ext": "Standard Chartered Nairobi Marathon",
-   "date": "2026-10-25",
-   "source": "WA",
-   "motif": "mois 10 incompatible avec la Periode (6)"
-  },
-  {
-   "ligne": "Coelmo Napoli City Half Marathon|SEMI",
-   "nom_ext": "Neapolis Half Marathon",
-   "date": "2026-10-18",
-   "source": "WA",
-   "motif": "mois 10 incompatible avec la Periode (2)"
-  },
-  {
-   "ligne": "21K de Montréal|SEMI",
-   "nom_ext": "Marathon Beneva de Montréal - Half Marathon",
-   "date": "2026-10-11",
-   "source": "WA",
-   "motif": "mois 10 incompatible avec la Periode (4)"
-  },
-  {
-   "ligne": "Asics Run Melbourne|SEMI",
-   "nom_ext": "Nike Melbourne Marathon Festival - Half Marathon, 10K & 5k",
-   "date": "2026-10-10",
-   "source": "WA",
-   "motif": "mois 10 incompatible avec la Periode (7)"
-  },
-  {
-   "ligne": "Tokyo East Run 30K|AUTRE",
-   "nom_ext": "Tokyo 1 Mile",
-   "date": "2026-10-03",
-   "source": "WA",
-   "motif": "mois 10 incompatible avec la Periode (5)"
-  },
-  {
-   "ligne": "Hamburg Halbmarathon|SEMI",
-   "nom_ext": "12. PSD Bank Half Marathon Hamburg",
-   "date": "2026-09-20",
-   "source": "WA",
-   "motif": "mois 09 incompatible avec la Periode (6)"
-  },
-  {
-   "ligne": "Hoka Runaway Sydney Half Marathon|SEMI",
-   "nom_ext": "Sydney Half",
-   "date": "2026-09-13",
-   "source": "WA",
-   "motif": "mois 09 incompatible avec la Periode (5)"
-  },
-  {
-   "ligne": "Bangsaen10|10KM",
-   "nom_ext": "Bangsaen10",
-   "date": "2026-09-13",
-   "source": "WA",
-   "motif": "mois 09 incompatible avec la Periode (5)"
-  },
-  {
-   "ligne": "Hamburg Halbmarathon|SEMI",
-   "nom_ext": "37. CURREX Alsterlauf Hamburg",
-   "date": "2026-09-06",
-   "source": "WA",
-   "motif": "mois 09 incompatible avec la Periode (6)"
+   "motif": "mois 11 incompatible avec la Periode (1)"
   },
   {
    "ligne": "Telekom Night Run Bratislava|10KM",
    "nom_ext": "Telekom Night Run Bratislava",
-   "date": "2026-09-05",
+   "date": "2027-09-04",
    "source": "WA",
    "motif": "mois 09 incompatible avec la Periode (6)"
   },
   {
-   "ligne": "Belgrade Marathon|10KM",
-   "nom_ext": "10K Belgrade Nike Run",
-   "date": "2026-09-05",
-   "source": "WA",
-   "motif": "mois 09 incompatible avec la Periode (4)"
-  },
-  {
-   "ligne": "Maraton de Santiago|SEMI",
-   "nom_ext": "Medio Maratón de Santiago",
-   "date": "2026-08-30",
-   "source": "WA",
-   "motif": "mois 08 incompatible avec la Periode (4)"
-  },
-  {
-   "ligne": "Maraton Lima 42K|SEMI",
-   "nom_ext": "Lima Half Marathon",
-   "date": "2026-08-23",
-   "source": "WA",
-   "motif": "mois 08 incompatible avec la Periode (5)"
-  },
-  {
-   "ligne": "Maratona Monumental Brasilia|SEMI",
-   "nom_ext": "LIVE!42K XP – Brasília - Half Marathon",
-   "date": "2026-08-02",
-   "source": "WA",
-   "motif": "mois 08 incompatible avec la Periode (11)"
-  },
-  {
    "ligne": "Münster Marathon|MARATHON",
    "nom_ext": "ZFS Münster CityRun",
-   "date": "2026-07-05",
+   "date": "2027-07-04",
    "source": "WA",
    "motif": "mois 07 incompatible avec la Periode (9)"
   },
   {
-   "ligne": "Jakarta Running Festival|MARATHON",
-   "nom_ext": "BTN Jakarta International Marathon",
-   "date": "2026-06-14",
-   "source": "WA",
-   "motif": "mois 06 incompatible avec la Periode (10)"
-  },
-  {
-   "ligne": "Jakarta Running Festival|SEMI",
-   "nom_ext": "BTN Jakarta International Marathon - Half Marathon, 10K & 5K",
-   "date": "2026-06-13",
-   "source": "WA",
-   "motif": "mois 06 incompatible avec la Periode (10)"
-  },
-  {
-   "ligne": "Maratona di Palermo|MARATHON",
-   "nom_ext": "Trofeo Della Legalita '' Giro pod. Int.le Città di Palermo''",
-   "date": "2026-06-07",
-   "source": "WA",
-   "motif": "mois 06 incompatible avec la Periode (11)"
-  },
-  {
-   "ligne": "Life Time Chicago Half Marathon & 5K|SEMI",
-   "nom_ext": "Bank of America Chicago 13.1",
-   "date": "2026-06-07",
-   "source": "WA",
-   "motif": "mois 06 incompatible avec la Periode (9)"
-  },
-  {
-   "ligne": "Meia Maratona internacional Do Rio de Janeiro|SEMI",
-   "nom_ext": "Meia Maratona da Cidade do Rio de Janeiro",
-   "date": "2026-06-06",
-   "source": "WA",
-   "motif": "mois 06 incompatible avec la Periode (8)"
-  },
-  {
-   "ligne": "Meia Maratona internacional Do Rio de Janeiro|10KM",
-   "nom_ext": "10K da Cidade do Rio de Janeiro",
-   "date": "2026-06-05",
-   "source": "WA",
-   "motif": "mois 06 incompatible avec la Periode (8)"
-  },
-  {
-   "ligne": "TCS Sydney Marathon presented by ASICS|MARATHON",
-   "nom_ext": "Sydney 10",
-   "date": "2026-05-17",
-   "source": "WA",
-   "motif": "mois 05 incompatible avec la Periode (8)"
-  },
-  {
-   "ligne": "Rimi Riga Marathon|10KM",
-   "nom_ext": "Rimi Riga Marathon - 10km",
-   "date": "2026-05-17",
-   "source": "WA",
-   "motif": "mois 05 incompatible avec la Periode (9)"
-  },
-  {
-   "ligne": "Rimi Riga Marathon|SEMI",
-   "nom_ext": "Rimi Riga Half Marathon",
-   "date": "2026-05-17",
-   "source": "WA",
-   "motif": "mois 05 incompatible avec la Periode (9)"
-  },
-  {
-   "ligne": "Rimi Riga Marathon|MARATHON",
-   "nom_ext": "Rimi Riga Marathon",
-   "date": "2026-05-17",
-   "source": "WA",
-   "motif": "mois 05 incompatible avec la Periode (9)"
-  },
-  {
-   "ligne": "Tokyo Marathon|MARATHON",
-   "nom_ext": "Tokyo : Speed : Race",
-   "date": "2026-05-04",
-   "source": "WA",
-   "motif": "mois 05 incompatible avec la Periode (3)"
-  },
-  {
-   "ligne": "Hamburg Halbmarathon|SEMI",
-   "nom_ext": "Haspa Half Marathon Hamburg",
-   "date": "2026-04-26",
-   "source": "WA",
-   "motif": "mois 04 incompatible avec la Periode (6)"
-  },
-  {
-   "ligne": "Torino city marathon|SEMI",
-   "nom_ext": "La Mezza di Torino - La Dieci di Torino",
-   "date": "2026-04-19",
-   "source": "WA",
-   "motif": "mois 04 incompatible avec la Periode (11)"
-  },
-  {
-   "ligne": "Wizz Air Sofia Marathon|SEMI",
-   "nom_ext": "Sofia Half Marathon",
-   "date": "2026-04-05",
+   "ligne": "AMGEN Singelloop Breda 10km|10KM",
+   "nom_ext": "Amgen Singelloop Breda",
+   "date": "2027-04-04",
    "source": "WA",
    "motif": "mois 04 incompatible avec la Periode (10)"
   },
   {
    "ligne": "Dresden Marathon|MARATHON",
-   "nom_ext": "Novaled Citylauf Dresden",
-   "date": "2026-03-22",
+   "nom_ext": "37. Novaled Citylauf Dresden",
+   "date": "2027-03-21",
    "source": "WA",
    "motif": "mois 03 incompatible avec la Periode (10)"
   },
   {
-   "ligne": "Taipei Marathon|MARATHON",
-   "nom_ext": "New Taipei City Wan Jin Shi Marathon",
-   "date": "2026-03-15",
+   "ligne": "Stramilano|SEMI",
+   "nom_ext": "Stramilano Half Marathon",
+   "date": "2027-03-21",
    "source": "WA",
-   "motif": "mois 03 incompatible avec la Periode (12)"
+   "motif": "mois 03 incompatible avec la Periode (5)"
   },
   {
    "ligne": "Generali Maraton Malaga|SEMI",
    "nom_ext": "TotalEnergies Medio Maratón de Málaga",
-   "date": "2026-03-15",
+   "date": "2027-03-07",
    "source": "WA",
    "motif": "mois 03 incompatible avec la Periode (11)"
   },
   {
-   "ligne": "Fukuoka Marathon|MARATHON",
-   "nom_ext": "Fukuoka Ohori Road Runnig",
-   "date": "2026-03-14",
-   "source": "WA",
-   "motif": "mois 03 incompatible avec la Periode (11)"
-  },
-  {
-   "ligne": "Nanjing Marathon|MARATHON",
-   "nom_ext": "NanJing Pukou Marathon",
-   "date": "2026-03-08",
-   "source": "WA",
-   "motif": "mois 03 incompatible avec la Periode (11)"
-  },
-  {
-   "ligne": "Zurich Marathon|SEMI",
-   "nom_ext": "Neujahrsmarathon Zürich - Half Marathon",
-   "date": "2026-01-01",
+   "ligne": "Maratona Internacional de Sao Paulo|SEMI",
+   "nom_ext": "Sao Paolo Int'l Half Marathon - 20ª Meia Maratona Internacional de São Paulo",
+   "date": "2027-01-24",
    "source": "WA",
    "motif": "mois 01 incompatible avec la Periode (4)"
   },
   {
    "ligne": "Zurich Marathon|MARATHON",
    "nom_ext": "Neujahrsmarathon Zürich",
-   "date": "2026-01-01",
+   "date": "2027-01-01",
    "source": "WA",
    "motif": "mois 01 incompatible avec la Periode (4)"
   },
   {
-   "ligne": "EDP Lisboa Meia Maratona|SEMI",
-   "nom_ext": "Lidl SÃ£o Silvestre de Lisboa",
-   "date": "2026-12-26",
+   "ligne": "Taipei Marathon|MARATHON",
+   "nom_ext": "Nanshan Taipei Freeway Marathon",
+   "date": "2027-03-07",
    "source": "AIMS",
-   "motif": "mois 12 incompatible avec la Periode (3)"
+   "motif": "mois 03 incompatible avec la Periode (12)"
   },
   {
-   "ligne": "Saquib Rizvi Memorial Cancer Awareness Half|SEMI",
-   "nom_ext": "Saquib Rizvi Memorial Cancer Awareness Half Marathon",
-   "date": "2026-12-27",
+   "ligne": "Taipei Marathon|MARATHON",
+   "nom_ext": "New Taipei City Wan Jin Shi Marathon",
+   "date": "2027-03-21",
    "source": "AIMS",
-   "motif": "mois 12 incompatible avec la Periode (10)"
+   "motif": "mois 03 incompatible avec la Periode (12)"
+  },
+  {
+   "ligne": "Almaty Marathon|SEMI",
+   "nom_ext": "Almaty Half Marathon",
+   "date": "2027-04-18",
+   "source": "AIMS",
+   "motif": "mois 04 incompatible avec la Periode (9)"
+  },
+  {
+   "ligne": "Bengaluru Marathon|10KM",
+   "nom_ext": "Tata Consultancy Services World 10K Bengaluru",
+   "date": "2027-04-25",
+   "source": "AIMS",
+   "motif": "mois 04 incompatible avec la Periode (9)"
+  },
+  {
+   "ligne": "Halbmaratho Altötting|SEMI",
+   "nom_ext": "New Run Lviv Halfmarathon",
+   "date": "2027-05-09",
+   "source": "AIMS",
+   "motif": "mois 05 incompatible avec la Periode (9)"
+  },
+  {
+   "ligne": "Swedbank Tallinna maraton|MARATHON",
+   "nom_ext": "Tallinn Womenâs Run â Maijooks",
+   "date": "2027-05-15",
+   "source": "AIMS",
+   "motif": "mois 05 incompatible avec la Periode (9)"
+  },
+  {
+   "ligne": "Helsinki City run|MARATHON",
+   "nom_ext": "BjÃ¶rn Borg Helsinki Marathon",
+   "date": "2027-08-28",
+   "source": "AIMS",
+   "motif": "mois 08 incompatible avec la Periode (5)"
+  },
+  {
+   "ligne": "Tata Mumbai Marathon|SEMI",
+   "nom_ext": "Mumbai Half Marathon",
+   "date": "2027-08-29",
+   "source": "AIMS",
+   "motif": "mois 08 incompatible avec la Periode (1)"
+  },
+  {
+   "ligne": "EDP Lisboa Meia Maratona|SEMI",
+   "nom_ext": "Hyundai Lisbon Half Marathon",
+   "date": "2027-10-10",
+   "source": "AIMS",
+   "motif": "mois 10 incompatible avec la Periode (3)"
+  },
+  {
+   "ligne": "Great Welsh Marathon|MARATHON",
+   "nom_ext": "Great Welsh Marathon",
+   "date": "2027-10-17",
+   "source": "AIMS",
+   "motif": "mois 10 incompatible avec la Periode (3)"
+  },
+  {
+   "ligne": "City-Bay|SEMI",
+   "nom_ext": "Monterey Bay Half Marathon",
+   "date": "2027-11-13",
+   "source": "AIMS",
+   "motif": "mois 11 incompatible avec la Periode (9)"
   }
  ]
 }
