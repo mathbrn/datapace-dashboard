@@ -1,0 +1,291 @@
+{
+  "date": "2027-01-01",
+  "wa_races": [
+    {
+      "name": "Campeonato Distrital Provas Combinadas",
+      "venue": "Estádio Municipal de Vagos, Vagos (POR)",
+      "area": "Europe",
+      "dateRange": "02–03 JAN 2027",
+      "hasResults": false
+    },
+    {
+      "name": "Aleksander Tšikini Auhinnavõistlus",
+      "venue": "Tallinna Kergejõustikuhall, Tallinn (EST)",
+      "area": "Europe",
+      "dateRange": "02 JAN 2027",
+      "hasResults": false
+    },
+    {
+      "name": "PK indoor Limburg (sprint en kampnrs.)",
+      "venue": "Golazo Arena, Heusden-Zolder (BEL)",
+      "area": "Europe",
+      "dateRange": "02 JAN 2027",
+      "hasResults": false
+    },
+    {
+      "name": "PK Antwerpen en Vlaams Brabant",
+      "venue": "Topsporthal Vlaanderen, Gent (BEL)",
+      "area": "Europe",
+      "dateRange": "02 JAN 2027",
+      "hasResults": false
+    },
+    {
+      "name": "Tauranga Twilight",
+      "venue": "Tauranga Domain, Tauranga (NZL)",
+      "area": "Oceania",
+      "dateRange": "02 JAN 2027",
+      "hasResults": false
+    },
+    {
+      "name": "Campeonatos Regionais de Inverno de Provas Combinadas em PC",
+      "venue": "Centro Desportivo Nacional do Jamor, Lisboa (POR)",
+      "area": "Europe",
+      "dateRange": "02–03 JAN 2027",
+      "hasResults": false
+    },
+    {
+      "name": "Provas de Preparação",
+      "venue": "Centro Desportivo Nacional do Jamor, Lisboa (POR)",
+      "area": "Europe",
+      "dateRange": "02–03 JAN 2027",
+      "hasResults": false
+    },
+    {
+      "name": "High Velocity - Illawong",
+      "venue": "Barden Ridge Athletics Track, Sydney (AUS)",
+      "area": "Oceania",
+      "dateRange": "02 JAN 2027",
+      "hasResults": false
+    },
+    {
+      "name": "Golden Bears and Pandas Preview",
+      "venue": "Universiade Pavilion, Edmonton (CAN)",
+      "area": "North and Central America",
+      "dateRange": "02 JAN 2027",
+      "hasResults": false
+    },
+    {
+      "name": "Zahajovací závody a Silezian mítink",
+      "venue": "Atletická hala, Ostrava (CZE)",
+      "area": "Europe",
+      "dateRange": "02 JAN 2027",
+      "hasResults": false
+    },
+    {
+      "name": "International competition ''Valmiera-Valga''",
+      "venue": "Jāņa Daliņa Manēža, Valmiera (LAT)",
+      "area": "Europe",
+      "dateRange": "02–03 JAN 2027",
+      "hasResults": false
+    },
+    {
+      "name": "New Year's Shot put and Throws",
+      "venue": "Atletický stadion, Lovosice (CZE)",
+      "area": "Europe",
+      "dateRange": "01 JAN 2027",
+      "hasResults": false
+    },
+    {
+      "name": "Chinese Athletics Association 10Km Elite Series Jiamusi Fuyuan",
+      "venue": "Jiamusi (CHN)",
+      "area": "Asia",
+      "dateRange": "01 JAN 2027",
+      "hasResults": false
+    },
+    {
+      "name": "New Year Race Walk in Tokyo",
+      "venue": "Meijijingu Gaien area, Tokyo (JPN)",
+      "area": "Asia",
+      "dateRange": "01 JAN 2027",
+      "hasResults": true
+    },
+    {
+      "name": "Neujahrsmarathon Zürich",
+      "venue": "Zürich (SUI)",
+      "area": "Europe",
+      "dateRange": "01 JAN 2027",
+      "hasResults": true
+    },
+    {
+      "name": "Neujahrsmarathon Zürich - Half Marathon",
+      "venue": "Zürich (SUI)",
+      "area": "Europe",
+      "dateRange": "01 JAN 2027",
+      "hasResults": true
+    },
+    {
+      "name": "B100 Cursa dels Nassos",
+      "venue": "Barcelona (ESP)",
+      "area": "Europe",
+      "dateRange": "31 DEC 2026",
+      "hasResults": true
+    },
+    {
+      "name": "LXII Nationale-Nederlanden San Silvestre Vallecana",
+      "venue": "Madrid (ESP)",
+      "area": "Europe",
+      "dateRange": "31 DEC 2026",
+      "hasResults": true
+    },
+    {
+      "name": "Nytårsløbet",
+      "venue": "Fælledparken, Copenhagen (DEN)",
+      "area": "Europe",
+      "dateRange": "31 DEC 2026",
+      "hasResults": true
+    },
+    {
+      "name": "São Silvestre Amadora",
+      "venue": "Lisboa (POR)",
+      "area": "Europe",
+      "dateRange": "31 DEC 2026",
+      "hasResults": true
+    },
+    {
+      "name": "Nyårskastet",
+      "venue": "Apalby kastplan, Västerås (SWE)",
+      "area": "Europe",
+      "dateRange": "31 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "BOclassic Alto Adige",
+      "venue": "Bolzano (ITA)",
+      "area": "Europe",
+      "dateRange": "31 DEC 2026",
+      "hasResults": true
+    },
+    {
+      "name": "101ª Corrida Internacional de São Silvestre",
+      "venue": "São Paulo (BRA)",
+      "area": "South America",
+      "dateRange": "31 DEC 2026",
+      "hasResults": true
+    },
+    {
+      "name": "BOclassic Alto Adige - 10km",
+      "venue": "Bolzano (ITA)",
+      "area": "Europe",
+      "dateRange": "31 DEC 2026",
+      "hasResults": true
+    },
+    {
+      "name": "Closing The Year - Rishon Le Zion",
+      "venue": "Rishon Stadium, Rishon LeZion (ISR)",
+      "area": "Europe",
+      "dateRange": "31 DEC 2026",
+      "hasResults": false
+    },
+    {
+      "name": "Intersport Sylvestercross",
+      "venue": "AV Pijnenburg, Soest (NED)",
+      "area": "Europe",
+      "dateRange": "31 DEC 2026",
+      "hasResults": true
+    },
+    {
+      "name": "Int. Wiener Silvesterlauf des LCC Wien",
+      "venue": "Wiener Ringstrasse, Wien (AUT)",
+      "area": "Europe",
+      "dateRange": "31 DEC 2026",
+      "hasResults": true
+    },
+    {
+      "name": "B100 Cursa dels Nassos - 10km",
+      "venue": "Barcelona (ESP)",
+      "area": "Europe",
+      "dateRange": "31 DEC 2026",
+      "hasResults": true
+    }
+  ],
+  "matched": [
+    {
+      "wa_name": "Neujahrsmarathon Zürich",
+      "our_name": "Zurich Marathon",
+      "score": 89
+    },
+    {
+      "wa_name": "B100 Cursa dels Nassos",
+      "our_name": "Cursa dels Nassos",
+      "score": 100
+    },
+    {
+      "wa_name": "LXII Nationale-Nederlanden San Silvestre Vallecana",
+      "our_name": "NN San Silvestre Vallecana",
+      "score": 89
+    },
+    {
+      "wa_name": "São Silvestre Amadora",
+      "our_name": "Sao Silvestre de Lisboa",
+      "score": 87
+    },
+    {
+      "wa_name": "Int. Wiener Silvesterlauf des LCC Wien",
+      "our_name": "Vienna City Marathon",
+      "score": 72
+    },
+    {
+      "wa_name": "10K Montmartre",
+      "our_name": "10K Montmartre",
+      "score": 0
+    },
+    {
+      "wa_name": "Standard Chartered Hong Kong Marathon",
+      "our_name": "Standard Chartered Hong Kong Marathon",
+      "score": 0
+    }
+  ],
+  "updates": [],
+  "skipped": [
+    {
+      "event": "Zurich Marathon",
+      "reason": "no_platform_mapped",
+      "platform": null
+    },
+    {
+      "event": "Cursa dels Nassos",
+      "reason": "no_platform_mapped",
+      "platform": null
+    },
+    {
+      "event": "NN San Silvestre Vallecana",
+      "reason": "no_platform_mapped",
+      "platform": null
+    },
+    {
+      "event": "Sao Silvestre de Lisboa",
+      "reason": "no_platform_mapped",
+      "platform": null
+    },
+    {
+      "event": "Vienna City Marathon",
+      "reason": "no_platform_mapped",
+      "platform": null
+    },
+    {
+      "event": "10K Montmartre",
+      "reason": "fetch_returned_nothing",
+      "platform": "timeto"
+    },
+    {
+      "event": "Standard Chartered Hong Kong Marathon",
+      "reason": "fetch_returned_nothing",
+      "platform": "tracx"
+    }
+  ],
+  "errors": [],
+  "mode": "calendar+fallback",
+  "summary": {
+    "wa_races": 28,
+    "matched": 7,
+    "updated": 0,
+    "fetched": 0,
+    "skipped": 7,
+    "errors": 0,
+    "skip_reasons": {
+      "no_platform_mapped": 5,
+      "fetch_returned_nothing": 2
+    },
+    "mode": "calendar+fallback"
+  }
+}
